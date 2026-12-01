@@ -1,15 +1,17 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "github>grafana/grafana-renovate-config//presets/base",
-    "github>grafana/grafana-renovate-config//presets/shared-workflows",
     "security:only-security-updates"
   ],
   "packageRules": [
     {
       "description": "Always update grafana/shared-workflows actions to their latest releases. Overrides the wildcard enabled:false from security:only-security-updates.",
-      "matchManagers": ["github-actions"],
-      "matchPackageNames": ["grafana/shared-workflows"],
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchPackageNames": [
+        "grafana/shared-workflows"
+      ],
       "enabled": true
     },
     {
@@ -23,32 +25,56 @@
     },
     {
       "description": "Split openssl/openssl patch updates into their own stream so they survive when minor/major are disabled below.",
-      "matchPackageNames": ["openssl/openssl"],
+      "matchPackageNames": [
+        "openssl/openssl"
+      ],
       "separateMinorPatch": true
     },
     {
       "description": "Restrict openssl/openssl to patch-level updates only, to keep it on the longest-supported LTS branch (3.5, EOL 2030-04-08). Never move to a non-LTS branch. See AGENTS.md.",
-      "matchPackageNames": ["openssl/openssl"],
-      "matchUpdateTypes": ["major", "minor"],
+      "matchPackageNames": [
+        "openssl/openssl"
+      ],
+      "matchUpdateTypes": [
+        "major",
+        "minor"
+      ],
       "enabled": false
     },
     {
       "description": "Keep macOS GitHub runners current despite security:only-security-updates, with grouped updates for manual review.",
-      "matchManagers": ["github-actions"],
-      "matchDatasources": ["github-runners"],
-      "matchPackageNames": ["macos"],
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchDatasources": [
+        "github-runners"
+      ],
+      "matchPackageNames": [
+        "macos"
+      ],
       "enabled": true,
       "groupName": "macOS GitHub runners",
       "groupSlug": "macos-github-runners",
       "automerge": false
+    },
+    {
+      "description": "Limit the isolated fork verification to runner dependencies.",
+      "matchDatasources": [
+        "!github-runners"
+      ],
+      "enabled": false
     }
   ],
   "customManagers": [
     {
       "description": "Track the OpenSSL C library version pinned via ARG OPENSSL_VERSION in the Dockerfile, resolved against openssl/openssl GitHub releases.",
       "customType": "regex",
-      "managerFilePatterns": ["/Dockerfile/"],
-      "matchStrings": ["ARG OPENSSL_VERSION=(?<currentValue>[\\d.]+)"],
+      "managerFilePatterns": [
+        "/Dockerfile/"
+      ],
+      "matchStrings": [
+        "ARG OPENSSL_VERSION=(?<currentValue>[\\d.]+)"
+      ],
       "depNameTemplate": "openssl/openssl",
       "datasourceTemplate": "github-releases",
       "extractVersionTemplate": "^openssl-(?<version>.*)$"
@@ -56,10 +82,35 @@
     {
       "description": "Track the Rust toolchain pinned via ENV RUST_VERSION in the Dockerfiles, so it is bumped together with the dtolnay/rust-toolchain pins in workflows.",
       "customType": "regex",
-      "managerFilePatterns": ["/Dockerfile/"],
-      "matchStrings": ["ENV RUST_VERSION=(?<currentValue>\\S+)"],
+      "managerFilePatterns": [
+        "/Dockerfile/"
+      ],
+      "matchStrings": [
+        "ENV RUST_VERSION=(?<currentValue>\\S+)"
+      ],
       "depNameTemplate": "rust",
       "datasourceTemplate": "rust-version"
     }
-  ]
+  ],
+  "enabledManagers": [
+    "github-actions"
+  ],
+  "dependencyDashboard": {
+    "enabled": false
+  },
+  "osvVulnerabilityAlerts": false,
+  "vulnerabilityAlerts": {
+    "enabled": false
+  },
+  "branchPrefix": "renovate-verify-python/",
+  "draftPR": true,
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 1,
+  "pruneStaleBranches": false,
+  "prBodyTemplate": "This is an isolated verification of the macOS runner Renovate rule. It updates both macOS workflows from macos-15 to macos-26 and requires manual review.",
+  "commitBody": null,
+  "semanticCommits": "disabled",
+  "commitMessageAction": "Update",
+  "commitMessageTopic": "macOS GitHub runners",
+  "commitMessageExtra": "for isolated verification"
 }

@@ -1,0 +1,8 @@
+### python:3.11.18-slim CTimer rate=10000
+stack=262144 max ok depth without profiler=398 (fails at 399: )
+depth=398 baseline_fail=4/5 profiled_fail=5/5
+depth=397 baseline_fail=0/5 profiled_fail=5/5
+depth=396 baseline_fail=0/5 profiled_fail=5/5
+depth=394 baseline_fail=0/5 profiled_fail=5/5
+depth=390 baseline_fail=0/5 profiled_fail=5/5
+depth=382 baseline_fail=0/5 profiled_fail=0/5

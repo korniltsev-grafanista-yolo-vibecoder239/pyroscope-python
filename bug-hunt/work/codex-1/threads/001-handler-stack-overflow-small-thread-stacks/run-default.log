@@ -1,0 +1,16 @@
+### python:3.12.16-slim CTimer rate=10000
+stack=262144 max ok depth without profiler=348 (fails at 349: )
+depth=348 baseline_fail=2/5 profiled_fail=5/5
+depth=347 baseline_fail=3/5 profiled_fail=5/5
+depth=346 baseline_fail=0/5 profiled_fail=5/5
+depth=344 baseline_fail=0/5 profiled_fail=5/5
+depth=340 baseline_fail=0/5 profiled_fail=5/5
+depth=332 baseline_fail=0/5 profiled_fail=0/5
+### python:3.12.16-slim ITimer rate=1000
+stack=262144 max ok depth without profiler=348 (fails at 349: )
+depth=348 baseline_fail=4/5 profiled_fail=5/5
+depth=347 baseline_fail=3/5 profiled_fail=5/5
+depth=346 baseline_fail=0/5 profiled_fail=5/5
+depth=344 baseline_fail=0/5 profiled_fail=5/5
+depth=340 baseline_fail=0/5 profiled_fail=5/5
+depth=332 baseline_fail=0/5 profiled_fail=0/5

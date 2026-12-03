@@ -1,0 +1,6 @@
+CTimer: configure returned False
+ITimer: configure returned False
+shutdown returned False
+/tools/oncpu.py:19: ResourceWarning: unclosed file <_io.TextIOWrapper name='/out/result.json' mode='w' encoding='UTF-8'>
+  json.dump({}, open(os.environ["OUT"], "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

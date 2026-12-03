@@ -1,0 +1,1 @@
+{"rate": 1000, "timer": "ctimer", "impl": "signal", "workers": "deephash:8", "main": "none", "main_cpu": 4.3210999999987454e-05, "per_kind_cpu": {"deephash": 59.461255268}, "per_kind_n": {"deephash": 8}, "process_cpu": 60.918253438, "wall": 8.003463964996627, "t_start": 1796270275.7865372, "t_end": 1796270283.801916, "py": "3.12.16 (main, Nov 24 2026, 05:00:06) [GCC 14.2.0]"}

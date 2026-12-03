@@ -1,0 +1,1 @@
+{'rate': 100, 'timer': 'ctimer', 'impl': 'signal', 'workers': '', 'main': 'none', 'main_cpu': 0, 'per_kind_cpu': {'handle': 5.804032386999998}, 'per_kind_n': {'requests': 290}, 'process_cpu': 0, 'wall': 0}

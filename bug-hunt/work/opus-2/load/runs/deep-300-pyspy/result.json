@@ -1,0 +1,1 @@
+{"rate": 100, "timer": "ctimer", "impl": "pyspy", "workers": "deephash:2", "main": "none", "main_cpu": 4.9061999999988615e-05, "per_kind_cpu": {"deephash": 9.996436004}, "per_kind_n": {"deephash": 2}, "process_cpu": 10.030582958, "wall": 5.003477327001747, "t_start": 1796270305.6712658, "t_end": 1796270310.7131195, "py": "3.12.16 (main, Nov 24 2026, 05:00:06) [GCC 14.2.0]"}

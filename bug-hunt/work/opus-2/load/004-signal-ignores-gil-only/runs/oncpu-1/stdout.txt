@@ -1,0 +1,9 @@
+CTimer: configure returned False
+ITimer: configure returned False
+ 2026-12-03T04:34:56.532Z ERROR pyroscope-python > the Signal CPU profiler supports only oncpu=True
+ 2026-12-03T04:34:56.532Z ERROR pyroscope-python > the Signal CPU profiler supports only oncpu=True
+WARNING:pyroscope:Pyroscope Agent shutdown failed
+shutdown returned False
+/tools/oncpu.py:19: ResourceWarning: unclosed file <_io.TextIOWrapper name='/out/result.json' mode='w' encoding='UTF-8'>
+  json.dump({}, open(os.environ["OUT"], "w"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback

@@ -1,0 +1,8 @@
+ 2026-12-03T04:15:14.387Z INFO  Pyroscope::Session > Creating SessionManager
+ 2026-12-03T04:15:14.387Z DEBUG Pyroscope::Agent   > Starting
+ 2026-12-03T04:15:14.387Z DEBUG Pyroscope::Agent   > Stopping
+ 2026-12-03T04:15:14.388Z DEBUG Pyroscope::Agent   > Skipping empty session TimeRange { from_unix: 1796271314.387895297s, duration: 171.429µs }
+ 2026-12-03T04:15:14.388Z DEBUG Pyroscope::Agent   > PyroscopeAgent::drop()
+ 2026-12-03T04:15:14.398Z DEBUG Pyroscope::Agent   > Backend shutdown
+ 2026-12-03T04:15:14.399Z DEBUG Pyroscope::Agent   > Agent Shutdown
+INFO:pyroscope:Pyroscope Agent successfully shutdown

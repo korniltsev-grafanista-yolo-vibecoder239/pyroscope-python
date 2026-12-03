@@ -1,0 +1,1 @@
+{"rate": 100, "timer": "itimer", "impl": "signal", "workers": "", "main": "none", "main_cpu": 0, "per_kind_cpu": {"native": 2.5092560870000002, "py": 2.504408854}, "process_cpu": 5.01021491, "wall": 4.988759740997921}

@@ -1,0 +1,2 @@
+pthread_kill failed [Errno 11] Resource temporarily unavailable
+SigQ (queued/limit) = 200/200 rt queued ok = 27

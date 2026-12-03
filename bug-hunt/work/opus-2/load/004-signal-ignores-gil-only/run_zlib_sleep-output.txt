@@ -1,0 +1,19 @@
+py3.12 IMPL=signal TIMER=ctimer gil_only=1:  [dropped: contentions] profiled= 0.010s measured_cpu=None ratio=-  hash profiled= 2.240s measured_cpu=2.245 ratio=0.998  py profiled= 5.120s measured_cpu=5.14 ratio=0.996  sleep profiled= 0.000s measured_cpu=0.005 ratio=0.000  zlib profiled= 4.220s measured_cpu=4.228 ratio=0.998 
+py3.12 IMPL=signal TIMER=itimer gil_only=1:  [dropped: no_thread_state] profiled= 0.010s measured_cpu=None ratio=-  hash profiled= 1.290s measured_cpu=2.446 ratio=0.527  py profiled= 3.500s measured_cpu=5.546 ratio=0.631  sleep profiled= 0.000s measured_cpu=0.005 ratio=0.000  zlib profiled= 2.840s measured_cpu=4.476 ratio=0.634 
+py3.12 IMPL=pyspy gil_only=1:  hash profiled= 0.030s measured_cpu=2.478 ratio=0.012  py profiled= 5.640s measured_cpu=5.593 ratio=1.008  sleep profiled= 0.000s measured_cpu=0.005 ratio=0.000  zlib profiled= 0.180s measured_cpu=4.575 ratio=0.039 
+py3.14 IMPL=signal TIMER=ctimer gil_only=1:  hash profiled= 2.090s measured_cpu=2.095 ratio=0.998  py profiled= 4.750s measured_cpu=4.755 ratio=0.999  sleep profiled= 0.000s measured_cpu=0.005 ratio=0.000  zlib profiled= 3.960s measured_cpu=3.977 ratio=0.996 
+py3.14 IMPL=signal TIMER=itimer gil_only=1:  hash profiled= 0.870s measured_cpu=1.741 ratio=0.500  py profiled= 2.390s measured_cpu=3.637 ratio=0.657  sleep profiled= 0.000s measured_cpu=0.005 ratio=0.000  zlib profiled= 2.180s measured_cpu=3.315 ratio=0.658 
+py3.14 IMPL=pyspy gil_only=1:  hash profiled= 0.000s measured_cpu=2.026 ratio=0.000  py profiled= 4.940s measured_cpu=4.522 ratio=1.092  sleep profiled= 0.000s measured_cpu=0.005 ratio=0.000  zlib profiled= 0.190s measured_cpu=3.946 ratio=0.048 
+== Signal oncpu=False, enable_logging=0
+CTimer: configure returned False
+ITimer: configure returned False
+shutdown returned False
+uploads: 0
+== Signal oncpu=False, enable_logging=1
+CTimer: configure returned False
+ITimer: configure returned False
+ 2026-12-03T04:34:56.532Z ERROR pyroscope-python > the Signal CPU profiler supports only oncpu=True
+ 2026-12-03T04:34:56.532Z ERROR pyroscope-python > the Signal CPU profiler supports only oncpu=True
+WARNING:pyroscope:Pyroscope Agent shutdown failed
+shutdown returned False
+uploads: 0

@@ -1,0 +1,1 @@
+{"rate": 2000, "timer": "ctimer", "impl": "signal", "workers": "hash:16", "main": "none", "main_cpu": 2.3002999999993667e-05, "per_kind_cpu": {"hash": 133.806766533}, "per_kind_n": {"hash": 16}, "process_cpu": 133.888633637, "wall": 10.004699258992332, "t_start": 1796271074.495349, "t_end": 1796271084.5103998, "py": "3.12.16 (main, Nov 24 2026, 05:00:06) [GCC 14.2.0]"}

@@ -1,0 +1,67 @@
+== py3.10 CTimer 100 Hz
+counts: {'hot': 1734, 'cold': 149635} total samples: 717
+      351 cold_loop <- run
+      325 hot_K_N <- hot_loop
+       16 cold_K_N <- hot_loop
+       13 hot_loop <- run
+        8 [dropped: resolve_error] <- 
+        2 cold_K_N <- cold_loop
+        2 <module> <- cold_loop
+MISATTRIBUTED samples with a cold_* frame: 18
+      1 run@/usr/local/lib/python3.10/threading.py:953;cold_loop@/tools/reuse.py:21;cold_1_22932@<string>:1
+      1 run@/usr/local/lib/python3.10/threading.py:953;hot_loop@/tools/reuse.py:16;cold_1_47165@<string>:4
+      1 run@/usr/local/lib/python3.10/threading.py:953;hot_loop@/tools/reuse.py:16;cold_0_67031@<string>:3
+      1 run@/usr/local/lib/python3.10/threading.py:953;hot_loop@/tools/reuse.py:16;cold_0_3866@<string>:0
+      1 run@/usr/local/lib/python3.10/threading.py:953;hot_loop@/tools/reuse.py:16;cold_0_61678@<string>:4
+== py3.12 CTimer 100 Hz
+counts: {'hot': 1868, 'cold': 103981} total samples: 737
+      363 hot_K_N <- hot_loop
+      335 cold_loop <- Thread.run
+       15 cold_K_N <- hot_loop
+       13 <module> <- cold_loop
+       11 hot_loop <- Thread.run
+MISATTRIBUTED samples with a cold_* frame: 15
+      1 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_1_27290@<string>:4
+      1 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_0_42220@<string>:4
+      1 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_0_12715@<string>:3
+      1 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_0_36796@<string>:4
+      1 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_1_26092@<string>:4
+      1 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_1_42781@<string>:4
+      1 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_1_5828@<string>:4
+== py3.14 CTimer 100 Hz
+counts: {'hot': 1710, 'cold': 92241} total samples: 733
+      354 cold_loop <- Thread.run
+      339 hot_K_N <- hot_loop
+       12 <module> <- cold_loop
+       11 [dropped: resolve_error] <- 
+       10 hot_loop <- Thread.run
+        6 cold_K_N <- hot_loop
+        1 <module> <- hot_loop
+MISATTRIBUTED samples with a cold_* frame: 6
+      1 Thread.run@/usr/local/lib/python3.14/threading.py:1025;hot_loop@/tools/reuse.py:16;cold_0_4194@<string>:4
+      1 Thread.run@/usr/local/lib/python3.14/threading.py:1025;hot_loop@/tools/reuse.py:16;cold_0_14994@<string>:4
+      1 Thread.run@/usr/local/lib/python3.14/threading.py:1025;hot_loop@/tools/reuse.py:16;cold_0_985@<string>:4
+      1 Thread.run@/usr/local/lib/python3.14/threading.py:1025;hot_loop@/tools/reuse.py:16;cold_1_7936@<string>:3
+      1 Thread.run@/usr/local/lib/python3.14/threading.py:1025;hot_loop@/tools/reuse.py:16;cold_1_35025@<string>:4
+== py3.12 under drain backlog (16 hash threads, 2000 Hz)
+counts: {'hot': 767, 'cold': 48158} total samples: 25714
+    19132 hash_loop <- Thread.run
+     3180 cold_loop <- Thread.run
+     3051 hot_K_N <- hot_loop
+      131 hot_loop <- Thread.run
+      130 <module> <- cold_loop
+       50 [dropped: contentions] <- 
+       31 cold_K_N <- hot_loop
+        5 Thread.start <- <module>
+        3 Event.is_set <- cold_loop
+        1 _install_stack_threads.<locals>._delete <- Thread._bootstrap_inner
+MISATTRIBUTED samples with a cold_* frame: 31
+      6 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_0_9859@<string>:4
+      5 Thread.run@/usr/local/lib/python3.12/threading.py:1012;hot_loop@/tools/reuse.py:16;cold_1_7839@<string>:4
+== py3.12 baseline IMPL=pyspy
+      406 hot_K_N <- hot_loop
+MISATTRIBUTED samples with a cold_* frame: 0
+== py3.12 baseline TIMER=itimer
+      209 hot_K_N <- hot_loop
+        4 cold_K_N <- hot_loop
+MISATTRIBUTED samples with a cold_* frame: 4

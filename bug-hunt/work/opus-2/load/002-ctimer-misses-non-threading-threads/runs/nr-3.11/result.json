@@ -1,0 +1,1 @@
+{"rate": 100, "timer": "ctimer", "impl": "signal", "workers": "", "main": "none", "main_cpu": 0, "per_kind_cpu": {"a": 1.9996968590000002, "b": 2.0000754020000002}, "process_cpu": 0, "wall": 0, "idents": {"a": [134984833693376, 15, "_DummyThread", 15], "b": [134984833693376, 16, "_DummyThread", 15]}}

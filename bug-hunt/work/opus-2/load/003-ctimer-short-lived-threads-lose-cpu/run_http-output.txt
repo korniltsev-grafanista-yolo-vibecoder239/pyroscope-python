@@ -1,0 +1,8 @@
+py3.12 signal REQ_MS=3:  handle profiled= 0.000s measured_cpu=4.694 ratio=0.000  "requests": 1556
+py3.12 signal REQ_MS=20:  handle profiled= 2.830s measured_cpu=4.984 ratio=0.568  "requests": 249
+py3.12 pyspy REQ_MS=3:  handle profiled= 4.620s measured_cpu=4.627 ratio=0.999  "requests": 1536
+py3.12 pyspy REQ_MS=20:  handle profiled= 5.630s measured_cpu=5.784 ratio=0.973  "requests": 289
+py3.14 signal REQ_MS=3:  handle profiled= 0.000s measured_cpu=5.05 ratio=0.000  "requests": 1676
+py3.14 signal REQ_MS=20:  handle profiled= 3.280s measured_cpu=5.804 ratio=0.565  "requests": 290
+py3.14 pyspy REQ_MS=3:  handle profiled= 5.210s measured_cpu=5.187 ratio=1.005  "requests": 1722
+py3.14 pyspy REQ_MS=20:  handle profiled= 5.920s measured_cpu=5.864 ratio=1.010  "requests": 293

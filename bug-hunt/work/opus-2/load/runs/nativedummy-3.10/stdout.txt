@@ -1,0 +1,1 @@
+{'rate': 100, 'timer': 'ctimer', 'impl': 'signal', 'workers': '', 'main': 'none', 'main_cpu': 0, 'per_kind_cpu': {'py': 2.466908257, 'native': 2.4606308809999997}, 'process_cpu': 4.9306687799999995, 'wall': 4.991996752010891}

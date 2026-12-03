@@ -1,0 +1,1 @@
+{"rate": 100, "timer": "ctimer", "impl": "signal", "workers": "sleep:2", "main": "none", "main_cpu": 5.17569999999995e-05, "per_kind_cpu": {"sleep": 0.005714607}, "per_kind_n": {"sleep": 2}, "process_cpu": 0.013955330000000016, "wall": 6.043683223993867, "t_start": 1796270178.9507563, "t_end": 1796270184.9956403, "py": "3.12.16 (main, Nov 24 2026, 05:00:06) [GCC 14.2.0]"}

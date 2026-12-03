@@ -1,0 +1,33 @@
+== 3.11-signal
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103       990
+    126            129      1000
+    127            130       990
+    150            153      1000
+== 3.12-signal
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103       990
+    126            129      1000
+    127            130         0
+    150            153         0
+  other     1990ms  [dropped: truncated]
+== 3.13-signal
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103       990
+    126            129      1000
+    127            130         0
+    150            153         0
+  other     2000ms  [dropped: truncated]
+== 3.14-signal
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103       990
+    126            129      1000
+    127            130         0
+    150            153         0
+  other     2000ms  [dropped: truncated]
+== 3.12-pyspy
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103      1030
+    126            129       840
+    127            130       960
+    150            153      1060

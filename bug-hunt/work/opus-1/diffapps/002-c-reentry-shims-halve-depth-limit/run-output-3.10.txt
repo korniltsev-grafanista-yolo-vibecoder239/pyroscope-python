@@ -1,0 +1,36 @@
+== 3.10 signal-ctimer
+  depth  python_frames  ms_with_complete_expected_stack
+     60             63       990
+    120            123      1000
+    124            127       990
+    125            128      1000
+    126            129      1000
+    127            130       990
+    128            131      1000
+    140            143      1000
+    200            203       990
+  other stacks:
+== 3.10 signal-itimer
+  depth  python_frames  ms_with_complete_expected_stack
+     60             63       620
+    120            123       690
+    124            127       580
+    125            128       580
+    126            129       570
+    127            130       590
+    128            131       620
+    140            143       570
+    200            203       580
+  other stacks:
+== 3.10 pyspy-ctimer
+  depth  python_frames  ms_with_complete_expected_stack
+     60             63      1060
+    120            123      1030
+    124            127      1010
+    125            128      1140
+    126            129      1050
+    127            130      1020
+    128            131       960
+    140            143       860
+    200            203       820
+  other stacks:

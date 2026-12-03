@@ -1,0 +1,39 @@
+== 3.11 signal
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103       990
+    126            129      1000
+    127            130       990
+    150            153      1000
+== 3.11 pyspy
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103      1040
+    126            129      1170
+    127            130      1050
+    150            153      1250
+== 3.12 signal
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103       990
+    126            129      1000
+    127            130         0
+    150            153         0
+  other     2000ms  [dropped: truncated]
+== 3.12 pyspy
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103       990
+    126            129      1070
+    127            130       870
+    150            153      1130
+  other       10ms  <module> ; run ; f ... (121 frames) ... f
+== 3.14 signal
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103       990
+    126            129      1000
+    127            130         0
+    150            153         0
+  other     2000ms  [dropped: truncated]
+== 3.14 pyspy
+  depth  python_frames  ms_with_complete_expected_stack
+    100            103      1000
+    126            129      1010
+    127            130      1120
+    150            153       970

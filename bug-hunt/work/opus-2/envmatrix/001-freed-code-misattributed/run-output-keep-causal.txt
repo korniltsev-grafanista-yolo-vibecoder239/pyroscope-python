@@ -1,0 +1,6 @@
+== KEEP=0
+exec-3.10-CTimer-1891277: samples in spin_<i>: 990 ms; correct stack 440 ms; WRONG parent 550 ms (55.6%); other stacks 520 ms
+exec-3.14-CTimer-1891277: samples in spin_<i>: 1470 ms; correct stack 490 ms; WRONG parent 980 ms (66.7%); other stacks 50 ms
+== KEEP=1
+exec-3.10-CTimer-1892526: samples in spin_<i>: 1460 ms; correct stack 1460 ms; WRONG parent 0 ms (0.0%); other stacks 50 ms
+exec-3.14-CTimer-1892526: samples in spin_<i>: 1510 ms; correct stack 1510 ms; WRONG parent 0 ms (0.0%); other stacks 0 ms

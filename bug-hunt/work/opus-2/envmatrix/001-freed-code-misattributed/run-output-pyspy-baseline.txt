@@ -1,0 +1,6 @@
+exec-3.14-CTimer-1731798: samples in spin_<i>: 1450 ms; correct stack 1450 ms; WRONG parent 0 ms (0.0%); other stacks 30 ms
+import-3.14-CTimer-1731798: samples in spin_<i>: 1710 ms; correct stack 1700 ms; WRONG parent 10 ms (0.6%); other stacks 70 ms
+   WRONG     10 ms  _call_with_frames_removed@<frozen importlib._bootstrap>:491 ; <module>@gen_mod_49.py:1 ; outer_49@gen_mod_49.py:7 ; spin_49@gen_mod_49.py:4
+exec-3.10-CTimer-1731798: samples in spin_<i>: 1710 ms; correct stack 1700 ms; WRONG parent 10 ms (0.6%); other stacks 10 ms
+   WRONG     10 ms  <module>@repro.py:34 ; <module>@<gen_53>:0 ; outer_53@<gen_53>:7 ; spin_53@<gen_53>:4
+import-3.10-CTimer-1731798: samples in spin_<i>: 1510 ms; correct stack 1510 ms; WRONG parent 0 ms (0.0%); other stacks 40 ms

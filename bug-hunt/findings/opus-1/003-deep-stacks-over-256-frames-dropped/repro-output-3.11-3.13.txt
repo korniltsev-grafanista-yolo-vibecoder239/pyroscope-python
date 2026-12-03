@@ -1,0 +1,73 @@
+===== CPython 3.11 impl=signal timer=ctimer
+phase 100 cpu 1.004 phase 250 cpu 1.007 phase 252 cpu 1.007 phase 260 cpu 1.001 phase 300 cpu 1.002 phase 500 cpu 1.0 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       990
+  250            254      1000
+  252            256       990
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      3000ms  [dropped: truncated]
+        10ms  <module> ; ... (135 frames)
+total ms 5990
+===== CPython 3.11 impl=signal timer=itimer
+phase 100 cpu 1.002 phase 250 cpu 1.005 phase 252 cpu 1.004 phase 260 cpu 1.001 phase 300 cpu 1.002 phase 500 cpu 1.002 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       600
+  250            254       600
+  252            256       610
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      1870ms  [dropped: truncated]
+        10ms  <module> ; ... (135 frames)
+total ms 3690
+===== CPython 3.11 impl=pyspy timer=-
+phase 100 cpu 1.114 phase 250 cpu 1.233 phase 252 cpu 1.216 phase 260 cpu 1.235 phase 300 cpu 1.275 phase 500 cpu 1.428 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104      1080
+  250            254      1030
+  252            256       970
+  260            264      1000
+  300            304      1040
+  500            504       990
+other stacks:
+total ms 6110
+===== CPython 3.13 impl=signal timer=ctimer
+phase 100 cpu 0.999 phase 250 cpu 1.006 phase 252 cpu 1.002 phase 260 cpu 1.001 phase 300 cpu 1.002 phase 500 cpu 1.001 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       990
+  250            254      1000
+  252            256         0
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      4000ms  [dropped: truncated]
+total ms 5990
+===== CPython 3.13 impl=signal timer=itimer
+phase 100 cpu 1.002 phase 250 cpu 1.005 phase 252 cpu 1.0 phase 260 cpu 1.002 phase 300 cpu 1.002 phase 500 cpu 1.001 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       620
+  250            254       630
+  252            256         0
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      2420ms  [dropped: truncated]
+        10ms  <module> ; ... (135 frames)
+total ms 3680
+===== CPython 3.13 impl=pyspy timer=-
+phase 100 cpu 1.104 phase 250 cpu 1.236 phase 252 cpu 1.212 phase 260 cpu 1.24 phase 300 cpu 1.255 phase 500 cpu 1.448 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       980
+  250            254      1020
+  252            256       910
+  260            264      1010
+  300            304       930
+  500            504      1020
+other stacks:
+total ms 5870

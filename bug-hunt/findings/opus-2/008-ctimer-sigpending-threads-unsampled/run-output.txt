@@ -1,0 +1,21 @@
+== ctimer-limit64-1949961: sigpending limit (64, 64) uid 4242; configure True; timer_create WARN lines: 137
+ 2026-12-03T04:16:36.677Z WARN  Pyroscope::Signal > failed to start the timer of thread 74: Resource temporarily unavailable (os error 11)
+ctimer-limit64-1949961: uploads 1, threads 200, cpu 13.16s, expected ~1316 samples, worker_spin samples 388 (29.5%)
+   other 1  <module> ; Thread.start
+   threads with 0 samples: 137 of 200; their measured CPU 8.89s (~889 samples expected)
+   threads with samples: 63, cpu 4.27s, samples 388 (90.9% of their expected)
+== itimer-limit64-1949961: sigpending limit (64, 64) uid 4242; configure True; timer_create WARN lines: 0
+itimer-limit64-1949961: uploads 1, threads 200, cpu 15.10s, expected ~1510 samples, worker_spin samples 753 (49.9%)
+   other 5  Barrier._wait ; Condition.wait_for ; Condition.wait
+   other 2  <module> ; Thread.join ; Thread._wait_for_tstate_lock
+   other 2  Event.set ; Condition.notify_all ; Condition.notify
+   other 1  Barrier._release ; Condition.notify_all ; Condition.notify
+   threads with 0 samples: 6 of 200; their measured CPU 0.25s (~25 samples expected)
+   threads with samples: 194, cpu 14.84s, samples 753 (50.7% of their expected)
+== ctimer-defaultlimit-1949961: sigpending limit (123800, 123800) uid 4242; configure True; timer_create WARN lines: 0
+ctimer-defaultlimit-1949961: uploads 1, threads 200, cpu 15.54s, expected ~1554 samples, worker_spin samples 1458 (93.8%)
+   other 1  Barrier._wait ; Condition.wait_for ; Condition.wait
+   other 1  <module> ; Thread.start
+   threads with 0 samples: 0 of 200; their measured CPU 0.00s (~0 samples expected)
+   threads with samples: 200, cpu 15.54s, samples 1458 (93.8% of their expected)
+logs: /tmp/sigpend.g2di/res

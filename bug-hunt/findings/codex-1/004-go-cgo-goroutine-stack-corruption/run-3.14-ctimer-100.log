@@ -1,0 +1,7 @@
+SUMMARY 3.14.10 CTimer rate=100 base failed=0/4
+  prof run 1 rc=134: fatal error: traceback did not unwind completely
+  prof run 2 rc=134: fatal error: traceback did not unwind completely
+  prof run 3 rc=134: fatal error: traceback did not unwind completely
+  prof run 4 rc=134: fatal error: traceback did not unwind completely
+SUMMARY 3.14.10 CTimer rate=100 prof failed=4/4
+crash logs: /home/user/.cache/go-repro.DRpz

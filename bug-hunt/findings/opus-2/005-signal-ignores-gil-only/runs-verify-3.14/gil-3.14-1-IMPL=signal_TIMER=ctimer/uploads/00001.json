@@ -1,0 +1,1 @@
+{"path": "/push.v1.PusherService/Push", "recv_time": 1796270290.8148222, "headers": {"user-agent": "pyroscope-rs/pyspy/1.4.0 reqwest", "content-type": "application/proto", "content-encoding": "gzip", "content-length": "500", "accept": "*/*", "host": "127.0.0.1:37771"}}

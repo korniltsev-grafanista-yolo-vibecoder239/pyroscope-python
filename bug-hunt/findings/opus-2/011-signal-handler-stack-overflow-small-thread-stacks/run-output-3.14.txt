@@ -1,0 +1,7 @@
+calibrated: deepest json depth surviving CPython's own SIGPROF handler at 5000 Hz on a 64 KiB thread: 4999
+  depth 4999  none/-: crashed 0/5   last: result {'ok': 0, 'rec': 34329}   
+  depth 4999  default/-: crashed 0/5   last: result {'ok': 0, 'rec': 30263}   
+  depth 4999  pysignal/-: crashed 0/5   last: result {'ok': 0, 'rec': 33137} python handler calls 2   
+  depth 4999  csignal/-: crashed 0/5   last: result {'ok': 0, 'rec': 34374} C handler deliveries 1785   C handler deliveries 1785
+  depth 4999  Signal/CTimer: crashed 0/5   last: result {'ok': 0, 'rec': 37713}   
+  depth 4999  Signal/ITimer: crashed 0/5   last: result {'ok': 0, 'rec': 38276}   

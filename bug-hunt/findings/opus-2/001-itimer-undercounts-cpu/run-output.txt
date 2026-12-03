@@ -1,0 +1,21 @@
+py3.12 ctimer rate=100:   py                           profiled=    4.980s measured_cpu=5.0 ratio=0.996
+py3.12 ctimer rate=1000:   py                           profiled=    4.836s measured_cpu=4.841 ratio=0.999
+py3.12 ctimer rate=5000:   py                           profiled=    4.994s measured_cpu=4.999 ratio=0.999
+py3.12 ctimer rate=10000:   py                           profiled=    4.990s measured_cpu=5.0 ratio=0.998
+py3.12 itimer rate=100:   py                           profiled=    3.010s measured_cpu=4.998 ratio=0.602
+py3.12 itimer rate=1000:   py                           profiled=    2.906s measured_cpu=5.0 ratio=0.581
+py3.12 itimer rate=5000:   py                           profiled=    0.627s measured_cpu=4.998 ratio=0.125
+py3.12 itimer rate=10000:   py                           profiled=    0.317s measured_cpu=4.998 ratio=0.063
+py3.14 ctimer rate=100:   py                           profiled=    4.990s measured_cpu=4.998 ratio=0.998
+py3.14 ctimer rate=1000:   py                           profiled=    4.986s measured_cpu=4.999 ratio=0.997
+py3.14 ctimer rate=5000:   py                           profiled=    4.991s measured_cpu=5.0 ratio=0.998
+py3.14 ctimer rate=10000:   py                           profiled=    4.995s measured_cpu=4.999 ratio=0.999
+py3.14 itimer rate=100:   py                           profiled=    3.100s measured_cpu=5.0 ratio=0.620
+py3.14 itimer rate=1000:   py                           profiled=    4.101s measured_cpu=5.0 ratio=0.820
+py3.14 itimer rate=5000:   py                           profiled=    0.621s measured_cpu=5.0 ratio=0.124
+py3.14 itimer rate=10000:   py                           profiled=    0.320s measured_cpu=5.0 ratio=0.064
+--- kernel-level check without pyroscope (host gcc): SIGPROF deliveries vs thread CPU * rate
+rate=100 threads=1 cpu=5.000 signals=308 expected=500 ratio=0.616
+rate=1000 threads=1 cpu=4.998 signals=3175 expected=4998 ratio=0.635
+rate=5000 threads=1 cpu=4.999 signals=4587 expected=24996 ratio=0.184
+rate=10000 threads=1 cpu=5.000 signals=3097 expected=49997 ratio=0.062

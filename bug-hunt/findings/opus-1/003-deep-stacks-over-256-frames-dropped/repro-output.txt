@@ -1,0 +1,106 @@
+===== CPython 3.10 impl=signal timer=ctimer
+phase 100 cpu 1.003 phase 250 cpu 1.005 phase 252 cpu 1.006 phase 260 cpu 1.001 phase 300 cpu 1.002 phase 500 cpu 1.001 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       990
+  250            254      1000
+  252            256      1000
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      3000ms  [dropped: truncated]
+total ms 5990
+===== CPython 3.10 impl=signal timer=itimer
+phase 100 cpu 1.002 phase 250 cpu 1.004 phase 252 cpu 1.004 phase 260 cpu 1.001 phase 300 cpu 1.002 phase 500 cpu 1.001 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       640
+  250            254       600
+  252            256       640
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      1980ms  [dropped: truncated]
+total ms 3860
+===== CPython 3.10 impl=pyspy timer=-
+phase 100 cpu 1.106 phase 250 cpu 1.216 phase 252 cpu 1.237 phase 260 cpu 1.202 phase 300 cpu 1.272 phase 500 cpu 1.371 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104      1020
+  250            254       940
+  252            256      1060
+  260            264       840
+  300            304      1000
+  500            504       860
+other stacks:
+total ms 5720
+===== CPython 3.12 impl=signal timer=ctimer
+phase 100 cpu 1.004 phase 250 cpu 1.007 phase 252 cpu 1.002 phase 260 cpu 1.001 phase 300 cpu 1.002 phase 500 cpu 1.001 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       990
+  250            254      1010
+  252            256         0
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      3990ms  [dropped: truncated]
+total ms 5990
+===== CPython 3.12 impl=signal timer=itimer
+phase 100 cpu 1.003 phase 250 cpu 1.005 phase 252 cpu 1.001 phase 260 cpu 1.003 phase 300 cpu 1.001 phase 500 cpu 1.002 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       600
+  250            254       610
+  252            256         0
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      2510ms  [dropped: truncated]
+total ms 3720
+===== CPython 3.12 impl=pyspy timer=-
+phase 100 cpu 1.109 phase 250 cpu 1.232 phase 252 cpu 1.261 phase 260 cpu 1.243 phase 300 cpu 1.266 phase 500 cpu 1.367 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104      1070
+  250            254       990
+  252            256      1140
+  260            264      1050
+  300            304       990
+  500            504       840
+other stacks:
+total ms 6080
+===== CPython 3.14 impl=signal timer=ctimer
+phase 100 cpu 1.004 phase 250 cpu 1.007 phase 252 cpu 1.002 phase 260 cpu 1.001 phase 300 cpu 1.002 phase 500 cpu 1.001 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104      1000
+  250            254       990
+  252            256         0
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      3990ms  [dropped: truncated]
+        20ms  <module> ; ... (127 frames)
+total ms 6000
+===== CPython 3.14 impl=signal timer=itimer
+phase 100 cpu 1.001 phase 250 cpu 1.005 phase 252 cpu 1.003 phase 260 cpu 1.001 phase 300 cpu 1.002 phase 500 cpu 1.001 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       600
+  250            254       610
+  252            256         0
+  260            264         0
+  300            304         0
+  500            504         0
+other stacks:
+      2370ms  [dropped: truncated]
+total ms 3580
+===== CPython 3.14 impl=pyspy timer=-
+phase 100 cpu 1.088 phase 250 cpu 1.249 phase 252 cpu 1.237 phase 260 cpu 1.239 phase 300 cpu 1.311 phase 500 cpu 1.432 
+depth  python_frames  ms_with_complete_expected_stack
+  100            104       810
+  250            254      1120
+  252            256      1050
+  260            264      1030
+  300            304      1150
+  500            504      1000
+other stacks:
+total ms 6160

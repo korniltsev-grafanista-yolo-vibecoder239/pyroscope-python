@@ -1,0 +1,8 @@
+import-3.13-CTimer-1755962: samples in spin_<i>: 1500 ms; correct stack 340 ms; WRONG parent 1160 ms (77.3%); other stacks 50 ms
+   correct (digits->N)    340 ms  _call_with_frames_removed@<frozen importlib._bootstrap>:N ; <module>@gen_mod_N.py:N ; outer_N@gen_mod_N.py:N ; spin_N@gen_mod_N.py:N
+   WRONG     10 ms  _call_with_frames_removed@<frozen importlib._bootstrap>:488 ; <module>@gen_mod_4.py:8 ; outer_3@gen_mod_3.py:7 ; spin_3@gen_mod_3.py:4
+   WRONG     10 ms  _call_with_frames_removed@<frozen importlib._bootstrap>:488 ; <module>@gen_mod_112.py:8 ; outer_111@gen_mod_111.py:7 ; spin_111@gen_mod_111.py:4
+   WRONG     10 ms  _call_with_frames_removed@<frozen importlib._bootstrap>:488 ; <module>@gen_mod_69.py:8 ; outer_67@gen_mod_67.py:7 ; spin_67@gen_mod_67.py:4
+   WRONG     10 ms  _call_with_frames_removed@<frozen importlib._bootstrap>:488 ; <module>@gen_mod_243.py:8 ; outer_242@gen_mod_242.py:7 ; spin_242@gen_mod_242.py:4
+   WRONG     10 ms  _call_with_frames_removed@<frozen importlib._bootstrap>:488 ; <module>@gen_mod_41.py:8 ; outer_40@gen_mod_40.py:7 ; spin_40@gen_mod_40.py:4
+raw uploads: /tmp/freed-code.NAg1/ingest

@@ -1,0 +1,10 @@
+== py3.13 TIMER=itimer measured thread CPU {"masked": 1.9339516780000001, "free": 1.930048231}
+   [1440000000]  <module>@sigmask.py:30;Thread.join@threading.py:1095
+   [950000000]  Thread._bootstrap@threading.py:1015;Thread._bootstrap_inner@threading.py:1044;Thread.run@threading.py:995;free@sigmask.py:21;free_leaf@sigmask.py:13
+   [10000000]  <module>@sigmask.py:29;Thread.start@threading.py:982;Event.wait@threading.py:660;Condition.wait@threading.py:359
+== py3.13 TIMER=ctimer measured thread CPU {"masked": 2.320742221, "free": 2.388030516}
+   [2370000000]  Thread._bootstrap@threading.py:1015;Thread._bootstrap_inner@threading.py:1044;Thread.run@threading.py:995;free@sigmask.py:21;free_leaf@sigmask.py:13
+== py3.13 IMPL=pyspy measured thread CPU {"masked": 2.3070144239999997, "free": 2.326935786}
+   [2840000000]  Thread._bootstrap@threading.py:1015;Thread._bootstrap_inner@threading.py:1044;Thread.run@threading.py:995;free@sigmask.py:21;free_leaf@sigmask.py:13
+   [2550000000]  Thread._bootstrap@threading.py:1015;Thread._bootstrap_inner@threading.py:1044;Thread.run@threading.py:995;masked@sigmask.py:17;masked_leaf@sigmask.py:10
+   [10000000]  Thread._bootstrap@threading.py:1015;Thread._bootstrap_inner@threading.py:1044;Thread.run@threading.py:995;free@sigmask.py:21

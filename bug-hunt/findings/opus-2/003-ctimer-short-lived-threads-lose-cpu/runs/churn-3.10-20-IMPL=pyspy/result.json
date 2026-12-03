@@ -1,0 +1,1 @@
+{"rate": 100, "timer": "ctimer", "impl": "pyspy", "workers": "churn:1", "main": "none", "main_cpu": 3.945299999999485e-05, "per_kind_cpu": {"churn": 6.059556383999996}, "per_kind_n": {"churn": 301}, "process_cpu": 6.1590248690000005, "wall": 6.056431809993228, "t_start": 1796270171.1339264, "t_end": 1796270177.1991057, "py": "3.10.22 (main, Oct  6 2026, 02:05:33) [GCC 14.2.0]"}

@@ -1,0 +1,14 @@
+### python 3.10 impl=pyspy timer=ctimer
+  total 1.19s
+     0.41s  34.5%  _bootstrap ; _bootstrap_inner ; run ; w_timer ; burn
+     0.39s  32.8%  _bootstrap ; _bootstrap_inner ; run ; w_lib ; burn
+     0.39s  32.8%  _bootstrap ; _bootstrap_inner ; run ; w_plain ; burn
+  shares {'w_timer': 0.345, 'w_lib': 0.328, 'w_plain': 0.328}
+PASS
+### python 3.14 impl=pyspy timer=ctimer
+  total 1.09s
+     0.40s  36.7%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; w_lib ; burn
+     0.38s  34.9%  Thread._bootstrap ; Thread._bootstrap_inner ; Timer.run ; w_timer ; burn
+     0.31s  28.4%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; w_plain ; burn
+  shares {'w_timer': 0.349, 'w_lib': 0.367, 'w_plain': 0.284}
+PASS

@@ -1,0 +1,6 @@
+tail N=100 BURN=0.020 SLEEP=0.000 timer=CTimer rate=1000 expected_cpu=2.00s reported=1.13s (incl. dropped 0.00s) ratio=0.56 pushes=100 dropped={}
+tail N=100 BURN=0.020 SLEEP=0.050 timer=CTimer rate=1000 expected_cpu=2.00s reported=1.87s (incl. dropped 0.00s) ratio=0.93 pushes=100 dropped={}
+tail N=100 BURN=0.020 SLEEP=0.000 timer=ITimer rate=1000 expected_cpu=2.00s reported=0.80s (incl. dropped 0.00s) ratio=0.40 pushes=100 dropped={}
+tail N=100 BURN=0.020 SLEEP=0.050 timer=ITimer rate=1000 expected_cpu=2.00s reported=1.06s (incl. dropped 0.00s) ratio=0.53 pushes=100 dropped={}
+backlog NTHREADS=12 SECS=3.0 DRAIN_FIRST= timer=CTimer rate=1000 expected_cpu=10.36s reported=10.31s (incl. dropped 0.04s) ratio=0.99 pushes=3 dropped={'[dropped: contentions]': 44000000}
+backlog NTHREADS=12 SECS=3.0 DRAIN_FIRST=3 timer=CTimer rate=1000 expected_cpu=23.24s reported=23.21s (incl. dropped 0.10s) ratio=1.00 pushes=4 dropped={'[dropped: contentions]': 100000000}

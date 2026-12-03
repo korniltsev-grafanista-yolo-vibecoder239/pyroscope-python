@@ -1,0 +1,4 @@
+depth 584 none/-: failed 0/3 (last rc=0) result {'ok': 76841, 'rec': 0} 
+depth 584 pysignal/-: failed 0/3 (last rc=0) result {'ok': 78793, 'rec': 0} python handler calls 2 
+depth 584 Signal/CTimer: failed 3/3 (last rc=139) 
+depth 584 Signal/ITimer: failed 3/3 (last rc=139) 

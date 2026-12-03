@@ -1,0 +1,6 @@
+### python 3.12 configure-from=thread impl=signal timer=ctimer parent_run=1
+child pid=19 get_native_id(main)=19 main_thread().native_id=13
+ 2026-12-03T04:38:08.556Z WARN  Pyroscope::Signal > failed to start the timer of thread 13: Invalid argument (os error 22)
+  child total 0.29s
+     0.29s 100.0%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; child_helper ; burn_cpu
+FAIL: expected <module> ; child_main ; burn_cpu ~1.0s (~77%) + <bootstrap> ; child_helper ; burn_cpu ~0.3s

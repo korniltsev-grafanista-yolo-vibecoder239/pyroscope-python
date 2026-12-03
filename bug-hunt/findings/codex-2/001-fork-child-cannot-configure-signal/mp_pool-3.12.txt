@@ -1,0 +1,15 @@
+### 3.12 MP=default
+workers [18, 19]
+workload exit code 0
+== parent total=500000000 (0.50s)
+  230000000  46.0% <module>:27 ; parent_burn:17
+  200000000  40.0% <module>:20 ; parent_burn:17
+### 3.12 MP=spawn
+workers [19, 22]
+workload exit code 0
+== parent total=890000000 (0.89s)
+  460000000  51.7% <module>:20 ; parent_burn:17
+  360000000  40.4% <module>:27 ; parent_burn:17
+--
+== worker total=1060000000 (1.06s)
+  1060000000 100.0% <module>:1 ; spawn_main:122 ; _main:135 ; BaseProcess._bootstrap:314 ; BaseProcess.run:108 ; _process_worker:264 ; _process_chunk:213 ; task:12 ; worker_burn:9

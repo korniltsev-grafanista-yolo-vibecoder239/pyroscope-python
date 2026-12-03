@@ -1,0 +1,10 @@
+== py3.10 single foreign thread with current_thread():  native profiled= 2.480s measured_cpu=2.484 ratio=0.998  py profiled= 2.460s measured_cpu=2.471 ratio=0.995 
+== py3.10 sequential foreign threads a,b:  a profiled= 1.980s measured_cpu=1.989 ratio=0.995  b profiled= 0.000s measured_cpu=1.999 ratio=0.000  idents {'a': (128127289722560, 15, '_DummyThread', 15), 'b': (128127289722560, 16, '_DummyThread', 15)}
+== py3.11 single foreign thread with current_thread():  native profiled= 2.470s measured_cpu=2.477 ratio=0.997  py profiled= 2.480s measured_cpu=2.485 ratio=0.998 
+== py3.11 sequential foreign threads a,b:  a profiled= 1.990s measured_cpu=2.0 ratio=0.995  b profiled= 0.000s measured_cpu=2.0 ratio=0.000  idents {'a': (134984833693376, 15, '_DummyThread', 15), 'b': (134984833693376, 16, '_DummyThread', 15)}
+== py3.12 single foreign thread with current_thread():  native profiled= 2.380s measured_cpu=2.392 ratio=0.995  py profiled= 2.400s measured_cpu=2.411 ratio=0.995 
+== py3.12 sequential foreign threads a,b:  a profiled= 1.940s measured_cpu=1.943 ratio=0.998  b profiled= 0.000s measured_cpu=1.921 ratio=0.000  idents {'a': (135567777691328, 15, '_DummyThread', 15), 'b': (135567777691328, 16, '_DummyThread', 15)}
+== py3.13 single foreign thread with current_thread():  native profiled= 2.310s measured_cpu=2.319 ratio=0.996  py profiled= 2.330s measured_cpu=2.345 ratio=0.993 
+== py3.13 sequential foreign threads a,b:  a profiled= 1.990s measured_cpu=1.996 ratio=0.997  b profiled= 1.990s measured_cpu=2.0 ratio=0.995  idents {'a': (132241738872512, 15, '_DummyThread', 15), 'b': (132241738872512, 16, '_DummyThread', 16)}
+== py3.14 single foreign thread with current_thread():  native profiled= 2.450s measured_cpu=2.463 ratio=0.995  py profiled= 2.470s measured_cpu=2.48 ratio=0.996 
+== py3.14 sequential foreign threads a,b:  a profiled= 1.970s measured_cpu=1.98 ratio=0.995  b profiled= 1.990s measured_cpu=1.998 ratio=0.996  idents {'a': (132515797563072, 15, '_DummyThread', 15), 'b': (132515797563072, 16, '_DummyThread', 16)}

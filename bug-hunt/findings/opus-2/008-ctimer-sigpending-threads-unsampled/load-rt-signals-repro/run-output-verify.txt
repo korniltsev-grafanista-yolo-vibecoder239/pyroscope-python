@@ -1,0 +1,14 @@
+== container default: ulimit -i = 123800
+== py3.12 sigpending=1000000, 40 busy threads, each with its own leaf (6 s, ~150 ms CPU each)
+SigQ (queued/limit) = 45/1000000 rt queued ok = 0
+  WARN lines: 0
+threads=40 zero_sample_threads=0 [] min/median ratio=0.9/0.96
+== py3.12 sigpending=32, 40 busy threads, each with its own leaf (6 s, ~150 ms CPU each)
+SigQ (queued/limit) = 32/32 rt queued ok = 0
+  WARN lines: 20
+threads=40 zero_sample_threads=20 ['leaf_24', 'leaf_37', 'leaf_21', 'leaf_28', 'leaf_31', 'leaf_34', 'leaf_35', 'leaf_22', 'leaf_23', 'leaf_36', 'leaf_30', 'lea
+== py3.12 sigpending=200, 0 profiled threads, app queues 100 realtime signals to itself
+SigQ (queued/limit) = 121/200 rt queued ok = 100
+== py3.12 sigpending=200, 150 profiled threads, app queues 100 realtime signals to itself
+pthread_kill failed [Errno 11] Resource temporarily unavailable
+SigQ (queued/limit) = 200/200 rt queued ok = 37

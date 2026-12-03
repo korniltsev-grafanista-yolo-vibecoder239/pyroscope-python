@@ -1,0 +1,24 @@
+py3.12 thread_cpu=3ms IMPL=signal TIMER=ctimer:  churn profiled= 0.000s measured_cpu=5.814 ratio=0.000 
+py3.12 thread_cpu=3ms IMPL=pyspy:  churn profiled= 5.570s measured_cpu=5.829 ratio=0.955 
+py3.12 thread_cpu=8ms IMPL=signal TIMER=ctimer:  churn profiled= 0.000s measured_cpu=5.981 ratio=0.000 
+py3.12 thread_cpu=8ms IMPL=pyspy:  churn profiled= 5.690s measured_cpu=5.983 ratio=0.951 
+py3.12 thread_cpu=15ms IMPL=signal TIMER=ctimer:  churn profiled= 3.910s measured_cpu=6.018 ratio=0.650 
+py3.12 thread_cpu=15ms IMPL=pyspy:  churn profiled= 5.790s measured_cpu=6.012 ratio=0.963 
+py3.12 thread_cpu=20ms IMPL=signal TIMER=ctimer:  churn profiled= 3.220s measured_cpu=6.065 ratio=0.531 
+py3.12 thread_cpu=20ms IMPL=pyspy:  churn profiled= 5.520s measured_cpu=6.061 ratio=0.911 
+py3.12 thread_cpu=50ms IMPL=signal TIMER=ctimer:  churn profiled= 4.760s measured_cpu=6.026 ratio=0.790 
+py3.12 thread_cpu=50ms IMPL=pyspy:  churn profiled= 5.430s measured_cpu=6.03 ratio=0.901 
+py3.10 thread_cpu=3ms IMPL=signal TIMER=ctimer:  churn profiled= 0.000s measured_cpu=5.858 ratio=0.000 
+py3.10 thread_cpu=3ms IMPL=pyspy:  churn profiled= 5.030s measured_cpu=5.772 ratio=0.871 
+py3.10 thread_cpu=8ms IMPL=signal TIMER=ctimer:  churn profiled= 0.000s measured_cpu=5.892 ratio=0.000 
+py3.10 thread_cpu=8ms IMPL=pyspy:  churn profiled= 5.390s measured_cpu=5.99 ratio=0.900 
+py3.10 thread_cpu=15ms IMPL=signal TIMER=ctimer:  churn profiled= 3.810s measured_cpu=5.966 ratio=0.639 
+py3.10 thread_cpu=15ms IMPL=pyspy:  churn profiled= 5.940s measured_cpu=5.96 ratio=0.997 
+py3.10 thread_cpu=20ms IMPL=signal TIMER=ctimer:  churn profiled= 3.100s measured_cpu=5.987 ratio=0.518 
+py3.10 thread_cpu=20ms IMPL=pyspy:  churn profiled= 5.970s measured_cpu=6.06 ratio=0.985 
+py3.10 thread_cpu=50ms IMPL=signal TIMER=ctimer:  churn profiled= 4.850s measured_cpu=6.032 ratio=0.804 
+py3.10 thread_cpu=50ms IMPL=pyspy:  churn profiled= 5.380s measured_cpu=5.83 ratio=0.923 
+py3.14 thread_cpu=3ms IMPL=signal TIMER=ctimer:  churn profiled= 0.000s measured_cpu=5.671 ratio=0.000 
+py3.14 thread_cpu=3ms IMPL=pyspy:  churn profiled= 5.180s measured_cpu=5.64 ratio=0.919 
+py3.14 thread_cpu=8ms IMPL=signal TIMER=ctimer:  churn profiled= 0.000s measured_cpu=5.891 ratio=0.000 
+py3.14 thread_cpu=8ms IMPL=pyspy:  churn profiled= 4.770s measured_cpu=5.408 ratio=0.882 

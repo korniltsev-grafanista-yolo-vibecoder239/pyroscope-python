@@ -1,0 +1,3 @@
+import-3.14-CTimer-1734552: samples in spin_<i>: 1510 ms; correct stack 410 ms; WRONG parent 1100 ms (72.8%); other stacks 40 ms
+import-3.14-CTimer-1735302: samples in spin_<i>: 1500 ms; correct stack 250 ms; WRONG parent 1250 ms (83.3%); other stacks 60 ms
+import-3.14-CTimer-1736160: samples in spin_<i>: 1490 ms; correct stack 470 ms; WRONG parent 1020 ms (68.5%); other stacks 60 ms

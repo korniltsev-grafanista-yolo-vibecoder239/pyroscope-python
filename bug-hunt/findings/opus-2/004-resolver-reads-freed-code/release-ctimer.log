@@ -1,0 +1,19 @@
+pushes=11 total_ns=9990000000 good=99.33% misattributed=0.37% other=0.30%
+  MISATTRIBUTED    4000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_1;dyn_2_8041
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_1;dyn_2_819
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_1;dyn_0_4931
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_0;dyn_1_7268
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_3;dyn_1_7580
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_0;dyn_1_9964
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_0;dyn_1_9955
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_2;dyn_1_10528
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_0;dyn_3_10387
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_0;dyn_2_12166
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_1;dyn_2_11104
+  MISATTRIBUTED    2000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_3;dyn_1_13487
+  MISATTRIBUTED    1000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_1;dyn_3_827
+  MISATTRIBUTED    1000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_1;dyn_3_831
+  MISATTRIBUTED    1000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;worker_0;dyn_3_834
+  other           29000000 [dropped: resolve_error]
+  other            1000000 Thread._bootstrap;Thread._bootstrap_inner;_install_stack_threads.<locals>._delete
+RESULT misattributed_ns=37000000

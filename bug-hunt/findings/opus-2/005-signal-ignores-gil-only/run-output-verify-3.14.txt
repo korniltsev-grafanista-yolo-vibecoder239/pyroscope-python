@@ -1,0 +1,6 @@
+py3.14 IMPL=signal TIMER=ctimer gil_only=1:  hash profiled= 2.460s measured_cpu=2.474 ratio=0.994  py profiled= 5.750s measured_cpu=5.773 ratio=0.996 
+py3.14 IMPL=signal TIMER=ctimer gil_only=0:  hash profiled= 2.580s measured_cpu=2.59 ratio=0.996  py profiled= 5.960s measured_cpu=5.967 ratio=0.999 
+py3.14 IMPL=signal TIMER=itimer gil_only=1:  hash profiled= 1.440s measured_cpu=2.606 ratio=0.553  py profiled= 3.570s measured_cpu=5.976 ratio=0.597 
+py3.14 IMPL=signal TIMER=itimer gil_only=0:  [dropped: no_thread_state] profiled= 0.010s measured_cpu=None ratio=-  hash profiled= 1.350s measured_cpu=2.443 ratio=0.553  py profiled= 3.600s measured_cpu=5.723 ratio=0.629 
+py3.14 IMPL=pyspy gil_only=1:  hash profiled= 0.050s measured_cpu=2.417 ratio=0.021  py profiled= 5.740s measured_cpu=5.652 ratio=1.016 
+py3.14 IMPL=pyspy gil_only=0:  hash profiled= 2.430s measured_cpu=2.555 ratio=0.951  py profiled= 5.570s measured_cpu=5.905 ratio=0.943 

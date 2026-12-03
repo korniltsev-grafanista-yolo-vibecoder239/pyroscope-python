@@ -1,0 +1,1 @@
+{'rate': 100, 'timer': 'ctimer', 'impl': 'pyspy', 'workers': '', 'main': 'none', 'main_cpu': 0, 'per_kind_cpu': {'native': 2.488089908, 'py': 2.496622551}, 'process_cpu': 4.934680602, 'wall': 4.906504839003901}

@@ -1,0 +1,4 @@
+== py3.11 single foreign thread with current_thread():  native profiled= 2.360s measured_cpu=2.364 ratio=0.998  py profiled= 2.380s measured_cpu=2.386 ratio=0.997 
+== py3.11 sequential foreign threads a,b:  a profiled= 1.920s measured_cpu=1.928 ratio=0.996  b profiled= 0.000s measured_cpu=1.915 ratio=0.000  idents {'a': (134984833693376, 15, '_DummyThread', 15), 'b': (134984833693376, 16, '_DummyThread', 15)}
+== py3.13 single foreign thread with current_thread():  native profiled= 2.430s measured_cpu=2.439 ratio=0.996  py profiled= 2.450s measured_cpu=2.458 ratio=0.997 
+== py3.13 sequential foreign threads a,b:  a profiled= 1.990s measured_cpu=1.994 ratio=0.998  b profiled= 1.990s measured_cpu=1.999 ratio=0.996  idents {'a': (132241738872512, 15, '_DummyThread', 15), 'b': (132241738872512, 16, '_DummyThread', 16)}

@@ -1,0 +1,20 @@
+== hook check: is threading.Thread._set_native_id wrapped after configure() in each round?
+round 0 rc=0
+configure True Thread._set_native_id = _install_stack_threads.<locals>._set_native_id pyroscope
+round 1 rc=0
+configure True Thread._set_native_id = Thread._set_native_id threading
+== profile check (Python 3.11, CTimer)
+configure returned True
+shutdown returned True in 0.01s
+round 0 rc=0
+configure returned True
+shutdown returned True in 0.01s
+round 1 rc=0
+-- round 0
+[main] thread_name=MainThread cpu=1.963s expected~196 samples; thread total 195, expected-stack 195
+[worker] thread_name=worker-thread cpu=1.944s expected~194 samples; thread total 194, expected-stack 194
+PASS
+-- round 1
+[main] thread_name=MainThread cpu=1.947s expected~195 samples; thread total 194, expected-stack 194
+[worker] thread_name=worker-thread cpu=1.932s expected~193 samples; thread total 0, expected-stack 0
+FAIL: worker: no samples for worker

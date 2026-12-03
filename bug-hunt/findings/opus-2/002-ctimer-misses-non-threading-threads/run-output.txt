@@ -1,0 +1,55 @@
+== py3.10 IMPL=signal TIMER=ctimer : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    2.500s measured_cpu=2.51 ratio=0.996
+  raw                          profiled=    0.000s measured_cpu=2.5 ratio=0.000
+== py3.10 IMPL=signal TIMER=ctimer : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    0.000s measured_cpu=2.476 ratio=0.000
+  py                           profiled=    2.460s measured_cpu=2.469 ratio=0.996
+== py3.10 IMPL=signal TIMER=itimer : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    1.530s measured_cpu=2.461 ratio=0.622
+  raw                          profiled=    1.490s measured_cpu=2.456 ratio=0.607
+== py3.10 IMPL=signal TIMER=itimer : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    1.710s measured_cpu=2.488 ratio=0.687
+  py                           profiled=    1.450s measured_cpu=2.485 ratio=0.584
+== py3.10 IMPL=pyspy : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    2.190s measured_cpu=2.509 ratio=0.873
+  raw                          profiled=    2.460s measured_cpu=2.505 ratio=0.982
+== py3.10 IMPL=pyspy : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    2.600s measured_cpu=2.488 ratio=1.045
+  py                           profiled=    2.530s measured_cpu=2.497 ratio=1.013
+== py3.12 IMPL=signal TIMER=ctimer : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    2.490s measured_cpu=2.5 ratio=0.996
+  raw                          profiled=    0.000s measured_cpu=2.508 ratio=0.000
+== py3.12 IMPL=signal TIMER=ctimer : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    0.000s measured_cpu=2.487 ratio=0.000
+  py                           profiled=    2.490s measured_cpu=2.499 ratio=0.996
+== py3.12 IMPL=signal TIMER=itimer : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    1.570s measured_cpu=2.486 ratio=0.632
+  raw                          profiled=    1.420s measured_cpu=2.498 ratio=0.568
+== py3.12 IMPL=signal TIMER=itimer : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    1.680s measured_cpu=2.445 ratio=0.687
+  py                           profiled=    1.550s measured_cpu=2.446 ratio=0.634
+== py3.12 IMPL=pyspy : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    2.420s measured_cpu=2.511 ratio=0.964
+  raw                          profiled=    2.480s measured_cpu=2.491 ratio=0.996
+== py3.12 IMPL=pyspy : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    2.360s measured_cpu=2.512 ratio=0.940
+  py                           profiled=    2.490s measured_cpu=2.499 ratio=0.996
+== py3.14 IMPL=signal TIMER=ctimer : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    2.490s measured_cpu=2.503 ratio=0.995
+  raw                          profiled=    0.000s measured_cpu=2.498 ratio=0.000
+== py3.14 IMPL=signal TIMER=ctimer : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    0.000s measured_cpu=2.503 ratio=0.000
+  py                           profiled=    2.500s measured_cpu=2.509 ratio=0.996
+== py3.14 IMPL=signal TIMER=itimer : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    1.550s measured_cpu=2.504 ratio=0.619
+  raw                          profiled=    1.350s measured_cpu=2.505 ratio=0.539
+== py3.14 IMPL=signal TIMER=itimer : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    1.580s measured_cpu=2.509 ratio=0.630
+  py                           profiled=    1.430s measured_cpu=2.504 ratio=0.571
+== py3.14 IMPL=pyspy : _thread.start_new_thread worker (raw) vs threading.Thread worker (py)
+  py                           profiled=    2.530s measured_cpu=2.508 ratio=1.009
+  raw                          profiled=    2.250s measured_cpu=2.505 ratio=0.898
+== py3.14 IMPL=pyspy : native pthread calling into Python via ctypes callback (native) vs threading.Thread (py)
+  native                       profiled=    2.510s measured_cpu=2.507 ratio=1.001
+  py                           profiled=    2.400s measured_cpu=2.497 ratio=0.961
+EXIT 0

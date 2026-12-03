@@ -1,0 +1,21 @@
+exec-3.10-CTimer-1706356: samples in spin_<i>: 1000 ms; correct stack 450 ms; WRONG parent 550 ms (55.0%); other stacks 500 ms
+import-3.10-CTimer-1706356: samples in spin_<i>: 1310 ms; correct stack 220 ms; WRONG parent 1090 ms (83.2%); other stacks 230 ms
+exec-3.10-ITimer-1706356: samples in spin_<i>: 650 ms; correct stack 220 ms; WRONG parent 430 ms (66.2%); other stacks 290 ms
+import-3.10-ITimer-1706356: samples in spin_<i>: 1110 ms; correct stack 250 ms; WRONG parent 860 ms (77.5%); other stacks 200 ms
+exec-3.11-CTimer-1706356: samples in spin_<i>: 1490 ms; correct stack 370 ms; WRONG parent 1120 ms (75.2%); other stacks 10 ms
+import-3.11-CTimer-1706356: samples in spin_<i>: 1480 ms; correct stack 260 ms; WRONG parent 1220 ms (82.4%); other stacks 40 ms
+exec-3.11-ITimer-1706356: samples in spin_<i>: 910 ms; correct stack 150 ms; WRONG parent 760 ms (83.5%); other stacks 30 ms
+import-3.11-ITimer-1706356: samples in spin_<i>: 900 ms; correct stack 250 ms; WRONG parent 650 ms (72.2%); other stacks 30 ms
+exec-3.12-CTimer-1706356: samples in spin_<i>: 1460 ms; correct stack 190 ms; WRONG parent 1270 ms (87.0%); other stacks 40 ms
+import-3.12-CTimer-1706356: samples in spin_<i>: 1430 ms; correct stack 420 ms; WRONG parent 1010 ms (70.6%); other stacks 110 ms
+exec-3.12-ITimer-1706356: samples in spin_<i>: 960 ms; correct stack 300 ms; WRONG parent 660 ms (68.8%); other stacks 10 ms
+import-3.12-ITimer-1706356: samples in spin_<i>: 970 ms; correct stack 240 ms; WRONG parent 730 ms (75.3%); other stacks 50 ms
+exec-3.13-CTimer-1706356: samples in spin_<i>: 1490 ms; correct stack 410 ms; WRONG parent 1080 ms (72.5%); other stacks 20 ms
+import-3.13-CTimer-1706356: samples in spin_<i>: 1490 ms; correct stack 400 ms; WRONG parent 1090 ms (73.2%); other stacks 60 ms
+exec-3.13-ITimer-1706356: samples in spin_<i>: 870 ms; correct stack 230 ms; WRONG parent 640 ms (73.6%); other stacks 20 ms
+import-3.13-ITimer-1706356: samples in spin_<i>: 1020 ms; correct stack 220 ms; WRONG parent 800 ms (78.4%); other stacks 20 ms
+exec-3.14-CTimer-1706356: samples in spin_<i>: 1480 ms; correct stack 400 ms; WRONG parent 1080 ms (73.0%); other stacks 30 ms
+import-3.14-CTimer-1706356: samples in spin_<i>: 1490 ms; correct stack 380 ms; WRONG parent 1110 ms (74.5%); other stacks 60 ms
+exec-3.14-ITimer-1706356: samples in spin_<i>: 780 ms; correct stack 210 ms; WRONG parent 570 ms (73.1%); other stacks 40 ms
+import-3.14-ITimer-1706356: samples in spin_<i>: 1460 ms; correct stack 300 ms; WRONG parent 1160 ms (79.5%); other stacks 60 ms
+raw uploads: /tmp/freed-code.suH8/ingest

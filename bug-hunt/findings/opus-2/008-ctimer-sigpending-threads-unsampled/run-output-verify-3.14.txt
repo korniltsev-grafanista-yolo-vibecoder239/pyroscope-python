@@ -1,0 +1,19 @@
+== ctimer-limit64-1970121: sigpending limit (64, 64) uid 4242; configure True; timer_create WARN lines: 137
+ 2026-12-03T04:18:02.604Z WARN  Pyroscope::Signal > failed to start the timer of thread 74: Resource temporarily unavailable (os error 11)
+ctimer-limit64-1970121: uploads 1, threads 200, cpu 13.87s, expected ~1387 samples, worker_spin samples 422 (30.4%)
+   other 1  <module> ; Thread.start
+   threads with 0 samples: 137 of 200; their measured CPU 9.31s (~931 samples expected)
+   threads with samples: 63, cpu 4.56s, samples 422 (92.6% of their expected)
+== itimer-limit64-1970121: sigpending limit (64, 64) uid 4242; configure True; timer_create WARN lines: 0
+itimer-limit64-1970121: uploads 1, threads 200, cpu 11.71s, expected ~1171 samples, worker_spin samples 620 (52.9%)
+   other 2  <module> ; Thread.start
+   other 1  Barrier._wait ; Condition.wait_for ; Condition.wait
+   other 1  [dropped: no_thread_state]
+   threads with 0 samples: 8 of 200; their measured CPU 0.28s (~28 samples expected)
+   threads with samples: 192, cpu 11.43s, samples 620 (54.2% of their expected)
+== ctimer-defaultlimit-1970121: sigpending limit (123800, 123800) uid 4242; configure True; timer_create WARN lines: 0
+ctimer-defaultlimit-1970121: uploads 1, threads 200, cpu 13.28s, expected ~1328 samples, worker_spin samples 1220 (91.9%)
+   other 1  <module> ; Thread.start
+   threads with 0 samples: 0 of 200; their measured CPU 0.00s (~0 samples expected)
+   threads with samples: 200, cpu 13.28s, samples 1220 (91.9% of their expected)
+logs: /home/user/.cache/opus-2/sigpend.rSGg/res

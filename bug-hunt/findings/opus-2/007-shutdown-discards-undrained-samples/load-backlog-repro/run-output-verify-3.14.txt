@@ -1,0 +1,44 @@
+== py3.14 run1 TAIL=0
+  upload ('00001.bin', 1796271140951738947, 5000691337, 46814500000)
+  upload ('00002.bin', 1796271145952430284, 5000896352, 50082000000)
+  upload ('00003.bin', 1796271150953326636, 9911356, 125000000)
+  [dropped: buffer_dropped]    profiled=    3.404s measured_cpu=None ratio=-
+  [dropped: contentions]       profiled=    0.670s measured_cpu=None ratio=-
+  hash                         profiled=   92.947s measured_cpu=114.646 ratio=0.811
+  ACCOUNTING measured_worker_cpu=114.646s profiled_worker=92.947s drop_markers=4.074s unaccounted(silent)=17.625s (15.4%)
+== py3.14 run1 TAIL=3
+  upload ('00001.bin', 1796271153952373327, 5000294566, 38293500000)
+  upload ('00002.bin', 1796271158952667893, 5004319636, 39369500000)
+  upload ('00003.bin', 1796271163956987529, 3006498529, 7428000000)
+  [dropped: contentions]       profiled=    0.365s measured_cpu=None ratio=-
+  hash                         profiled=   84.724s measured_cpu=85.1 ratio=0.996
+  ACCOUNTING measured_worker_cpu=85.100s profiled_worker=84.724s drop_markers=0.365s unaccounted(silent)=0.010s (0.0%)
+== py3.14 run2 TAIL=0
+  upload ('00001.bin', 1796271169792742602, 5001852311, 46733500000)
+  upload ('00002.bin', 1796271174794594913, 5000865272, 63562000000)
+  upload ('00003.bin', 1796271179795460185, 4556340, 111000000)
+  [dropped: buffer_dropped]    profiled=   16.534s measured_cpu=None ratio=-
+  [dropped: contentions]       profiled=    0.726s measured_cpu=None ratio=-
+  hash                         profiled=   93.147s measured_cpu=129.118 ratio=0.721
+  ACCOUNTING measured_worker_cpu=129.118s profiled_worker=93.147s drop_markers=17.259s unaccounted(silent)=18.711s (14.5%)
+== py3.14 run2 TAIL=3
+  upload ('00001.bin', 1796271182626600391, 5001890703, 47559000000)
+  upload ('00002.bin', 1796271187628491094, 5003504794, 45341000000)
+  upload ('00003.bin', 1796271192631995888, 3007103904, 17197000000)
+  [dropped: buffer_dropped]    profiled=    1.614s measured_cpu=None ratio=-
+  [dropped: contentions]       profiled=    0.564s measured_cpu=None ratio=-
+  hash                         profiled=  107.918s measured_cpu=110.107 ratio=0.980
+  ACCOUNTING measured_worker_cpu=110.107s profiled_worker=107.918s drop_markers=2.178s unaccounted(silent)=0.012s (0.0%)
+== py3.14 run3 TAIL=0
+  upload ('00001.bin', 1796271201566706505, 5018731777, 40331500000)
+  upload ('00002.bin', 1796271206585438282, 4994383989, 42902000000)
+  [dropped: contentions]       profiled=    0.463s measured_cpu=None ratio=-
+  hash                         profiled=   82.770s measured_cpu=86.067 ratio=0.962
+  ACCOUNTING measured_worker_cpu=86.067s profiled_worker=82.770s drop_markers=0.463s unaccounted(silent)=2.833s (3.3%)
+== py3.14 run3 TAIL=3
+  upload ('00001.bin', 1796271214677959145, 5002590994, 45324500000)
+  upload ('00002.bin', 1796271219680550139, 5001789661, 45021500000)
+  upload ('00003.bin', 1796271224682339800, 3005836160, 16202500000)
+  [dropped: contentions]       profiled=    0.638s measured_cpu=None ratio=-
+  hash                         profiled=  105.909s measured_cpu=106.56 ratio=0.994
+  ACCOUNTING measured_worker_cpu=106.560s profiled_worker=105.909s drop_markers=0.638s unaccounted(silent)=0.013s (0.0%)

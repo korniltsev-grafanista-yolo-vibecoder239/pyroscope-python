@@ -1,0 +1,205 @@
+=================================================================
+==10==ERROR: AddressSanitizer: heap-use-after-free on address 0x6d433484dc48 at pc 0x6c23308a7056 bp 0x6c232f612530 sp 0x6c232f612528
+READ of size 8 at 0x6d433484dc48 thread T2
+    #0 0x6c23308a7055 in <pyroscope_python_resolve::Resolver<pyroscope_python_resolve::PYO3Types>>::resolve_stack _native.1276938c22cda8fd-cgu.09
+    #1 0x6c23308761c2 in std::sys::backtrace::__rust_begin_short_backtrace::<<_native::signal_backend::Signal>::new::{closure#1}, ()> _native.1276938c22cda8fd-cgu.05
+    #2 0x6c2330888123 in std::panicking::catch_unwind::do_call::<core::panic::unwind_safe::AssertUnwindSafe<std::thread::lifecycle::spawn_unchecked<<_native::signal_backend::Signal>::new::{closure#1}, ()>::{closure#1}::{closure#0}>, ()> _native.1276938c22cda8fd-cgu.06
+    #3 0x6c233088db24 in __rust_try _native.1276938c22cda8fd-cgu.06
+    #4 0x6c2330889a33 in <std::thread::lifecycle::spawn_unchecked<<_native::signal_backend::Signal>::new::{closure#1}, ()>::{closure#1} as core::ops::function::FnOnce<()>>::call_once::{shim:vtable#0} _native.1276938c22cda8fd-cgu.06
+    #5 0x6c2331281562 in <alloc::boxed::Box<dyn core::ops::function::FnOnce<(), Output = ()> + core::marker::Send> as core::ops::function::FnOnce<()>>::call_once std.c71f5863ee20eed1-cgu.15
+    #6 0x6c2331208169 in <std::sys::thread::unix::Thread>::new::thread_start std.c71f5863ee20eed1-cgu.04
+    #7 0x5cf69fef6c4a in asan_thread_start(void*) asan_interceptors.cpp.o
+    #8 0x70233531bdb9  (/usr/lib/x86_64-linux-gnu/libc.so.6+0xa3db9) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #9 0x7023353af393 in clone (/usr/lib/x86_64-linux-gnu/libc.so.6+0x137393) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+
+0x6d433484dc48 is located 8 bytes inside of 288-byte region [0x6d433484dc40,0x6d433484dd60)
+freed by thread T8 here:
+    #0 0x5cf69fef919a in free (/usr/local/bin/python3.14+0xd319a) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x7023359a87f3 in _Py_Dealloc /tmp/cpython/Objects/object.c:3220:5
+    #2 0x7023359118c2 in Py_DECREF /tmp/cpython/./Include/refcount.h:421:9
+    #3 0x7023359118c2 in func_dealloc /tmp/cpython/Objects/funcobject.c:1271:5
+    #4 0x7023359a87f3 in _Py_Dealloc /tmp/cpython/Objects/object.c:3220:5
+    #5 0x70233596ceda in Py_DECREF /tmp/cpython/./Include/refcount.h:421:9
+    #6 0x70233596ceda in Py_XDECREF /tmp/cpython/./Include/refcount.h:528:9
+    #7 0x70233596ceda in dictkeys_decref /tmp/cpython/Objects/dictobject.c:463:17
+    #8 0x70233595a71a in clear_lock_held /tmp/cpython/Objects/dictobject.c
+    #9 0x702335962c78 in PyDict_Clear /tmp/cpython/Objects/dictobject.c:3085:5
+    #10 0x702335962c78 in dict_tp_clear /tmp/cpython/Objects/dictobject.c:4790:5
+    #11 0x702335ccee98 in delete_garbage /tmp/cpython/Python/gc.c:1093:24
+    #12 0x702335ccee98 in gc_collect_main /tmp/cpython/Python/gc.c:1508:5
+    #13 0x702335ce48dd in _Py_HandlePending /tmp/cpython/Python/ceval_gil.c:1399:9
+    #14 0x702335c29098 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:2421:31
+    #15 0x702335c0ad90 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #16 0x702335c0ad90 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #17 0x7023358a6259 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #18 0x7023358a6259 in _PyObject_VectorcallPrepend /tmp/cpython/Objects/call.c:852:20
+    #19 0x702335c94626 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #20 0x702335c94626 in context_run /tmp/cpython/Python/context.c:796:29
+    #21 0x702335c2cdf8 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:3746:35
+    #22 0x702335c0ad90 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #23 0x702335c0ad90 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #24 0x7023358a6259 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #25 0x7023358a6259 in _PyObject_VectorcallPrepend /tmp/cpython/Objects/call.c:852:20
+    #26 0x702335eee8ca in thread_run /tmp/cpython/./Modules/_threadmodule.c:359:21
+    #27 0x702335daea3c in pythread_wrapper /tmp/cpython/Python/thread_pthread.h:242:5
+    #28 0x5cf69fef6c4a in asan_thread_start(void*) asan_interceptors.cpp.o
+
+previously allocated by thread T6 here:
+    #0 0x5cf69fef9438 in malloc (/usr/local/bin/python3.14+0xd3438) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x70233599d2a8 in _PyObject_NewVar /tmp/cpython/Objects/object.c:568:26
+    #2 0x7023358adb75 in _PyCode_New /tmp/cpython/Objects/codeobject.c:748:10
+    #3 0x702335be41ae in makecode /tmp/cpython/Python/assemble.c:657:10
+    #4 0x702335be41ae in _PyAssemble_MakeCodeObject /tmp/cpython/Python/assemble.c:797:14
+    #5 0x702335c8c7a2 in optimize_and_assemble_code_unit /tmp/cpython/Python/compile.c:1451:10
+    #6 0x702335c8c7a2 in _PyCompile_OptimizeAndAssemble /tmp/cpython/Python/compile.c:1479:12
+    #7 0x702335c6712f in codegen_function_body /tmp/cpython/Python/codegen.c:1398:24
+    #8 0x702335c6712f in codegen_function /tmp/cpython/Python/codegen.c:1490:15
+    #9 0x702335c5f492 in codegen_visit_stmt /tmp/cpython/Python/codegen.c
+    #10 0x702335c5caa1 in codegen_body /tmp/cpython/Python/codegen.c:914:9
+    #11 0x702335c8e2f0 in compiler_codegen /tmp/cpython/Python/compile.c
+    #12 0x702335c8ca09 in compiler_mod /tmp/cpython/Python/compile.c:859:9
+    #13 0x702335c8ca09 in _PyAST_Compile /tmp/cpython/Python/compile.c:1492:24
+    #14 0x702335d729aa in Py_CompileStringObject /tmp/cpython/Python/pythonrun.c:1574:10
+    #15 0x702335bfeaeb in builtin_compile_impl /tmp/cpython/Python/bltinmodule.c:883:14
+    #16 0x702335bfeaeb in builtin_compile /tmp/cpython/Python/clinic/bltinmodule.c.h:369:20
+    #17 0x702335c28e79 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:2385:35
+    #18 0x702335c0ad90 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #19 0x702335c0ad90 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #20 0x7023358a6259 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #21 0x7023358a6259 in _PyObject_VectorcallPrepend /tmp/cpython/Objects/call.c:852:20
+    #22 0x702335c94626 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #23 0x702335c94626 in context_run /tmp/cpython/Python/context.c:796:29
+    #24 0x702335c2cdf8 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:3746:35
+    #25 0x702335c0ad90 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #26 0x702335c0ad90 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #27 0x7023358a6259 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #28 0x7023358a6259 in _PyObject_VectorcallPrepend /tmp/cpython/Objects/call.c:852:20
+    #29 0x702335eee8ca in thread_run /tmp/cpython/./Modules/_threadmodule.c:359:21
+    #30 0x702335daea3c in pythread_wrapper /tmp/cpython/Python/thread_pthread.h:242:5
+    #31 0x5cf69fef6c4a in asan_thread_start(void*) asan_interceptors.cpp.o
+
+Thread T2 created by T0 here:
+    #0 0x5cf69fedc9a5 in pthread_create (/usr/local/bin/python3.14+0xb69a5) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x6c2331203c5d in <std::sys::thread::unix::Thread>::new std.c71f5863ee20eed1-cgu.04
+    #2 0x6c2330884b42 in std::thread::lifecycle::spawn_unchecked::<<_native::signal_backend::Signal>::new::{closure#1}, ()> _native.1276938c22cda8fd-cgu.06
+    #3 0x6c23308bbab0 in <std::thread::builder::Builder>::spawn_unchecked::<<_native::signal_backend::Signal>::new::{closure#1}, ()> _native.1276938c22cda8fd-cgu.11
+    #4 0x6c2330883e7d in std::thread::functions::spawn::<<_native::signal_backend::Signal>::new::{closure#1}, ()> _native.1276938c22cda8fd-cgu.06
+    #5 0x6c23308f35f6 in <_native::signal_backend::Signal>::new _native.1276938c22cda8fd-cgu.15
+    #6 0x6c2330894338 in <_native::pyroscope::PyroscopeAgentBuilder>::build _native.1276938c22cda8fd-cgu.07
+    #7 0x6c23308f7797 in _native::ffikit::run _native.1276938c22cda8fd-cgu.15
+    #8 0x6c233083e8ac in _native::initialize_agent _native.1276938c22cda8fd-cgu.01
+    #9 0x6c2330842fe9 in _native::__pyfunction_initialize_agent _native.1276938c22cda8fd-cgu.01
+    #10 0x6c23308f0fbe in std::panicking::catch_unwind::do_call::<pyo3::impl_::trampoline::trampoline<pyo3::impl_::trampoline::fastcall_cfunction_with_keywords::inner::{closure#0}, *mut pyo3_ffi::object::PyObject>::{closure#0}, core::result::Result<*mut pyo3_ffi::object::PyObject, pyo3::err::PyErr>> _native.1276938c22cda8fd-cgu.15
+    #11 0x6c23308f97c4 in __rust_try _native.1276938c22cda8fd-cgu.15
+    #12 0x6c23308ed102 in pyo3::impl_::trampoline::trampoline::<pyo3::impl_::trampoline::fastcall_cfunction_with_keywords::inner::{closure#0}, *mut pyo3_ffi::object::PyObject> _native.1276938c22cda8fd-cgu.15
+    #13 0x6c23308ef031 in pyo3::impl_::trampoline::fastcall_cfunction_with_keywords::<<_native::initialize_agent::MakeDef>::_PYO3_DEF::Def> _native.1276938c22cda8fd-cgu.15
+    #14 0x7023358a29ec in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #15 0x7023358a29ec in PyObject_Vectorcall /tmp/cpython/Objects/call.c:327:12
+    #16 0x702335c2c118 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:1621:35
+    #17 0x702335c0a390 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #18 0x702335c0a390 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #19 0x702335c0a390 in PyEval_EvalCode /tmp/cpython/Python/ceval.c:990:21
+    #20 0x702335d73c5a in run_eval_code_obj /tmp/cpython/Python/pythonrun.c:1403:12
+    #21 0x702335d73c5a in run_mod /tmp/cpython/Python/pythonrun.c:1497:19
+    #22 0x702335d6dabb in _PyRun_File /tmp/cpython/Python/pythonrun.c:1330:15
+    #23 0x702335d6dabb in _PyRun_SimpleFile /tmp/cpython/Python/pythonrun.c:539:15
+    #24 0x702335d6d0f1 in _PyRun_AnyFile /tmp/cpython/Python/pythonrun.c:84:18
+    #25 0x702335de5127 in pymain_run_file_obj /tmp/cpython/Modules/main.c:441:24
+    #26 0x702335de5127 in pymain_run_file /tmp/cpython/Modules/main.c:462:20
+    #27 0x702335de38fb in pymain_run_python /tmp/cpython/Modules/main.c:757:21
+    #28 0x702335de38fb in Py_RunMain /tmp/cpython/Modules/main.c:844:5
+    #29 0x702335de446b in pymain_main /tmp/cpython/Modules/main.c:874:12
+    #30 0x702335de45d2 in Py_BytesMain /tmp/cpython/Modules/main.c:898:12
+    #31 0x7023352a2600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #32 0x7023352a2717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #33 0x5cf69fe53374 in _start (/usr/local/bin/python3.14+0x2d374) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+
+Thread T8 created by T0 here:
+    #0 0x5cf69fedc9a5 in pthread_create (/usr/local/bin/python3.14+0xb69a5) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x702335dacf64 in do_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:291:14
+    #2 0x702335dacbb1 in PyThread_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:333:9
+    #3 0x702335eede80 in ThreadHandle_start /tmp/cpython/./Modules/_threadmodule.c:445:9
+    #4 0x702335eede80 in do_start_new_thread /tmp/cpython/./Modules/_threadmodule.c:1874:9
+    #5 0x702335eec149 in thread_PyThread_start_joinable_thread /tmp/cpython/./Modules/_threadmodule.c:1997:14
+    #6 0x702335994507 in cfunction_call /tmp/cpython/Objects/methodobject.c:564:18
+    #7 0x7023358a1501 in _PyObject_MakeTpCall /tmp/cpython/Objects/call.c:242:18
+    #8 0x702335c26db0 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:3229:35
+    #9 0x702335c0a390 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #10 0x702335c0a390 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #11 0x702335c0a390 in PyEval_EvalCode /tmp/cpython/Python/ceval.c:990:21
+    #12 0x702335d73c5a in run_eval_code_obj /tmp/cpython/Python/pythonrun.c:1403:12
+    #13 0x702335d73c5a in run_mod /tmp/cpython/Python/pythonrun.c:1497:19
+    #14 0x702335d6dabb in _PyRun_File /tmp/cpython/Python/pythonrun.c:1330:15
+    #15 0x702335d6dabb in _PyRun_SimpleFile /tmp/cpython/Python/pythonrun.c:539:15
+    #16 0x702335d6d0f1 in _PyRun_AnyFile /tmp/cpython/Python/pythonrun.c:84:18
+    #17 0x702335de5127 in pymain_run_file_obj /tmp/cpython/Modules/main.c:441:24
+    #18 0x702335de5127 in pymain_run_file /tmp/cpython/Modules/main.c:462:20
+    #19 0x702335de38fb in pymain_run_python /tmp/cpython/Modules/main.c:757:21
+    #20 0x702335de38fb in Py_RunMain /tmp/cpython/Modules/main.c:844:5
+    #21 0x702335de446b in pymain_main /tmp/cpython/Modules/main.c:874:12
+    #22 0x702335de45d2 in Py_BytesMain /tmp/cpython/Modules/main.c:898:12
+    #23 0x7023352a2600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #24 0x7023352a2717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #25 0x5cf69fe53374 in _start (/usr/local/bin/python3.14+0x2d374) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+
+Thread T6 created by T0 here:
+    #0 0x5cf69fedc9a5 in pthread_create (/usr/local/bin/python3.14+0xb69a5) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x702335dacf64 in do_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:291:14
+    #2 0x702335dacbb1 in PyThread_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:333:9
+    #3 0x702335eede80 in ThreadHandle_start /tmp/cpython/./Modules/_threadmodule.c:445:9
+    #4 0x702335eede80 in do_start_new_thread /tmp/cpython/./Modules/_threadmodule.c:1874:9
+    #5 0x702335eec149 in thread_PyThread_start_joinable_thread /tmp/cpython/./Modules/_threadmodule.c:1997:14
+    #6 0x702335994507 in cfunction_call /tmp/cpython/Objects/methodobject.c:564:18
+    #7 0x7023358a1501 in _PyObject_MakeTpCall /tmp/cpython/Objects/call.c:242:18
+    #8 0x702335c26db0 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:3229:35
+    #9 0x702335c0a390 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #10 0x702335c0a390 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #11 0x702335c0a390 in PyEval_EvalCode /tmp/cpython/Python/ceval.c:990:21
+    #12 0x702335d73c5a in run_eval_code_obj /tmp/cpython/Python/pythonrun.c:1403:12
+    #13 0x702335d73c5a in run_mod /tmp/cpython/Python/pythonrun.c:1497:19
+    #14 0x702335d6dabb in _PyRun_File /tmp/cpython/Python/pythonrun.c:1330:15
+    #15 0x702335d6dabb in _PyRun_SimpleFile /tmp/cpython/Python/pythonrun.c:539:15
+    #16 0x702335d6d0f1 in _PyRun_AnyFile /tmp/cpython/Python/pythonrun.c:84:18
+    #17 0x702335de5127 in pymain_run_file_obj /tmp/cpython/Modules/main.c:441:24
+    #18 0x702335de5127 in pymain_run_file /tmp/cpython/Modules/main.c:462:20
+    #19 0x702335de38fb in pymain_run_python /tmp/cpython/Modules/main.c:757:21
+    #20 0x702335de38fb in Py_RunMain /tmp/cpython/Modules/main.c:844:5
+    #21 0x702335de446b in pymain_main /tmp/cpython/Modules/main.c:874:12
+    #22 0x702335de45d2 in Py_BytesMain /tmp/cpython/Modules/main.c:898:12
+    #23 0x7023352a2600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #24 0x7023352a2717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #25 0x5cf69fe53374 in _start (/usr/local/bin/python3.14+0x2d374) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+
+SUMMARY: AddressSanitizer: heap-use-after-free _native.1276938c22cda8fd-cgu.09 in <pyroscope_python_resolve::Resolver<pyroscope_python_resolve::PYO3Types>>::resolve_stack
+Shadow bytes around the buggy address:
+  0x6d433484d980: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x6d433484da00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x6d433484da80: fa fa fa fa fa fa fa fa fd fd fd fd fd fd fd fd
+  0x6d433484db00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x6d433484db80: fd fd fd fd fd fd fd fd fd fd fd fd fa fa fa fa
+=>0x6d433484dc00: fa fa fa fa fa fa fa fa fd[fd]fd fd fd fd fd fd
+  0x6d433484dc80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x6d433484dd00: fd fd fd fd fd fd fd fd fd fd fd fd fa fa fa fa
+  0x6d433484dd80: fa fa fa fa fa fa fa fa fd fd fd fd fd fd fd fd
+  0x6d433484de00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x6d433484de80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==10==ABORTING

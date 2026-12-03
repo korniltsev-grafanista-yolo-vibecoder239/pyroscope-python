@@ -1,0 +1,3 @@
+configure -> True signal ctimer 3.12.16
+{"cpu": {"0": 0.07673578299999999}, "process_cpu": 0.08508473899999999, "work_cpu": 0.056150000000000005}
+exit=0

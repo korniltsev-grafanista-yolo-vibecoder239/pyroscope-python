@@ -1,0 +1,10 @@
+configure -> True signal ctimer 3.12.16
+phase a 0.601
+phase b 0.601
+phase two 0.601
+phase A 0.602
+phase B 0.601
+phase outer 0.601
+phase uni 0.602
+phase fg 0.601
+exit=0

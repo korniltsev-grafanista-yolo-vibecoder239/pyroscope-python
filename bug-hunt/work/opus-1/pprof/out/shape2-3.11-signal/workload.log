@@ -1,0 +1,8 @@
+configure -> True signal ctimer 3.11.18
+phase_init 0.896
+phase_sorted 0.928
+phase_gen 0.937
+phase_async 0.929
+phase_prop 0.726
+phase_comp 0.959
+exit=0

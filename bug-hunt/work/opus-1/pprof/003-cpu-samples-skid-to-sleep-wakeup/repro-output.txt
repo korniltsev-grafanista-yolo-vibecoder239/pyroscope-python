@@ -1,0 +1,70 @@
+===== CPython 3.10 impl=signal timer=ctimer rate=100
+work cpu (calls x burst) 0.225s
+process cpu 0.329s  sum thread cpu 0.318s  profile total 0.270s  weight in tN_work 0.110s  ratio work-weight/thread-cpu 0.35
+       160ms  59.3%  <thread bootstrap> ; run
+       110ms  40.7%  <thread bootstrap> ; run ; tN_work
+expected share of tN_work in the profile >= 71% (work cpu / thread cpu); observed 41%
+===== CPython 3.10 impl=signal timer=ctimer rate=1000
+work cpu (calls x burst) 0.208s
+process cpu 0.274s  sum thread cpu 0.267s  profile total 0.167s  weight in tN_work 0.033s  ratio work-weight/thread-cpu 0.12
+       134ms  80.2%  <thread bootstrap> ; run
+        33ms  19.8%  <thread bootstrap> ; run ; tN_work
+expected share of tN_work in the profile >= 78% (work cpu / thread cpu); observed 20%
+===== CPython 3.10 impl=signal timer=itimer rate=100
+work cpu (calls x burst) 0.214s
+process cpu 0.296s  sum thread cpu 0.288s  profile total 0.010s  weight in tN_work 0.010s  ratio work-weight/thread-cpu 0.03
+        10ms 100.0%  _bootstrap ; _bootstrap_inner ; run ; run ; tN_work
+expected share of tN_work in the profile >= 74% (work cpu / thread cpu); observed 100%
+===== CPython 3.10 impl=pyspy timer=- rate=100
+work cpu (calls x burst) 0.220s
+process cpu 0.354s  sum thread cpu 0.310s  profile total 1.030s  weight in tN_work 0.990s  ratio work-weight/thread-cpu 3.20
+       990ms  96.1%  _bootstrap ; _bootstrap_inner ; run ; run ; tN_work
+        40ms   3.9%  _bootstrap ; _bootstrap_inner ; run ; run
+expected share of tN_work in the profile >= 71% (work cpu / thread cpu); observed 96%
+===== CPython 3.12 impl=signal timer=ctimer rate=100
+work cpu (calls x burst) 0.220s
+process cpu 0.316s  sum thread cpu 0.306s  profile total 0.270s  weight in tN_work 0.080s  ratio work-weight/thread-cpu 0.26
+       190ms  70.4%  <thread bootstrap> ; run
+        80ms  29.6%  <thread bootstrap> ; run ; tN_work
+expected share of tN_work in the profile >= 72% (work cpu / thread cpu); observed 30%
+===== CPython 3.12 impl=signal timer=ctimer rate=1000
+work cpu (calls x burst) 0.220s
+process cpu 0.322s  sum thread cpu 0.311s  profile total 0.284s  weight in tN_work 0.016s  ratio work-weight/thread-cpu 0.05
+       268ms  94.4%  <thread bootstrap> ; run
+        16ms   5.6%  <thread bootstrap> ; run ; tN_work
+expected share of tN_work in the profile >= 71% (work cpu / thread cpu); observed 6%
+===== CPython 3.12 impl=signal timer=itimer rate=100
+work cpu (calls x burst) 0.220s
+process cpu 0.319s  sum thread cpu 0.308s  profile total 0.050s  weight in tN_work 0.010s  ratio work-weight/thread-cpu 0.03
+        20ms  40.0%  <thread bootstrap> ; run
+        20ms  40.0%  [dropped: no_thread_state]
+        10ms  20.0%  <thread bootstrap> ; run ; tN_work
+expected share of tN_work in the profile >= 71% (work cpu / thread cpu); observed 20%
+===== CPython 3.12 impl=pyspy timer=- rate=100
+work cpu (calls x burst) 0.221s
+process cpu 0.350s  sum thread cpu 0.308s  profile total 0.770s  weight in tN_work 0.750s  ratio work-weight/thread-cpu 2.44
+       750ms  97.4%  <thread bootstrap> ; run ; tN_work
+        20ms   2.6%  <thread bootstrap> ; run
+expected share of tN_work in the profile >= 72% (work cpu / thread cpu); observed 97%
+===== CPython 3.14 impl=signal timer=ctimer rate=100
+work cpu (calls x burst) 0.220s
+process cpu 0.324s  sum thread cpu 0.313s  profile total 0.260s  weight in tN_work 0.050s  ratio work-weight/thread-cpu 0.16
+       210ms  80.8%  <thread bootstrap> ; run
+        50ms  19.2%  <thread bootstrap> ; run ; tN_work
+expected share of tN_work in the profile >= 70% (work cpu / thread cpu); observed 19%
+===== CPython 3.14 impl=signal timer=ctimer rate=1000
+work cpu (calls x burst) 0.220s
+process cpu 0.324s  sum thread cpu 0.312s  profile total 0.254s  weight in tN_work 0.066s  ratio work-weight/thread-cpu 0.21
+       188ms  74.0%  <thread bootstrap> ; run
+        66ms  26.0%  <thread bootstrap> ; run ; tN_work
+expected share of tN_work in the profile >= 71% (work cpu / thread cpu); observed 26%
+===== CPython 3.14 impl=signal timer=itimer rate=100
+work cpu (calls x burst) 0.215s
+process cpu 0.310s  sum thread cpu 0.299s  profile total 0.040s  weight in tN_work 0.000s  ratio work-weight/thread-cpu 0.00
+        40ms 100.0%  <thread bootstrap> ; run
+expected share of tN_work in the profile >= 72% (work cpu / thread cpu); observed 0%
+===== CPython 3.14 impl=pyspy timer=- rate=100
+work cpu (calls x burst) 0.212s
+process cpu 0.323s  sum thread cpu 0.281s  profile total 0.430s  weight in tN_work 0.430s  ratio work-weight/thread-cpu 1.53
+       430ms 100.0%  <thread bootstrap> ; run ; tN_work
+expected share of tN_work in the profile >= 75% (work cpu / thread cpu); observed 100%

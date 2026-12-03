@@ -1,0 +1,10 @@
+configure -> True signal itimer 3.10.22
+phase a 0.576
+phase b 0.581
+phase two 0.591
+phase A 0.579
+phase B 0.54
+phase outer 0.595
+phase uni 0.561
+phase fg 0.426
+exit=0

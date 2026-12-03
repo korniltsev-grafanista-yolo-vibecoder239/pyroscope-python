@@ -1,0 +1,8 @@
+configure -> True pyspy - 3.10.22
+phase 100 cpu 1.106
+phase 250 cpu 1.216
+phase 252 cpu 1.237
+phase 260 cpu 1.202
+phase 300 cpu 1.272
+phase 500 cpu 1.371
+exit=0

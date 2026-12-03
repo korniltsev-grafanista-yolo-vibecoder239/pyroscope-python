@@ -1,0 +1,12 @@
+configure -> True pyspy ctimer 3.12.16
+phase 50 cpu 1.048
+phase 250 cpu 1.246
+phase 251 cpu 1.215
+phase 252 cpu 1.24
+phase 253 cpu 1.203
+phase 254 cpu 1.205
+phase 255 cpu 1.227
+phase 256 cpu 1.212
+phase 300 cpu 1.262
+phase 2000 cpu 2.01
+exit=0

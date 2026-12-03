@@ -1,0 +1,8 @@
+configure -> True pyspy ctimer 3.13.18
+phase_init 0.766
+phase_sorted 0.947
+phase_gen 0.985
+phase_async 0.976
+phase_prop 0.971
+phase_comp 0.995
+exit=0

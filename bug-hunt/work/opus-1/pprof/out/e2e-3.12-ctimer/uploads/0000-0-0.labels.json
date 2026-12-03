@@ -1,0 +1,1 @@
+{"__name__": "process_cpu", "service_name": "shape312ctimer", "otel.scope.name": "com.grafana.pyroscope/python", "otel.scope.version": "1.4.0", "process.runtime.name": "cpython", "process.runtime.version": "3.12.16"}

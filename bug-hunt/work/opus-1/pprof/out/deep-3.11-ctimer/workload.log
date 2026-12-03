@@ -1,0 +1,8 @@
+configure -> True signal ctimer 3.11.18
+phase 250 cpu 0.485
+phase 251 cpu 0.503
+phase 252 cpu 0.501
+phase 253 cpu 0.494
+phase 254 cpu 0.499
+phase 255 cpu 0.498
+exit=0

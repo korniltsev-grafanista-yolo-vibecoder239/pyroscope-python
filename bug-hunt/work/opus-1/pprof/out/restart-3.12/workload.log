@@ -1,0 +1,5 @@
+configure -> True signal ctimer 3.12.16
+session1 stopped
+configure -> True signal ctimer 3.12.16
+session2 stopped
+exit=0

@@ -1,0 +1,15 @@
+== 3.12 MASK=prof impl=signal timer=ctimer
+grand total 0
+== 3.12 MASK=prof impl=signal timer=itimer
+2510000000 100.0%  <module> (/w/mask1.py:26) ; main_wait (/w/mask1.py:22) ; Thread.join (/usr/local/lib/python3.12/threading.py:1149) ; Thread._wait_for_tstate_lock (/usr/local/lib/python3.12/threading.py:1169)  {}
+grand total 2510000000
+== 3.12 MASK=none impl=signal timer=itimer
+1380000000  51.7%  Thread._bootstrap (/usr/local/lib/python3.12/threading.py:1032) ; Thread._bootstrap_inner (/usr/local/lib/python3.12/threading.py:1075) ; Thread.run (/usr/local/lib/python3.12/threading.py:1012) ; worker (/w/mask1.py:20) ; worker_cpu (/w/mas
+1280000000  47.9%  Thread._bootstrap (/usr/local/lib/python3.12/threading.py:1032) ; Thread._bootstrap_inner (/usr/local/lib/python3.12/threading.py:1075) ; Thread.run (/usr/local/lib/python3.12/threading.py:1012) ; worker (/w/mask1.py:20) ; worker_cpu (/w/mas
+10000000   0.4%  Thread._bootstrap (/usr/local/lib/python3.12/threading.py:1032) ; Thread._bootstrap_inner (/usr/local/lib/python3.12/threading.py:1075) ; Thread.run (/usr/local/lib/python3.12/threading.py:1012) ; worker (/w/mask1.py:20) ; worker_cpu (/w/mask1
+grand total 2670000000
+== 3.12 MASK=prof impl=pyspy timer=ctimer
+1920000000  51.1%  Thread._bootstrap (/usr/local/lib/python3.12/threading.py:1032) ; Thread._bootstrap_inner (/usr/local/lib/python3.12/threading.py:1075) ; Thread.run (/usr/local/lib/python3.12/threading.py:1012) ; worker (/w/mask1.py:20) ; worker_cpu (/w/mas
+1540000000  41.0%  Thread._bootstrap (/usr/local/lib/python3.12/threading.py:1032) ; Thread._bootstrap_inner (/usr/local/lib/python3.12/threading.py:1075) ; Thread.run (/usr/local/lib/python3.12/threading.py:1012) ; worker (/w/mask1.py:20) ; worker_cpu (/w/mas
+90000000   2.4%  Thread._bootstrap (/usr/local/lib/python3.12/threading.py:1032) ; Thread._bootstrap_inner (/usr/local/lib/python3.12/threading.py:1075) ; Thread.run (/usr/local/lib/python3.12/threading.py:1012) ; worker (/w/mask1.py:20) ; worker_cpu (/w/mask1
+80000000   2.1%  Thread._bootstrap (/usr/local/lib/python3.12/threading.py:1032) ; Thread._bootstrap_inner (/usr/local/lib/python3.12/threading.py:1075) ; Thread.run (/usr/local/lib/python3.12/threading.py:1012) ; worker (/w/mask1.py:20) ; worker_cpu (/w/mask1

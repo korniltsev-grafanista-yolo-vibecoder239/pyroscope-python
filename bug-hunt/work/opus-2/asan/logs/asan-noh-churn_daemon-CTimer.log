@@ -1,0 +1,19 @@
+daemon threads 6947
+decoded profile: pushes=7 total_ns=1537000000 process_cpu_s=7.29 wall_s=6.00
+     730000000  47.5% <module>;main;s_churn_daemon;Thread.start
+     323000000  21.0% <module>;main;s_churn_daemon
+     141000000   9.2% <module>;main;s_churn_daemon;Thread.__init__
+      77000000   5.0% <module>;main;s_churn_daemon;Thread.__init__;__init__;Event.__init__;__init__;Condition.__init__
+      63000000   4.1% <module>;main;s_churn_daemon;Thread.__init__;_newname
+      48000000   3.1% <module>;main;s_churn_daemon;Thread.__init__;_make_invoke_excepthook
+      39000000   2.5% <module>;main;s_churn_daemon;active_count
+      33000000   2.1% <module>;main;s_churn_daemon;Thread.__init__;WeakSet.add
+      26000000   1.7% <module>;main;s_churn_daemon;Thread.__init__;__init__;Event.__init__
+      13000000   0.8% <module>;main;s_churn_daemon;WeakSet.__init__.<locals>._remove
+      13000000   0.8% <module>;main;s_churn_daemon;Thread.start;Event.wait;Condition.wait;Condition._acquire_restore
+      12000000   0.8% <module>;main;s_churn_daemon;Thread.start;Event.wait;Condition.__exit__
+      11000000   0.7% <module>;main;s_churn_daemon;Thread.start;Event.wait;Condition.wait
+       4000000   0.3% <module>;main;s_churn_daemon;Thread.start;Event.wait
+       3000000   0.2% <module>;main;s_churn_daemon;Thread.start;Thread.daemon
+       1000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;burn
+SUMMARY scen=churn_daemon timer=CTimer rate=1000 total_s=1.54 cpu_s=7.29 ratio=0.21 stacks=16 dropped={}

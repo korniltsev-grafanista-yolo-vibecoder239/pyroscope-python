@@ -1,0 +1,9 @@
+lifecycle counters {'configured': 146, 'shutdown': 146}
+decoded profile: pushes=68 total_ns=157000000 process_cpu_s=11.19 wall_s=10.29
+      77000000  49.0% [dropped: no_thread_state]
+      76000000  48.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_concurrent_lifecycle.<locals>.burner;burn
+       1000000   0.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;burn
+       1000000   0.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_concurrent_lifecycle.<locals>.hammer;configure;configure
+       1000000   0.6% 
+       1000000   0.6% <module>;main;s_concurrent_lifecycle
+SUMMARY scen=concurrent_lifecycle timer=ITimer rate=1000 total_s=0.16 cpu_s=11.19 ratio=0.01 stacks=6 dropped={'[dropped: no_thread_state]': 77000000}

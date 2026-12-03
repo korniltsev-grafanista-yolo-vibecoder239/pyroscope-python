@@ -1,0 +1,15 @@
+decoded profile: pushes=16 total_ns=15908000000 process_cpu_s=16.09 wall_s=15.86
+    5003000000  31.4% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__init__
+    3259000000  20.5% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__init__;__del__;burn
+    2536000000  15.9% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__del__;burn
+    2242000000  14.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__init__;<listcomp>
+    2216000000  13.9% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>
+     178000000   1.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__init__;__del__
+     145000000   0.9% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__init__;<listcomp>;__del__;burn
+     131000000   0.8% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__del__
+     112000000   0.7% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;__del__;burn
+      74000000   0.5% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker
+      10000000   0.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__init__;<listcomp>;__del__
+       1000000   0.0% <module>;main;s_gc;<listcomp>;start;wait;wait
+       1000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;__del__
+SUMMARY scen=gc timer=CTimer rate=1000 total_s=15.91 cpu_s=16.09 ratio=0.99 stacks=13 dropped={}

@@ -1,0 +1,11 @@
+decoded profile: pushes=17 total_ns=16234000000 process_cpu_s=16.47 wall_s=16.58
+    8175000000  50.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__init__
+    6028000000  37.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__init__;s_gc.<locals>.Node.__del__;burn
+    1591000000   9.8% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker
+     367000000   2.3% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__init__;s_gc.<locals>.Node.__del__
+      67000000   0.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__del__;burn
+       2000000   0.0% <module>;main;s_gc;Thread.start;Event.wait;Condition.wait
+       2000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__del__
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;Event.is_set
+       1000000   0.0% <module>;main
+SUMMARY scen=gc timer=CTimer rate=1000 total_s=16.23 cpu_s=16.47 ratio=0.99 stacks=9 dropped={}

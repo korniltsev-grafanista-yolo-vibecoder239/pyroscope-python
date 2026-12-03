@@ -1,0 +1,4 @@
+python=3.10.22 REUSE=1 old_tid=11 new_tid=11 posix_timers_while_old_alive=2 new_thread_cpu=2.00s sampled_new_worker=0.00s
+python=3.10.22 REUSE=0 old_tid=11 new_tid=18 posix_timers_while_old_alive=2 new_thread_cpu=2.00s sampled_new_worker=1.99s
+    1340000000 _bootstrap;_bootstrap_inner;_bootstrap_inner;run;new_worker
+     650000000 _bootstrap;_bootstrap_inner;_bootstrap_inner;run;new_worker;<genexpr>

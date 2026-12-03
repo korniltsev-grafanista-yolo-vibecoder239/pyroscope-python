@@ -1,0 +1,27 @@
+decoded profile: pushes=7 total_ns=5945800000 process_cpu_s=6.10 wall_s=6.17
+    1323400000  22.3% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     407900000   6.9% <module>;main;s_asyncio;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     193700000   3.3% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     174900000   2.9% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     165900000   2.8% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     162300000   2.7% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     160900000   2.7% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     154500000   2.6% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     154500000   2.6% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;burn
+     146700000   2.5% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;select
+     144100000   2.4% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     141300000   2.4% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     140900000   2.4% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;burn
+     140300000   2.4% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;burn
+     136400000   2.3% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     134200000   2.3% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     132200000   2.2% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     131300000   2.2% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     131000000   2.2% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;burn
+     119300000   2.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;burn
+     114900000   1.9% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     114000000   1.9% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+     103100000   1.7% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;<lambda>;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+      68200000   1.1% <module>;main;s_asyncio;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;burn
+      59700000   1.0% <module>;main;s_asyncio;run;run_until_complete;run_forever;_run_once;_run;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;acoro;burn
+SUMMARY scen=asyncio timer=CTimer rate=10000 total_s=5.95 cpu_s=6.10 ratio=0.97 stacks=114 dropped={}

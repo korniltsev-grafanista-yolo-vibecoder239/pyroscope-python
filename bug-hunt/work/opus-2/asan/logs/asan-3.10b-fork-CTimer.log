@@ -1,0 +1,10 @@
+/work/stress/stress.py:434: DeprecationWarning: This process (pid=11) is running Pyroscope, use of fork() may lead to deadlocks in the child. Forking after Pyroscope starts is unsupported; configure Pyroscope after forking or call pyroscope.shutdown() before forking. See https://github.com/grafana/pyroscope-python/issues/122 for details.
+  globals()['s_' + SCEN]()
+forks 36
+decoded profile: pushes=7 total_ns=4283000000 process_cpu_s=4.44 wall_s=6.04
+    3545000000  82.8% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;burn
+     734000000  17.1% <module>;main;s_fork
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;is_set
+       1000000   0.0% <module>;main;s_fork;_showwarnmsg;_showwarnmsg_impl;_formatwarnmsg;_formatwarnmsg_impl;getline;getlines;updatecache
+       1000000   0.0% <module>;main;s_fork;_releaseLock
+SUMMARY scen=fork timer=CTimer rate=1000 total_s=4.28 cpu_s=4.44 ratio=0.96 stacks=5 dropped={}

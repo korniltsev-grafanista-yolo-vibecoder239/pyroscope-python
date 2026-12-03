@@ -1,0 +1,10 @@
+restart cycles 55
+decoded profile: pushes=59 total_ns=3697000000 process_cpu_s=10.68 wall_s=9.98
+    3637000000  98.4% _bootstrap;_bootstrap_inner;run;worker;burn
+      48000000   1.3% [dropped: no_thread_state]
+       5000000   0.1% <module>;main;s_restart;configure;configure
+       3000000   0.1% _bootstrap;_bootstrap_inner;run;worker
+       2000000   0.1% <module>;main;s_restart
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;worker;is_set
+       1000000   0.0% _bootstrap;_bootstrap_inner
+SUMMARY scen=restart timer=ITimer rate=1000 total_s=3.70 cpu_s=10.68 ratio=0.35 stacks=7 dropped={'[dropped: no_thread_state]': 48000000}

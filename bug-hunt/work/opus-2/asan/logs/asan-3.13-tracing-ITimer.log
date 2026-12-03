@@ -1,0 +1,27 @@
+decoded profile: pushes=8 total_ns=3952000000 process_cpu_s=6.24 wall_s=6.14
+    1669000000  42.2% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.monitored_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+    1591000000  40.3% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+     209000000   5.3% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.monitored_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;s_tracing.<locals>.monitored_worker.<locals>.<lambda>
+     178000000   4.5% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;s_tracing.<locals>.tracer
+     160000000   4.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;s_tracing.<locals>.monitored_worker.<locals>.<lambda>
+      90000000   2.3% [dropped: no_thread_state]
+      20000000   0.5% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.monitored_worker
+       8000000   0.2% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker
+       3000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.monitored_worker;Event.is_set
+       2000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec
+       2000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.notify_all;Condition.notify
+       2000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.monitored_worker;s_tracing.<locals>.monitored_worker.<locals>.<lambda>
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;configure;configure
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;Event.is_set
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;s_tracing.<locals>.monitored_worker.<locals>.<lambda>
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;s_tracing.<locals>.tracer
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.monitored_worker;rec;rec;rec;rec;rec;rec;rec;s_tracing.<locals>.monitored_worker.<locals>.<lambda>
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.monitored_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_tracing.<locals>.traced_worker;rec;rec;rec;rec;rec;rec;rec
+SUMMARY scen=tracing timer=ITimer rate=1000 total_s=3.95 cpu_s=6.24 ratio=0.63 stacks=29 dropped={'[dropped: no_thread_state]': 90000000}

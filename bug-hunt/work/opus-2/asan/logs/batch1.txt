@@ -1,0 +1,26 @@
+threads CTimer exit=0 asan=0  SUMMARY scen=threads timer=CTimer rate=1000 total_s=12.48 cpu_s=12.71 ratio=0.98 stacks=3 dropped={}
+churn CTimer exit=0 asan=0  SUMMARY scen=churn timer=CTimer rate=1000 total_s=1.34 cpu_s=9.08 ratio=0.15 stacks=20 dropped={}
+churn_daemon CTimer exit=0 asan=0  SUMMARY scen=churn_daemon timer=CTimer rate=1000 total_s=2.05 cpu_s=9.62 ratio=0.21 stacks=17 dropped={}
+restart CTimer exit=0 asan=0  SUMMARY scen=restart timer=CTimer rate=1000 total_s=4.82 cpu_s=10.19 ratio=0.47 stacks=2 dropped={}
+restart_churn CTimer exit=0 asan=0  SUMMARY scen=restart_churn timer=CTimer rate=1000 total_s=0.41 cpu_s=12.12 ratio=0.03 stacks=17 dropped={}
+deep_var CTimer exit=0 asan=0  SUMMARY scen=deep_var timer=CTimer rate=1000 total_s=7.95 cpu_s=8.32 ratio=0.96 stacks=315 dropped={'[dropped: truncated]': 4620000000}
+generators CTimer exit=0 asan=0  SUMMARY scen=generators timer=CTimer rate=1000 total_s=8.00 cpu_s=8.20 ratio=0.98 stacks=56 dropped={}
+asyncio CTimer exit=0 asan=0  SUMMARY scen=asyncio timer=CTimer rate=1000 total_s=8.13 cpu_s=8.45 ratio=0.96 stacks=131 dropped={}
+exceptions CTimer exit=0 asan=0  SUMMARY scen=exceptions timer=CTimer rate=1000 total_s=8.14 cpu_s=8.36 ratio=0.97 stacks=106 dropped={}
+gc CTimer exit=0 asan=0  SUMMARY scen=gc timer=CTimer rate=1000 total_s=10.79 cpu_s=10.93 ratio=0.99 stacks=8 dropped={}
+callbacks CTimer exit=0 asan=0  SUMMARY scen=callbacks timer=CTimer rate=1000 total_s=8.10 cpu_s=8.20 ratio=0.99 stacks=2 dropped={}
+pysignals CTimer exit=0 asan=0  SUMMARY scen=pysignals timer=CTimer rate=1000 total_s=7.99 cpu_s=8.32 ratio=0.96 stacks=10 dropped={}
+fork CTimer exit=0 asan=0  SUMMARY scen=fork timer=CTimer rate=1000 total_s=7.74 cpu_s=8.03 ratio=0.96 stacks=6 dropped={'[dropped: contentions]': 7000000}
+threads ITimer exit=0 asan=0  SUMMARY scen=threads timer=ITimer rate=1000 total_s=8.80 cpu_s=14.03 ratio=0.63 stacks=11 dropped={'[dropped: no_thread_state]': 93000000, '[dropped: contentions]': 1000000}
+churn ITimer exit=0 asan=0  SUMMARY scen=churn timer=ITimer rate=1000 total_s=5.96 cpu_s=6.83 ratio=0.87 stacks=26 dropped={'[dropped: no_thread_state]': 3720000000}
+churn_daemon ITimer exit=0 asan=0  SUMMARY scen=churn_daemon timer=ITimer rate=1000 total_s=8.39 cpu_s=10.04 ratio=0.84 stacks=29 dropped={'[dropped: no_thread_state]': 5406000000}
+restart ITimer exit=0 asan=0  SUMMARY scen=restart timer=ITimer rate=1000 total_s=3.35 cpu_s=9.85 ratio=0.34 stacks=5 dropped={'[dropped: no_thread_state]': 58000000}
+restart_churn ITimer exit=0 asan=0  SUMMARY scen=restart_churn timer=ITimer rate=1000 total_s=3.33 cpu_s=12.84 ratio=0.26 stacks=30 dropped={'[dropped: no_thread_state]': 1843000000, '[dropped: contentions]': 3000000}
+deep_var ITimer exit=0 asan=0  SUMMARY scen=deep_var timer=ITimer rate=1000 total_s=5.30 cpu_s=8.35 ratio=0.64 stacks=334 dropped={'[dropped: truncated]': 2977000000, '[dropped: no_thread_state]': 195000000}
+generators ITimer exit=0 asan=0  SUMMARY scen=generators timer=ITimer rate=1000 total_s=5.04 cpu_s=8.34 ratio=0.60 stacks=59 dropped={'[dropped: no_thread_state]': 44000000}
+asyncio ITimer exit=0 asan=0  SUMMARY scen=asyncio timer=ITimer rate=1000 total_s=5.33 cpu_s=7.99 ratio=0.67 stacks=128 dropped={'[dropped: no_thread_state]': 165000000}
+exceptions ITimer exit=0 asan=0  SUMMARY scen=exceptions timer=ITimer rate=1000 total_s=4.93 cpu_s=7.85 ratio=0.63 stacks=109 dropped={'[dropped: no_thread_state]': 95000000}
+gc ITimer exit=0 asan=0  SUMMARY scen=gc timer=ITimer rate=1000 total_s=8.08 cpu_s=11.57 ratio=0.70 stacks=10 dropped={'[dropped: no_thread_state]': 87000000}
+callbacks ITimer exit=0 asan=0  SUMMARY scen=callbacks timer=ITimer rate=1000 total_s=5.34 cpu_s=8.13 ratio=0.66 stacks=3 dropped={'[dropped: no_thread_state]': 46000000}
+pysignals ITimer exit=0 asan=0  SUMMARY scen=pysignals timer=ITimer rate=1000 total_s=6.18 cpu_s=8.31 ratio=0.74 stacks=15 dropped={'[dropped: no_thread_state]': 166000000}
+fork ITimer exit=0 asan=0  SUMMARY scen=fork timer=ITimer rate=1000 total_s=4.52 cpu_s=8.52 ratio=0.53 stacks=9 dropped={'[dropped: contentions]': 11000000, '[dropped: no_thread_state]': 340000000}

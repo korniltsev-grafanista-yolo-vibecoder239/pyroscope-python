@@ -1,0 +1,13 @@
+decoded profile: pushes=12 total_ns=11851800000 process_cpu_s=12.01 wall_s=11.85
+    4400300000  37.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__del__;burn
+    3401600000  28.7% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>
+    1969000000  16.6% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__init__
+    1582500000  13.4% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__init__;<listcomp>
+     287800000   2.4% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;<listcomp>;__del__
+     109300000   0.9% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker
+      90700000   0.8% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;__del__;burn
+       6600000   0.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;worker;__del__
+       2500000   0.0% <module>;main
+        900000   0.0% <module>;main;s_gc;<listcomp>;start
+        600000   0.0% <module>;main;s_gc;<listcomp>;__init__;__init__;__init__
+SUMMARY scen=gc timer=CTimer rate=10000 total_s=11.85 cpu_s=12.01 ratio=0.99 stacks=11 dropped={}

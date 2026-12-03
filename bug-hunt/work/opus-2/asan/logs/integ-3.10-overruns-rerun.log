@@ -1,0 +1,17 @@
+=== RUN   TestPythonSignalProfilerCTimerOverruns
+    integration_test.go:68: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.overruns.1796272441648563788"}:
+        ;<module>;cpu_bursts 1990000000
+--- PASS: TestPythonSignalProfilerCTimerOverruns (30.68s)
+=== RUN   TestPythonSignalProfilerCTimerOverruns
+    integration_test.go:68: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.overruns.1796272472604487525"}:
+        ;<module>;cpu_bursts 1990000000
+--- PASS: TestPythonSignalProfilerCTimerOverruns (58.43s)
+=== RUN   TestPythonSignalProfilerCTimerOverruns
+    integration_test.go:68: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.overruns.1796272530070539482"}:
+        ;<module>;cpu_bursts 1990000000
+--- PASS: TestPythonSignalProfilerCTimerOverruns (25.89s)
+PASS
+ok  	pyroscope-python-integration-test	115.008s

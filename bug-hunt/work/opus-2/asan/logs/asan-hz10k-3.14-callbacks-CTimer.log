@@ -1,0 +1,7 @@
+decoded profile: pushes=7 total_ns=6107300000 process_cpu_s=6.20 wall_s=6.11
+    4186400000  68.5% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_callbacks.<locals>.worker
+    1918000000  31.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_callbacks.<locals>.worker;s_callbacks.<locals>.cb
+       1500000   0.0% <module>;main;s_callbacks;Thread.start
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;_install_stack_threads.<locals>._delete;Thread._delete
+        400000   0.0% <module>;main;configure;configure
+SUMMARY scen=callbacks timer=CTimer rate=10000 total_s=6.11 cpu_s=6.20 ratio=0.98 stacks=5 dropped={}

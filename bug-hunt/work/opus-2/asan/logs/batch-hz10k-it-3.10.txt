@@ -1,0 +1,5 @@
+callbacks ITimer exit=0 asan=0  SUMMARY scen=callbacks timer=ITimer rate=10000 total_s=0.42 cpu_s=6.13 ratio=0.07 stacks=8 dropped={'[dropped: no_thread_state]': 3900000}
+generators ITimer exit=0 asan=0  SUMMARY scen=generators timer=ITimer rate=10000 total_s=0.36 cpu_s=5.52 ratio=0.06 stacks=60 dropped={'[dropped: no_thread_state]': 6300000}
+exceptions ITimer exit=0 asan=0  SUMMARY scen=exceptions timer=ITimer rate=10000 total_s=0.32 cpu_s=5.03 ratio=0.06 stacks=104 dropped={'[dropped: no_thread_state]': 8300000}
+asyncio ITimer exit=0 asan=0  SUMMARY scen=asyncio timer=ITimer rate=10000 total_s=0.43 cpu_s=6.38 ratio=0.07 stacks=122 dropped={'[dropped: no_thread_state]': 7200000}
+threads ITimer exit=0 asan=0  SUMMARY scen=threads timer=ITimer rate=10000 total_s=0.95 cpu_s=14.92 ratio=0.06 stacks=15 dropped={'[dropped: no_thread_state]': 9500000}

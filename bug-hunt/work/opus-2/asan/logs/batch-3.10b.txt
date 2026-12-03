@@ -1,0 +1,10 @@
+churn CTimer exit=0 asan=0  SUMMARY scen=churn timer=CTimer rate=1000 total_s=2.80 cpu_s=6.62 ratio=0.42 stacks=28 dropped={}
+restart_churn CTimer exit=0 asan=0  SUMMARY scen=restart_churn timer=CTimer rate=1000 total_s=0.37 cpu_s=6.72 ratio=0.05 stacks=16 dropped={}
+fork CTimer exit=0 asan=0  SUMMARY scen=fork timer=CTimer rate=1000 total_s=4.28 cpu_s=4.44 ratio=0.96 stacks=5 dropped={}
+tracing CTimer exit=0 asan=0  SUMMARY scen=tracing timer=CTimer rate=1000 total_s=5.99 cpu_s=6.14 ratio=0.98 stacks=27 dropped={}
+deep CTimer exit=0 asan=0  SUMMARY scen=deep timer=CTimer rate=1000 total_s=5.95 cpu_s=6.54 ratio=0.91 stacks=42 dropped={}
+churn ITimer exit=0 asan=0  SUMMARY scen=churn timer=ITimer rate=1000 total_s=5.26 cpu_s=6.78 ratio=0.78 stacks=29 dropped={'[dropped: no_thread_state]': 1629000000}
+restart_churn ITimer exit=0 asan=0  SUMMARY scen=restart_churn timer=ITimer rate=1000 total_s=2.74 cpu_s=9.39 ratio=0.29 stacks=36 dropped={'[dropped: no_thread_state]': 1299000000, '[dropped: contentions]': 1000000}
+fork ITimer exit=0 asan=0  SUMMARY scen=fork timer=ITimer rate=1000 total_s=2.95 cpu_s=5.69 ratio=0.52 stacks=10 dropped={'[dropped: no_thread_state]': 208000000, '[dropped: contentions]': 2000000}
+tracing ITimer exit=0 asan=0  SUMMARY scen=tracing timer=ITimer rate=1000 total_s=3.66 cpu_s=5.41 ratio=0.68 stacks=29 dropped={'[dropped: no_thread_state]': 116000000, '[dropped: contentions]': 1000000}
+deep ITimer exit=0 asan=0  SUMMARY scen=deep timer=ITimer rate=1000 total_s=4.33 cpu_s=6.27 ratio=0.69 stacks=58 dropped={'[dropped: no_thread_state]': 408000000}

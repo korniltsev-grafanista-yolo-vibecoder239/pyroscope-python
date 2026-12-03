@@ -1,0 +1,6 @@
+callbacks CTimer exit=0 asan=0  SUMMARY scen=callbacks timer=CTimer rate=10000 total_s=6.11 cpu_s=6.20 ratio=0.98 stacks=5 dropped={}
+generators CTimer exit=0 asan=0  SUMMARY scen=generators timer=CTimer rate=10000 total_s=6.03 cpu_s=6.19 ratio=0.98 stacks=55 dropped={}
+exceptions CTimer exit=0 asan=0  SUMMARY scen=exceptions timer=CTimer rate=10000 total_s=6.15 cpu_s=6.35 ratio=0.97 stacks=107 dropped={}
+asyncio CTimer exit=0 asan=0  SUMMARY scen=asyncio timer=CTimer rate=10000 total_s=5.86 cpu_s=6.11 ratio=0.96 stacks=115 dropped={}
+pysignals CTimer exit=0 asan=0  SUMMARY scen=pysignals timer=CTimer rate=10000 total_s=5.99 cpu_s=6.23 ratio=0.96 stacks=5 dropped={}
+gc CTimer exit=0 asan=0  SUMMARY scen=gc timer=CTimer rate=10000 total_s=8.89 cpu_s=9.02 ratio=0.99 stacks=8 dropped={}

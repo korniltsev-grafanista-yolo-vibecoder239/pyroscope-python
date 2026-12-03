@@ -1,0 +1,10 @@
+decoded profile: pushes=8 total_ns=415900000 process_cpu_s=6.13 wall_s=6.12
+     272800000  65.6% _bootstrap;_bootstrap_inner;run;worker
+     137500000  33.1% _bootstrap;_bootstrap_inner;run;worker;cb
+       3900000   0.9% [dropped: no_thread_state]
+       1300000   0.3% _bootstrap;_bootstrap_inner;run;worker;is_set
+        100000   0.0% <module>;main;s_callbacks;<listcomp>;start
+        100000   0.0% <module>;main;s_callbacks;<listcomp>;__init__
+        100000   0.0% <module>;main;s_callbacks;<listcomp>;start;wait;wait
+        100000   0.0% <module>;main;s_callbacks;<listcomp>;join;_wait_for_tstate_lock;_stop;_maintain_shutdown_locks
+SUMMARY scen=callbacks timer=ITimer rate=10000 total_s=0.42 cpu_s=6.13 ratio=0.07 stacks=8 dropped={'[dropped: no_thread_state]': 3900000}

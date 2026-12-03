@@ -1,0 +1,28 @@
+churned threads 2344
+decoded profile: pushes=8 total_ns=5257000000 process_cpu_s=6.78 wall_s=6.01
+    2841000000  54.0% _bootstrap;_bootstrap_inner;run;short;burn
+    1629000000  31.0% [dropped: no_thread_state]
+     371000000   7.1% _bootstrap;_bootstrap_inner;set;notify_all;notify
+     308000000   5.9% <module>;main;s_churn;<listcomp>;start
+      20000000   0.4% 
+      11000000   0.2% <module>;main;s_churn;<listcomp>;start;wait;wait
+       9000000   0.2% <module>;main;s_churn;<listcomp>;start;wait
+       6000000   0.1% <module>;main;s_churn;<listcomp>;join;_wait_for_tstate_lock;_stop
+       6000000   0.1% <module>;main;s_churn;<listcomp>;__init__;__init__;__init__
+       6000000   0.1% <module>;main;s_churn;<listcomp>;start;wait;__exit__
+       5000000   0.1% <module>;main;s_churn
+       5000000   0.1% _bootstrap;_bootstrap_inner
+       5000000   0.1% <module>;main;s_churn;<listcomp>;start;is_set
+       4000000   0.1% _bootstrap;_bootstrap_inner;_set_tstate_lock
+       4000000   0.1% _bootstrap;_bootstrap_inner;_set_tstate_lock;_maintain_shutdown_locks
+       3000000   0.1% <module>;main;s_churn;<listcomp>;join;_wait_for_tstate_lock;_stop;_maintain_shutdown_locks
+       3000000   0.1% <module>;main;s_churn;<listcomp>;join;_wait_for_tstate_lock
+       3000000   0.1% <module>;main;s_churn;<listcomp>;join;_wait_for_tstate_lock;_stop;_maintain_shutdown_locks;<listcomp>
+       3000000   0.1% <module>;main;s_churn;<listcomp>;start;wait;wait;_acquire_restore
+       3000000   0.1% <module>;main;s_churn;<listcomp>
+       2000000   0.0% <module>;main;s_churn;<listcomp>;__init__
+       2000000   0.0% <module>;main;s_churn;<listcomp>;__init__;_make_invoke_excepthook
+       2000000   0.0% <module>;main;s_churn;<listcomp>;start;wait;wait;_release_save
+       1000000   0.0% <module>;main;s_churn;<listcomp>;__init__;_newname
+       1000000   0.0% _bootstrap;_bootstrap_inner;set;notify_all
+SUMMARY scen=churn timer=ITimer rate=1000 total_s=5.26 cpu_s=6.78 ratio=0.78 stacks=29 dropped={'[dropped: no_thread_state]': 1629000000}

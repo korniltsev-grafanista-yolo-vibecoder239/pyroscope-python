@@ -26,7 +26,7 @@ RUN git clone --depth 1 --branch ${PYTHON_REF} https://github.com/python/cpython
     && cd /tmp/cpython \
     && MULTIARCH="$(gcc -print-multiarch)" \
     && CPPFLAGS="-I/usr/include/$MULTIARCH" LDFLAGS="-L/usr/lib/$MULTIARCH" ./configure --prefix=/usr/local --enable-shared --with-address-sanitizer --without-pymalloc --with-ensurepip=install \
-    && make -j"$(nproc)" \
+    && make -j6 \
     && make install \
     && ldconfig \
     && ln -s python3 /usr/local/bin/python \
@@ -59,12 +59,12 @@ COPY --from=pyspy / py-spy/
 
 RUN --mount=type=cache,target=/opt/cargo/registry \
     --mount=type=cache,target=/opt/cargo/git \
-    CARGO_BUILD_TARGET="$(uname -m)-unknown-linux-gnu" \
+    CARGO_BUILD_JOBS=4 CARGO_BUILD_TARGET="$(uname -m)-unknown-linux-gnu" \
     python -m pip wheel --no-deps --wheel-dir /dist .
 
 # Exercise kindasafe's naked-load ASAN checks.
 RUN --mount=type=cache,target=/opt/cargo/registry \
-    CARGO_TARGET_DIR=/pyroscope-python/rust/target \
+    ulimit -n 65536 && CARGO_BUILD_JOBS=4 CARGO_TARGET_DIR=/pyroscope-python/rust/target \
     cargo test --manifest-path kindasafe/Cargo.toml --locked --release \
         --target "$(uname -m)-unknown-linux-gnu" --workspace
 

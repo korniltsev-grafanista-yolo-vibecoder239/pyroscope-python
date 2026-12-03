@@ -1,0 +1,345 @@
+=== RUN   TestPythonProfilerCallbacks
+=== RUN   TestPythonProfilerCallbacks/py-spy
+    callback_test.go:25: not part of the signal profiler suite
+=== RUN   TestPythonProfilerCallbacks/signal-itimer
+    callback_test.go:29: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.callbacks.1796271963101026928",canary="a1c6a6c1a9975beb4cec5975b7b13aab"}:
+        ;[dropped: no_thread_state] 50000000
+        ;<module>;main 1200000000
+        ;<module>;main;callback 9600000000
+=== RUN   TestPythonProfilerCallbacks/signal-ctimer
+    callback_test.go:29: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.callbacks.1796271997097433160",canary="dab77639bcc47089b560b2abf50419b3"}:
+        ;<module>;main 2370000000
+        ;<module>;main;callback 17590000000
+=== RUN   TestPythonProfilerCallbacks/stack
+    callback_test.go:25: not part of the signal profiler suite
+=== RUN   TestPythonProfilerCallbacks/stack-wall
+    callback_test.go:25: not part of the signal profiler suite
+--- PASS: TestPythonProfilerCallbacks (61.83s)
+    --- SKIP: TestPythonProfilerCallbacks/py-spy (0.00s)
+    --- PASS: TestPythonProfilerCallbacks/signal-itimer (34.85s)
+    --- PASS: TestPythonProfilerCallbacks/signal-ctimer (26.97s)
+    --- SKIP: TestPythonProfilerCallbacks/stack (0.00s)
+    --- SKIP: TestPythonProfilerCallbacks/stack-wall (0.00s)
+=== RUN   TestPythonSignalProfilerITimer
+    integration_test.go:58: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:463: profile for oncpu=true/gil_only=false/impl=Signal/timer=ITimer:
+        ;[dropped: no_thread_state] 30000000
+        ;_bootstrap;_bootstrap_inner;run;multihash 10000000
+        ;_bootstrap;_bootstrap_inner;run;multihash;hash_value 2400000000
+        ;_bootstrap;_bootstrap_inner;run;multihash2;hash_value 2510000000
+--- PASS: TestPythonSignalProfilerITimer (20.03s)
+=== RUN   TestPythonSignalProfilerCTimer
+    integration_test.go:63: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:463: profile for oncpu=true/gil_only=false/impl=Signal/timer=CTimer:
+        ;<module>;main;wait;wait 110000000
+        ;<module>;main;wait;wait;_acquire_restore 10000000
+        ;_bootstrap;_bootstrap_inner;_bootstrap_inner;run;multihash2 80000000
+        ;_bootstrap;_bootstrap_inner;_bootstrap_inner;run;multihash;hash_value 2510000000
+        ;_bootstrap;_bootstrap_inner;_bootstrap_inner;run;multihash2;hash_value 2500000000
+--- PASS: TestPythonSignalProfilerCTimer (19.95s)
+=== RUN   TestPythonSignalProfilerCTimerOverruns
+    integration_test.go:68: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.overruns.1796272064448408857"}:
+        ;<module>;cpu_bursts 1990000000
+--- PASS: TestPythonSignalProfilerCTimerOverruns (32.15s)
+=== RUN   TestPythonSignalProfilerCTimerRawFork
+    integration_test.go:92: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+=== RUN   TestPythonSignalProfilerCTimerRawFork/main
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.main.1796272096142056498",canary="6460dd2b6be0f05f3f4cb1fc9df02141"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.rawfork.main.1796272096142056498",canary="6460dd2b6be0f05f3f4cb1fc9df02141"}:
+        ;<module>;raw_fork;fork_and_profile;raw_fork_child_burn 1990000000
+=== RUN   TestPythonSignalProfilerCTimerRawFork/unregistered
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796272101781160666",canary="8d79844421aa5e52cabfee33750c3d9f"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796272101781160666",canary="8d79844421aa5e52cabfee33750c3d9f"}:
+        ;worker;fork_and_profile;raw_fork_child_burn 1720000000
+--- PASS: TestPythonSignalProfilerCTimerRawFork (14.96s)
+    --- PASS: TestPythonSignalProfilerCTimerRawFork/main (5.64s)
+    --- PASS: TestPythonSignalProfilerCTimerRawFork/unregistered (6.12s)
+=== RUN   TestPythonSignalProfilerCTimerArmingFailure
+    integration_test.go:122: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:129: Looking in links: /pyroscope-wheels
+        Processing /pyroscope-wheels/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+        Installing collected packages: pyroscope-io
+        Successfully installed pyroscope-io-1.4.0
+        WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+        timer_create probe failed with EAGAIN under RLIMIT_SIGPENDING=0
+         2026-12-03T04:28:33.807Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to arm the configure caller's CPU timer: failed to start the timer of thread 1: Resource temporarily unavailable (os error 11)
+        Pyroscope Agent shutdown failed
+        caller timer failure was rejected and retry succeeded
+        
+--- PASS: TestPythonSignalProfilerCTimerArmingFailure (5.92s)
+=== RUN   TestPythonSignalProfilerLifecycle
+    integration_test.go:134: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+=== RUN   TestPythonSignalProfilerLifecycle/zero_rate
+=== RUN   TestPythonSignalProfilerLifecycle/ctimer_shutdown_fork
+=== RUN   TestPythonSignalProfilerLifecycle/recovery_handlers_preserved
+=== RUN   TestPythonSignalProfilerLifecycle/bounded_drain
+=== RUN   TestPythonSignalProfilerLifecycle/fault_fallback
+--- PASS: TestPythonSignalProfilerLifecycle (19.80s)
+    --- PASS: TestPythonSignalProfilerLifecycle/zero_rate (3.10s)
+    --- PASS: TestPythonSignalProfilerLifecycle/ctimer_shutdown_fork (2.71s)
+    --- PASS: TestPythonSignalProfilerLifecycle/recovery_handlers_preserved (2.88s)
+    --- PASS: TestPythonSignalProfilerLifecycle/bounded_drain (4.17s)
+    --- PASS: TestPythonSignalProfilerLifecycle/fault_fallback (4.61s)
+=== RUN   TestPythonNonCPUIntegrationSuites
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler
+    integration_test.go:318: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler/alloc_space
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796272136090698143",canary="3a45117e0eb97adbc12c16718444dca9"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796272136090698143",canary="3a45117e0eb97adbc12c16718444dca9"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796272136090698143",canary="3a45117e0eb97adbc12c16718444dca9"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.memory.1796272136090698143",canary="3a45117e0eb97adbc12c16718444dca9"}:
+        ;_bootstrap;_bootstrap_inner;run;memhog 114931937
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler/inuse_space
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.memory.1796272136090698143",canary="3a45117e0eb97adbc12c16718444dca9"}:
+        ;_bootstrap;_bootstrap_inner;run;memhog 14758681
+=== RUN   TestPythonNonCPUIntegrationSuites/concurrent_configure_shutdown
+    integration_test.go:359: not part of the signal profiler suite
+=== RUN   TestPythonNonCPUIntegrationSuites/atexit_shutdown
+    integration_test.go:373: not part of the signal profiler suite
+=== RUN   TestPythonNonCPUIntegrationSuites/fork_child
+    integration_test.go:387: not part of the signal profiler suite
+--- PASS: TestPythonNonCPUIntegrationSuites (18.25s)
+    --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler (18.25s)
+        --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler/alloc_space (15.12s)
+        --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler/inuse_space (0.03s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/concurrent_configure_shutdown (0.00s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/atexit_shutdown (0.00s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/fork_child (0.00s)
+=== RUN   TestPythonSignalHandlerSuites
+    integration_test.go:234: not part of the signal profiler suite
+--- SKIP: TestPythonSignalHandlerSuites (0.00s)
+=== RUN   TestPythonProfilerCallbacks
+=== RUN   TestPythonProfilerCallbacks/py-spy
+    callback_test.go:25: not part of the signal profiler suite
+=== RUN   TestPythonProfilerCallbacks/signal-itimer
+    callback_test.go:29: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.callbacks.1796272154345225387",canary="044675a01f3f9ff352fe95033e6f55d5"}:
+        ;[dropped: no_thread_state] 40000000
+        ;<module>;main 1350000000
+        ;<module>;main;callback 9860000000
+=== RUN   TestPythonProfilerCallbacks/signal-ctimer
+    callback_test.go:29: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.callbacks.1796272182417847622",canary="2ac86e985f34228574e2f3016de381f5"}:
+        ;<module>;main 2170000000
+        ;<module>;main;callback 17440000000
+=== RUN   TestPythonProfilerCallbacks/stack
+    callback_test.go:25: not part of the signal profiler suite
+=== RUN   TestPythonProfilerCallbacks/stack-wall
+    callback_test.go:25: not part of the signal profiler suite
+--- PASS: TestPythonProfilerCallbacks (54.89s)
+    --- SKIP: TestPythonProfilerCallbacks/py-spy (0.00s)
+    --- PASS: TestPythonProfilerCallbacks/signal-itimer (26.67s)
+    --- PASS: TestPythonProfilerCallbacks/signal-ctimer (28.22s)
+    --- SKIP: TestPythonProfilerCallbacks/stack (0.00s)
+    --- SKIP: TestPythonProfilerCallbacks/stack-wall (0.00s)
+=== RUN   TestPythonSignalProfilerITimer
+    integration_test.go:58: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:463: profile for oncpu=true/gil_only=false/impl=Signal/timer=ITimer:
+        ;[dropped: no_thread_state] 20000000
+        ;_bootstrap;_bootstrap_inner;run;multihash;hash_value 1550000000
+        ;_bootstrap;_bootstrap_inner;run;multihash2;hash_value 1500000000
+--- PASS: TestPythonSignalProfilerITimer (19.59s)
+=== RUN   TestPythonSignalProfilerCTimer
+    integration_test.go:63: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:463: profile for oncpu=true/gil_only=false/impl=Signal/timer=CTimer:
+        ;_bootstrap;_bootstrap_inner;_bootstrap_inner;run;multihash;hash_value 1850000000
+        ;_bootstrap;_bootstrap_inner;_bootstrap_inner;run;multihash2;hash_value 1810000000
+--- PASS: TestPythonSignalProfilerCTimer (22.02s)
+=== RUN   TestPythonSignalProfilerCTimerOverruns
+    integration_test.go:68: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:76: dockertest: container 5581c3ba7ce3 did not exit after 1m0s
+        logs:
+        Looking in links: /pyroscope-wheels
+        Processing /pyroscope-wheels/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+        Installing collected packages: pyroscope-io
+        Successfully installed pyroscope-io-1.4.0
+        WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+    dockertest.go:124: dockertest: container 5581c3ba7ce3 state: ExitCode=137 OOMKilled=false Running=false
+    dockertest.go:127: dockertest: container 5581c3ba7ce3 logs:
+        Looking in links: /pyroscope-wheels
+        Processing /pyroscope-wheels/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+        Installing collected packages: pyroscope-io
+        Successfully installed pyroscope-io-1.4.0
+        WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+    dockertest.go:124: dockertest: container 18b62db53c0b state: ExitCode=0 OOMKilled=false Running=true
+    dockertest.go:127: dockertest: container 18b62db53c0b logs:
+        ts=2026-12-03T04:30:50.048529635Z caller=modules_experimental.go:376 level=info msg="registering metastore admin routes"
+        ts=2026-12-03T04:30:50.053785584Z caller=memberlist_client.go:559 level=info msg="Using memberlist cluster label and node name" cluster_label= node=18b62db53c0b-a6374807
+        ts=2026-12-03T04:30:50.087373295Z caller=modules.go:648 level=info msg="initializing v2 admin (metastore-based)"
+        ts=2026-12-03T04:30:50.125196417Z caller=metastore.go:217 level=info component=metastore msg="no state snapshots found"
+        ts=2026-12-03T04:30:50.125321684Z caller=fsm.go:154 level=info component=metastore msg="restoring state" term=0 applied_index=0
+        ts=2026-12-03T04:30:50.126045725Z caller=node.go:235 level=info component=metastore msg="no existing state found and auto-join is disabled, bootstrapping raft cluster..."
+        ts=2026-12-03T04:30:50.126172585Z caller=node_bootstrap.go:35 level=info component=metastore server_id=localhost:9099 advertise_address=localhost:9099 peers="[{Voter localhost:9099 localhost:9099}]" msg="bootstrapping raft"
+        ts=2026-12-03T04:30:50.150725001Z caller=recovery.go:83 component=metastore msg="recovery already stopped"
+        ts=2026-12-03T04:30:50.150764115Z caller=recovery.go:83 component=metastore msg="recovery already stopped"
+        ts=2026-12-03T04:30:50.150768493Z caller=recovery.go:83 component=metastore msg="recovery already stopped"
+        ts=2026-12-03T04:30:50.150770788Z caller=cleaner.go:82 component=metastore msg="index cleaner already stopped"
+        ts=2026-12-03T04:30:50.158772806Z caller=module_service.go:82 level=info msg=starting module=query-diagnostics-store
+        ts=2026-12-03T04:30:50.158951905Z caller=module_service.go:82 level=info msg=starting module=metastore-client
+        ts=2026-12-03T04:30:50.159000597Z caller=module_service.go:82 level=info msg=starting module=server
+        ts=2026-12-03T04:30:50.159098222Z caller=module_service.go:82 level=info msg=starting module=query-backend-client
+        ts=2026-12-03T04:30:50.159141303Z caller=module_service.go:82 level=info msg=starting module=query-backend
+        ts=2026-12-03T04:30:50.159149709Z caller=module_service.go:82 level=info msg=starting module=tenant-settings
+        ts=2026-12-03T04:30:50.159163015Z caller=module_service.go:82 level=info msg=starting module=memberlist-kv
+        ts=2026-12-03T04:30:50.159171751Z caller=module_service.go:82 level=info msg=starting module=placement-agent
+        ts=2026-12-03T04:30:50.159215664Z caller=module_service.go:82 level=info msg=starting module=placement-manager
+        ts=2026-12-03T04:30:50.159230192Z caller=module_service.go:82 level=info msg=starting module=compaction-worker
+        ts=2026-12-03T04:30:50.159247615Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159264767Z caller=module_service.go:82 level=info msg=starting module=metastore-admin
+        ts=2026-12-03T04:30:50.159283092Z caller=module_service.go:82 level=info msg=starting module=version
+        ts=2026-12-03T04:30:50.159303711Z caller=module_service.go:82 level=info msg=starting module=usage-stats
+        ts=2026-12-03T04:30:50.159386197Z caller=module_service.go:82 level=info msg=starting module=overrides-exporter
+        ts=2026-12-03T04:30:50.159438556Z caller=ring.go:390 level=info component=overrides-exporter msg="ring doesn't exist in KV store yet"
+        ts=2026-12-03T04:30:50.159456891Z caller=module_service.go:82 level=info msg=starting module=metastore
+        ts=2026-12-03T04:30:50.159463073Z caller=health.go:42 level=info component=metastore msg="setting health status" status=SERVING
+        ts=2026-12-03T04:30:50.159536822Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159549616Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159554896Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159559235Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159569033Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159573602Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159578691Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159583541Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.15958869Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.15959362Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159598519Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159603859Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159609289Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159616463Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159621342Z caller=worker.go:194 level=info component=compaction-worker msg="compaction worker thread started"
+        ts=2026-12-03T04:30:50.159628295Z caller=module_service.go:82 level=info msg=starting module=admin
+        ts=2026-12-03T04:30:50.15964132Z caller=module_service.go:82 level=info msg=starting module=segment-writer
+        ts=2026-12-03T04:30:50.159672208Z caller=lifecycler.go:694 level=info component=segment-writer msg="not loading tokens from file, tokens file path is empty"
+        ts=2026-12-03T04:30:50.159698939Z caller=lifecycler.go:721 level=info component=segment-writer msg="instance not found in ring, adding with no tokens" ring=segment-writer
+        ts=2026-12-03T04:30:50.159864382Z caller=lifecycler.go:562 level=info component=segment-writer msg="auto-joining cluster after timeout" ring=segment-writer
+        ts=2026-12-03T04:30:50.159913665Z caller=basic_lifecycler.go:324 level=info component=overrides-exporter msg="instance not found in the ring" instance=18b62db53c0b ring=overrides-exporter
+        ts=2026-12-03T04:30:50.160070112Z caller=ring.go:204 level=info component=overrides-exporter msg="waiting until overrides-exporter is ACTIVE in the ring"
+        ts=2026-12-03T04:30:50.160083737Z caller=ring.go:208 level=info component=overrides-exporter msg="overrides-exporter is ACTIVE in the ring"
+        ts=2026-12-03T04:30:50.160093887Z caller=health.go:42 level=info component=segment-writer msg="setting health status" status=SERVING
+        ts=2026-12-03T04:30:50.160117872Z caller=module_service.go:82 level=info msg=starting module=query-frontend
+        ts=2026-12-03T04:30:50.160131548Z caller=module_service.go:82 level=info msg=starting module=ring
+        ts=2026-12-03T04:30:50.160145094Z caller=ring.go:390 level=info component=ring msg="ring doesn't exist in KV store yet"
+        ts=2026-12-03T04:30:50.16016451Z caller=module_service.go:82 level=info msg=starting module=segment-writer-ring
+        ts=2026-12-03T04:30:50.160229714Z caller=module_service.go:82 level=info msg=starting module=segment-writer-client
+        ts=2026-12-03T04:30:50.160380549Z caller=module_service.go:82 level=info msg=starting module=distributor
+        ts=2026-12-03T04:30:50.160412019Z caller=basic_lifecycler.go:324 level=info component=distributor msg="instance not found in the ring" instance=18b62db53c0b ring=distributor
+        ts=2026-12-03T04:30:50.160505376Z caller=module_service.go:82 level=info msg=starting module=ad-hoc-profiles
+        ts=2026-12-03T04:30:50.160526936Z caller=pyroscope.go:758 level=info msg="Pyroscope started" version="(version=2.3.1, branch=HEAD, revision=7aeaa0ff9)"
+        ts=2026-12-03T04:30:50.953840494Z caller=methods.go:50 component=metastore-client msg="metastore client error" err="rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp [::1]:9095: connect: connection refused\"" server_id=localhost server_address=localhost:9095 server_resolved_address=localhost:9095
+        ts=2026-12-03T04:30:50.972548032Z caller=methods.go:50 component=metastore-client msg="metastore client error" err="rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp [::1]:9095: connect: connection refused\"" server_id=localhost server_address=localhost:9095 server_resolved_address=localhost:9095
+        ts=2026-12-03T04:30:51.007948813Z caller=methods.go:50 component=metastore-client msg="metastore client error" err="rpc error: code = Unavailable desc = connection error: desc = \"transport: Error while dialing: dial tcp [::1]:9095: connect: connection refused\"" server_id=localhost server_address=localhost:9095 server_resolved_address=localhost:9095
+        2026-12-03T04:30:51.361Z [WARN]  raft: heartbeat timeout reached, starting election: last-leader-addr= last-leader-id=
+        2026-12-03T04:30:51.361Z [INFO]  raft: entering candidate state: node="Node at 127.0.0.1:9099 [Candidate]" term=2
+        2026-12-03T04:30:51.361Z [DEBUG] raft: pre-voting for self: term=2 id=localhost:9099
+        2026-12-03T04:30:51.361Z [DEBUG] raft: calculated votes needed: needed=1 term=2
+        2026-12-03T04:30:51.361Z [DEBUG] raft: pre-vote received: from=localhost:9099 term=2 tally=0
+        2026-12-03T04:30:51.361Z [DEBUG] raft: pre-vote granted: from=localhost:9099 term=2 tally=1
+        2026-12-03T04:30:51.361Z [INFO]  raft: pre-vote successful, starting election: term=2 tally=1 refused=0 votesNeeded=1
+        2026-12-03T04:30:51.361Z [DEBUG] raft: voting for self: term=2 id=localhost:9099
+        2026-12-03T04:30:51.363Z [DEBUG] raft: vote granted: from=localhost:9099 term=2 tally=1
+        2026-12-03T04:30:51.363Z [INFO]  raft: election won: term=2 tally=1
+        2026-12-03T04:30:51.363Z [INFO]  raft: entering leader state: leader="Node at 127.0.0.1:9099 [Leader]"
+        ts=2026-12-03T04:30:51.3615397Z caller=recovery.go:83 component=metastore msg="recovery already stopped"
+        ts=2026-12-03T04:30:51.361578544Z caller=cleaner.go:82 component=metastore msg="index cleaner already stopped"
+        ts=2026-12-03T04:30:51.365510697Z caller=recovery.go:73 component=metastore msg="recovery started"
+        ts=2026-12-03T04:30:51.365532529Z caller=cleaner.go:72 component=metastore msg="index cleaner started"
+        ts=2026-12-03T04:30:51.377185337Z caller=grpc_logging.go:76 level=warn method=/raft_node.RaftNodeService/ReadIndex duration=308.63646ms msg=gRPC err="rpc error: code = Unavailable desc = leadership lost while committing log"
+        ts=2026-12-03T04:30:51.377690453Z caller=methods.go:50 component=metastore-client msg="metastore client error" err="rpc error: code = Unavailable desc = leadership lost while committing log" server_id=localhost server_address=localhost:9095 server_resolved_address=localhost:9095
+        ts=2026-12-03T04:30:51.377739226Z caller=methods.go:61 component=metastore-client msg="changing metastore client leader" current=localhost new=localhost:9099
+        ts=2026-12-03T04:30:55.16096695Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:00.16129642Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:05.159729244Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:10.159526571Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:15.159313199Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:20.161061554Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:25.160193517Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:30.160809824Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:30.17523485Z caller=worker.go:410 level=info component=compaction-worker job=1e14b4fe76705d62-T-S1-L0 msg="starting compaction job" source_blocks="01M8X2PX7PHRTHR5AKB1049196 01M8X2PYPKEHT3T81F6VT8EVPX 01M8X2PZNW07NAGEZJDYX1EJXY 01M8X2Q0N5KT1RMZQM52V6QTC3 01M8X2Q1MD4N6P6ZHRDSXY2YCG 01M8X2Q2KKY1TJQ825SPMT1RCS 01M8X2Q4J42ZXSV25X0E07J57J 01M8X2Q5HCFRXVRAWY531E1R36 01M8X2Q9XZV164HYYDCP322WKS 01M8X2QADKTHYXTHHWSPHE580M 01M8X2QCVQ7C6VZF9SG9S6BS8F 01M8X2QDBCYJVNR75VBM5NJ7BZ 01M8X2QET9CVE9Q5J5XG421CGB 01M8X2QFSGGJ7A4N6KJS2Z0H0N 01M8X2QGRRCJXR6K9T3TE1D593 01M8X2QJQ8HPJ7GKHDGAW7FJ5T 01M8X2QKPFRGM5EVMH57ZVCKMN 01M8X2QNMZ5QTXGBN7Q1YT0A76 01M8X2QPM70Y05E32MAD23S303 01M8X2QRJQEZBV4S6AWA8ACW05"
+        ts=2026-12-03T04:31:30.253437264Z caller=worker.go:475 level=info component=compaction-worker job=1e14b4fe76705d62-T-S1-L0 msg="compaction finished successfully" input_blocks=20 output_blocks=1
+        ts=2026-12-03T04:31:35.161539532Z caller=worker.go:284 level=info component=compaction-worker msg="sending update for completed job" job=1e14b4fe76705d62-T-S1-L0
+        ts=2026-12-03T04:31:35.161582944Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=1 capacity=16
+        ts=2026-12-03T04:31:40.159465988Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:45.159574038Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:50.159811513Z caller=worker.go:250 level=info component=compaction-worker msg="polling compaction jobs" updates=0 capacity=16
+        ts=2026-12-03T04:31:50.173840955Z caller=worker.go:410 level=info component=compaction-worker job=305752237d52be6a-T-S3-L0 msg="starting compaction job" source_blocks="01M8X2Q5YY7Q63RC4XAZZW0AW7 01M8X2QM47GY2JRP13ZY1RZWHV 01M8X2QMM5CEDV4ZHQNCX1WQ4F 01M8X2R2RZ1JTSW7RTN42FKN9H 01M8X2R38KSA05CNQJKJM3YYSR"
+        ts=2026-12-03T04:31:50.252132182Z caller=worker.go:475 level=info component=compaction-worker job=305752237d52be6a-T-S3-L0 msg="compaction finished successfully" input_blocks=5 output_blocks=1
+--- FAIL: TestPythonSignalProfilerCTimerOverruns (70.97s)
+=== RUN   TestPythonSignalProfilerCTimerRawFork
+    integration_test.go:92: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+=== RUN   TestPythonSignalProfilerCTimerRawFork/main
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.main.1796272326994321608",canary="21abf8cbe9ec0e544dfd1f16c5cd65b6"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.main.1796272326994321608",canary="21abf8cbe9ec0e544dfd1f16c5cd65b6"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.main.1796272326994321608",canary="21abf8cbe9ec0e544dfd1f16c5cd65b6"}: total sample value is 350000000; need at least 1000000000
+        ;<module>;raw_fork;fork_and_profile;raw_fork_child_burn 350000000
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.rawfork.main.1796272326994321608",canary="21abf8cbe9ec0e544dfd1f16c5cd65b6"}:
+        ;<module>;raw_fork;fork_and_profile;raw_fork_child_burn 1910000000
+=== RUN   TestPythonSignalProfilerCTimerRawFork/unregistered
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796272345739773183",canary="26ccebbdd076c3de049c219f9423ba8f"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796272345739773183",canary="26ccebbdd076c3de049c219f9423ba8f"}: total sample value is 580000000; need at least 1000000000
+        ;worker;fork_and_profile;raw_fork_child_burn 580000000
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796272345739773183",canary="26ccebbdd076c3de049c219f9423ba8f"}:
+        ;worker;fork_and_profile;raw_fork_child_burn 3950000000
+--- PASS: TestPythonSignalProfilerCTimerRawFork (38.55s)
+    --- PASS: TestPythonSignalProfilerCTimerRawFork/main (18.75s)
+    --- PASS: TestPythonSignalProfilerCTimerRawFork/unregistered (12.04s)
+=== RUN   TestPythonSignalProfilerCTimerArmingFailure
+    integration_test.go:122: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+    integration_test.go:129: Looking in links: /pyroscope-wheels
+        Processing /pyroscope-wheels/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+        Installing collected packages: pyroscope-io
+        Successfully installed pyroscope-io-1.4.0
+        WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+        timer_create probe failed with EAGAIN under RLIMIT_SIGPENDING=0
+         2026-12-03T04:32:46.273Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to arm the configure caller's CPU timer: failed to start the timer of thread 1: Resource temporarily unavailable (os error 11)
+        Pyroscope Agent shutdown failed
+        caller timer failure was rejected and retry succeeded
+        
+--- PASS: TestPythonSignalProfilerCTimerArmingFailure (9.43s)
+=== RUN   TestPythonSignalProfilerLifecycle
+    integration_test.go:134: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+=== RUN   TestPythonSignalProfilerLifecycle/zero_rate
+=== RUN   TestPythonSignalProfilerLifecycle/ctimer_shutdown_fork
+=== RUN   TestPythonSignalProfilerLifecycle/recovery_handlers_preserved
+=== RUN   TestPythonSignalProfilerLifecycle/bounded_drain
+=== RUN   TestPythonSignalProfilerLifecycle/fault_fallback
+--- PASS: TestPythonSignalProfilerLifecycle (23.27s)
+    --- PASS: TestPythonSignalProfilerLifecycle/zero_rate (3.93s)
+    --- PASS: TestPythonSignalProfilerLifecycle/ctimer_shutdown_fork (3.43s)
+    --- PASS: TestPythonSignalProfilerLifecycle/recovery_handlers_preserved (3.59s)
+    --- PASS: TestPythonSignalProfilerLifecycle/bounded_drain (4.91s)
+    --- PASS: TestPythonSignalProfilerLifecycle/fault_fallback (4.23s)
+=== RUN   TestPythonNonCPUIntegrationSuites
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler
+    integration_test.go:318: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.10/pyroscope_io-1.4.0-cp310-cp310-linux_x86_64.whl
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler/alloc_space
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796272393495206656",canary="033ecbcf29ab0863ba8770678d33e39f"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796272393495206656",canary="033ecbcf29ab0863ba8770678d33e39f"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796272393495206656",canary="033ecbcf29ab0863ba8770678d33e39f"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.memory.1796272393495206656",canary="033ecbcf29ab0863ba8770678d33e39f"}:
+        ;_bootstrap;_bootstrap_inner;run;memhog 115456681
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler/inuse_space
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.memory.1796272393495206656",canary="033ecbcf29ab0863ba8770678d33e39f"}:
+        ;_bootstrap;_bootstrap_inner;run;memhog 15283425
+=== RUN   TestPythonNonCPUIntegrationSuites/concurrent_configure_shutdown
+    integration_test.go:359: not part of the signal profiler suite
+=== RUN   TestPythonNonCPUIntegrationSuites/atexit_shutdown
+    integration_test.go:373: not part of the signal profiler suite
+=== RUN   TestPythonNonCPUIntegrationSuites/fork_child
+    integration_test.go:387: not part of the signal profiler suite
+--- PASS: TestPythonNonCPUIntegrationSuites (19.23s)
+    --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler (19.23s)
+        --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler/alloc_space (15.12s)
+        --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler/inuse_space (0.04s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/concurrent_configure_shutdown (0.00s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/atexit_shutdown (0.00s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/fork_child (0.00s)
+=== RUN   TestPythonSignalHandlerSuites
+    integration_test.go:234: not part of the signal profiler suite
+--- SKIP: TestPythonSignalHandlerSuites (0.00s)
+FAIL
+FAIL	pyroscope-python-integration-test	450.851s
+FAIL
+EXIT 1

@@ -1,0 +1,12 @@
+decoded profile: pushes=13 total_ns=8083000000 process_cpu_s=11.57 wall_s=11.51
+    5077000000  62.8% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;__init__;s_gc.<locals>.Node.__init__
+    1658000000  20.5% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;__init__;s_gc.<locals>.Node.__init__;s_gc.<locals>.Node.__del__;burn
+    1021000000  12.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker
+     157000000   1.9% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;__init__;s_gc.<locals>.Node.__init__;s_gc.<locals>.Node.__del__
+      87000000   1.1% [dropped: no_thread_state]
+      48000000   0.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__del__;burn
+      27000000   0.3% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;__init__
+       4000000   0.0% <module>;main;s_gc;Thread.join
+       3000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__del__
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;Event.is_set
+SUMMARY scen=gc timer=ITimer rate=1000 total_s=8.08 cpu_s=11.57 ratio=0.70 stacks=10 dropped={'[dropped: no_thread_state]': 87000000}

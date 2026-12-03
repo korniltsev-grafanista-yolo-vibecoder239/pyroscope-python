@@ -1,0 +1,225 @@
+=== RUN   TestPythonProfilerCallbacks
+=== RUN   TestPythonProfilerCallbacks/py-spy
+    callback_test.go:25: not part of the signal profiler suite
+=== RUN   TestPythonProfilerCallbacks/signal-itimer
+    callback_test.go:29: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.callbacks.1796271190132933257",canary="41f08df2d790e6799114032461bdf0b9"}:
+        ;[dropped: no_thread_state] 20000000
+        ;<module>;main 1470000000
+        ;<module>;main;callback 11040000000
+=== RUN   TestPythonProfilerCallbacks/signal-ctimer
+    callback_test.go:29: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.callbacks.1796271215690451958",canary="95a60b225ce3123cd20bcec5d322fd09"}:
+        ;<module>;main 2320000000
+        ;<module>;main;callback 17660000000
+=== RUN   TestPythonProfilerCallbacks/stack
+    callback_test.go:25: not part of the signal profiler suite
+=== RUN   TestPythonProfilerCallbacks/stack-wall
+    callback_test.go:25: not part of the signal profiler suite
+--- PASS: TestPythonProfilerCallbacks (52.08s)
+    --- SKIP: TestPythonProfilerCallbacks/py-spy (0.00s)
+    --- PASS: TestPythonProfilerCallbacks/signal-itimer (26.22s)
+    --- PASS: TestPythonProfilerCallbacks/signal-ctimer (25.86s)
+    --- SKIP: TestPythonProfilerCallbacks/stack (0.00s)
+    --- SKIP: TestPythonProfilerCallbacks/stack-wall (0.00s)
+=== RUN   TestPythonSignalProfilerITimer
+    integration_test.go:58: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:463: profile for oncpu=true/gil_only=false/impl=Signal/timer=ITimer:
+        ;[dropped: no_thread_state] 40000000
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash;hash_value 2490000000
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash2;hash_value 2510000000
+--- PASS: TestPythonSignalProfilerITimer (18.99s)
+=== RUN   TestPythonSignalProfilerCTimer
+    integration_test.go:63: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:463: profile for oncpu=true/gil_only=false/impl=Signal/timer=CTimer:
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash;hash_value 3660000000
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash2;hash_value 3670000000
+--- PASS: TestPythonSignalProfilerCTimer (18.61s)
+=== RUN   TestPythonSignalProfilerCTimerOverruns
+    integration_test.go:68: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.overruns.1796271278724300803"}:
+        ;<module>;cpu_bursts 1990000000
+--- PASS: TestPythonSignalProfilerCTimerOverruns (33.55s)
+=== RUN   TestPythonSignalProfilerCTimerRawFork
+    integration_test.go:92: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+=== RUN   TestPythonSignalProfilerCTimerRawFork/main
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.main.1796271312063583098",canary="5e836fb6f387b15589bccd4c64320ac0"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.rawfork.main.1796271312063583098",canary="5e836fb6f387b15589bccd4c64320ac0"}:
+        ;<module>;raw_fork;fork_and_profile;raw_fork_child_burn 2980000000
+=== RUN   TestPythonSignalProfilerCTimerRawFork/unregistered
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796271317733095921",canary="acc6455871064290341f2979a92f0aa6"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796271317733095921",canary="acc6455871064290341f2979a92f0aa6"}:
+        ;raw_fork.<locals>.worker;fork_and_profile;raw_fork_child_burn 2980000000
+--- PASS: TestPythonSignalProfilerCTimerRawFork (14.02s)
+    --- PASS: TestPythonSignalProfilerCTimerRawFork/main (5.67s)
+    --- PASS: TestPythonSignalProfilerCTimerRawFork/unregistered (5.79s)
+=== RUN   TestPythonSignalProfilerCTimerArmingFailure
+    integration_test.go:122: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:129: Looking in links: /pyroscope-wheels
+        Processing /pyroscope-wheels/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+        Installing collected packages: pyroscope-io
+        Successfully installed pyroscope-io-1.4.0
+        WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+        timer_create probe failed with EAGAIN under RLIMIT_SIGPENDING=0
+         2026-12-03T04:15:28.592Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to arm the configure caller's CPU timer: failed to start the timer of thread 1: Resource temporarily unavailable (os error 11)
+        Pyroscope Agent shutdown failed
+        caller timer failure was rejected and retry succeeded
+        
+--- PASS: TestPythonSignalProfilerCTimerArmingFailure (5.17s)
+=== RUN   TestPythonSignalProfilerLifecycle
+    integration_test.go:134: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+=== RUN   TestPythonSignalProfilerLifecycle/zero_rate
+=== RUN   TestPythonSignalProfilerLifecycle/ctimer_shutdown_fork
+=== RUN   TestPythonSignalProfilerLifecycle/recovery_handlers_preserved
+=== RUN   TestPythonSignalProfilerLifecycle/bounded_drain
+=== RUN   TestPythonSignalProfilerLifecycle/fault_fallback
+=== RUN   TestPythonSignalProfilerLifecycle/ctimer_preexisting_thread_cleanup
+--- PASS: TestPythonSignalProfilerLifecycle (17.44s)
+    --- PASS: TestPythonSignalProfilerLifecycle/zero_rate (2.04s)
+    --- PASS: TestPythonSignalProfilerLifecycle/ctimer_shutdown_fork (1.88s)
+    --- PASS: TestPythonSignalProfilerLifecycle/recovery_handlers_preserved (2.01s)
+    --- PASS: TestPythonSignalProfilerLifecycle/bounded_drain (3.49s)
+    --- PASS: TestPythonSignalProfilerLifecycle/fault_fallback (3.64s)
+    --- PASS: TestPythonSignalProfilerLifecycle/ctimer_preexisting_thread_cleanup (1.98s)
+=== RUN   TestPythonNonCPUIntegrationSuites
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler
+    integration_test.go:318: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler/alloc_space
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796271349114861018",canary="81de0a655a4a7c86b4a4cfac9941fac3"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796271349114861018",canary="81de0a655a4a7c86b4a4cfac9941fac3"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796271349114861018",canary="81de0a655a4a7c86b4a4cfac9941fac3"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.memory.1796271349114861018",canary="81de0a655a4a7c86b4a4cfac9941fac3"}:
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;memhog 122269561
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler/inuse_space
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.memory.1796271349114861018",canary="81de0a655a4a7c86b4a4cfac9941fac3"}:
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;memhog 13198817
+=== RUN   TestPythonNonCPUIntegrationSuites/concurrent_configure_shutdown
+    integration_test.go:359: not part of the signal profiler suite
+=== RUN   TestPythonNonCPUIntegrationSuites/atexit_shutdown
+    integration_test.go:373: not part of the signal profiler suite
+=== RUN   TestPythonNonCPUIntegrationSuites/fork_child
+    integration_test.go:387: not part of the signal profiler suite
+--- PASS: TestPythonNonCPUIntegrationSuites (18.65s)
+    --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler (18.64s)
+        --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler/alloc_space (15.11s)
+        --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler/inuse_space (0.02s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/concurrent_configure_shutdown (0.00s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/atexit_shutdown (0.00s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/fork_child (0.00s)
+=== RUN   TestPythonSignalHandlerSuites
+    integration_test.go:234: not part of the signal profiler suite
+--- SKIP: TestPythonSignalHandlerSuites (0.00s)
+=== RUN   TestPythonProfilerCallbacks
+=== RUN   TestPythonProfilerCallbacks/py-spy
+    callback_test.go:25: not part of the signal profiler suite
+=== RUN   TestPythonProfilerCallbacks/signal-itimer
+    callback_test.go:29: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.callbacks.1796271367370250187",canary="73dfb07dab80d04cc6cc99c3dfaf72e1"}:
+        ;[dropped: no_thread_state] 30000000
+        ;<module>;main 1640000000
+        ;<module>;main;callback 12350000000
+=== RUN   TestPythonProfilerCallbacks/signal-ctimer
+    callback_test.go:29: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.callbacks.1796271392426732148",canary="4fe5c6956b8b266fff8ca633aa9f23b9"}:
+        ;<module>;main 2350000000
+        ;<module>;main;callback 17610000000
+=== RUN   TestPythonProfilerCallbacks/stack
+    callback_test.go:25: not part of the signal profiler suite
+=== RUN   TestPythonProfilerCallbacks/stack-wall
+    callback_test.go:25: not part of the signal profiler suite
+--- PASS: TestPythonProfilerCallbacks (50.52s)
+    --- SKIP: TestPythonProfilerCallbacks/py-spy (0.00s)
+    --- PASS: TestPythonProfilerCallbacks/signal-itimer (25.39s)
+    --- PASS: TestPythonProfilerCallbacks/signal-ctimer (25.13s)
+    --- SKIP: TestPythonProfilerCallbacks/stack (0.00s)
+    --- SKIP: TestPythonProfilerCallbacks/stack-wall (0.00s)
+=== RUN   TestPythonSignalProfilerITimer
+    integration_test.go:58: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:463: profile for oncpu=true/gil_only=false/impl=Signal/timer=ITimer:
+        ;[dropped: no_thread_state] 10000000
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash2 10000000
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash;hash_value 2000000000
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash2;hash_value 2130000000
+--- PASS: TestPythonSignalProfilerITimer (19.08s)
+=== RUN   TestPythonSignalProfilerCTimer
+    integration_test.go:63: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:463: profile for oncpu=true/gil_only=false/impl=Signal/timer=CTimer:
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash;hash_value 3790000000
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;multihash2;hash_value 3790000000
+--- PASS: TestPythonSignalProfilerCTimer (18.40s)
+=== RUN   TestPythonSignalProfilerCTimerOverruns
+    integration_test.go:68: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.overruns.1796271455358743789"}:
+        ;<module>;cpu_bursts 1990000000
+--- PASS: TestPythonSignalProfilerCTimerOverruns (32.52s)
+=== RUN   TestPythonSignalProfilerCTimerRawFork
+    integration_test.go:92: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+=== RUN   TestPythonSignalProfilerCTimerRawFork/main
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.main.1796271487901540332",canary="d15bfb80ab288a75c9d3e9027fd226f4"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.rawfork.main.1796271487901540332",canary="d15bfb80ab288a75c9d3e9027fd226f4"}:
+        ;<module>;raw_fork;fork_and_profile;raw_fork_child_burn 2990000000
+=== RUN   TestPythonSignalProfilerCTimerRawFork/unregistered
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796271493533797888",canary="a5bc9c563d6defa97826d6e6c0fba89d"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.rawfork.unregistered.1796271493533797888",canary="a5bc9c563d6defa97826d6e6c0fba89d"}:
+        ;raw_fork.<locals>.worker;fork_and_profile;raw_fork_child_burn 2990000000
+--- PASS: TestPythonSignalProfilerCTimerRawFork (13.53s)
+    --- PASS: TestPythonSignalProfilerCTimerRawFork/main (5.63s)
+    --- PASS: TestPythonSignalProfilerCTimerRawFork/unregistered (5.59s)
+=== RUN   TestPythonSignalProfilerCTimerArmingFailure
+    integration_test.go:122: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+    integration_test.go:129: Looking in links: /pyroscope-wheels
+        Processing /pyroscope-wheels/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+        Installing collected packages: pyroscope-io
+        Successfully installed pyroscope-io-1.4.0
+        WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+        timer_create probe failed with EAGAIN under RLIMIT_SIGPENDING=0
+         2026-12-03T04:18:23.667Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to arm the configure caller's CPU timer: failed to start the timer of thread 1: Resource temporarily unavailable (os error 11)
+        Pyroscope Agent shutdown failed
+        caller timer failure was rejected and retry succeeded
+        
+--- PASS: TestPythonSignalProfilerCTimerArmingFailure (5.22s)
+=== RUN   TestPythonSignalProfilerLifecycle
+    integration_test.go:134: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+=== RUN   TestPythonSignalProfilerLifecycle/zero_rate
+=== RUN   TestPythonSignalProfilerLifecycle/ctimer_shutdown_fork
+=== RUN   TestPythonSignalProfilerLifecycle/recovery_handlers_preserved
+=== RUN   TestPythonSignalProfilerLifecycle/bounded_drain
+=== RUN   TestPythonSignalProfilerLifecycle/fault_fallback
+=== RUN   TestPythonSignalProfilerLifecycle/ctimer_preexisting_thread_cleanup
+--- PASS: TestPythonSignalProfilerLifecycle (19.75s)
+    --- PASS: TestPythonSignalProfilerLifecycle/zero_rate (2.31s)
+    --- PASS: TestPythonSignalProfilerLifecycle/ctimer_shutdown_fork (2.38s)
+    --- PASS: TestPythonSignalProfilerLifecycle/recovery_handlers_preserved (2.22s)
+    --- PASS: TestPythonSignalProfilerLifecycle/bounded_drain (3.69s)
+    --- PASS: TestPythonSignalProfilerLifecycle/fault_fallback (3.89s)
+    --- PASS: TestPythonSignalProfilerLifecycle/ctimer_preexisting_thread_cleanup (2.08s)
+=== RUN   TestPythonNonCPUIntegrationSuites
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler
+    integration_test.go:318: using integration test wheel /home/user/signal-bug-hunt/artifacts/asan-3.12/pyroscope_io-1.4.0-cp312-cp312-linux_x86_64.whl
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler/alloc_space
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796271526875164771",canary="42ea59c867a8976fe9e69487a5fcf381"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796271526875164771",canary="42ea59c867a8976fe9e69487a5fcf381"}: invalid collapsed stack ""
+    integration_test.go:609: profile {service_name="pyroscopers.python.test.memory.1796271526875164771",canary="42ea59c867a8976fe9e69487a5fcf381"}: invalid collapsed stack ""
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.memory.1796271526875164771",canary="42ea59c867a8976fe9e69487a5fcf381"}:
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;memhog 118658970
+=== RUN   TestPythonNonCPUIntegrationSuites/memory_profiler/inuse_space
+    integration_test.go:612: profile {service_name="pyroscopers.python.test.memory.1796271526875164771",canary="42ea59c867a8976fe9e69487a5fcf381"}:
+        ;Thread._bootstrap;Thread._bootstrap_inner;Thread.run;memhog 9587970
+=== RUN   TestPythonNonCPUIntegrationSuites/concurrent_configure_shutdown
+    integration_test.go:359: not part of the signal profiler suite
+=== RUN   TestPythonNonCPUIntegrationSuites/atexit_shutdown
+    integration_test.go:373: not part of the signal profiler suite
+=== RUN   TestPythonNonCPUIntegrationSuites/fork_child
+    integration_test.go:387: not part of the signal profiler suite
+--- PASS: TestPythonNonCPUIntegrationSuites (18.88s)
+    --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler (18.88s)
+        --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler/alloc_space (15.09s)
+        --- PASS: TestPythonNonCPUIntegrationSuites/memory_profiler/inuse_space (0.02s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/concurrent_configure_shutdown (0.00s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/atexit_shutdown (0.00s)
+    --- SKIP: TestPythonNonCPUIntegrationSuites/fork_child (0.00s)
+=== RUN   TestPythonSignalHandlerSuites
+    integration_test.go:234: not part of the signal profiler suite
+--- SKIP: TestPythonSignalHandlerSuites (0.00s)
+PASS
+ok  	pyroscope-python-integration-test	356.415s

@@ -1,0 +1,27 @@
+decoded profile: pushes=8 total_ns=315300000 process_cpu_s=5.03 wall_s=6.19
+      10200000   3.2% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       9500000   3.0% _bootstrap;_bootstrap_inner;run;worker;raiser;burn
+       9100000   2.9% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;burn
+       8600000   2.7% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       8600000   2.7% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;burn
+       8400000   2.7% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       8400000   2.7% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       8300000   2.6% [dropped: no_thread_state]
+       8200000   2.6% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       8100000   2.6% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;burn
+       8000000   2.5% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       8000000   2.5% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       7900000   2.5% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       7800000   2.5% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;burn
+       7800000   2.5% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       7800000   2.5% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       7000000   2.2% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       6800000   2.2% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       6700000   2.1% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       6500000   2.1% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       6400000   2.0% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       6200000   2.0% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       6000000   1.9% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       5900000   1.9% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+       5900000   1.9% _bootstrap;_bootstrap_inner;run;worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+SUMMARY scen=exceptions timer=ITimer rate=10000 total_s=0.32 cpu_s=5.03 ratio=0.06 stacks=104 dropped={'[dropped: no_thread_state]': 8300000}

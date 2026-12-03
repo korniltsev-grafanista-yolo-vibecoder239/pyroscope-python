@@ -1,0 +1,5 @@
+lifecycle counters {'configured': 138, 'shutdown': 138}
+decoded profile: pushes=21 total_ns=210000000 process_cpu_s=9.49 wall_s=8.43
+     202000000  96.2% _bootstrap;_bootstrap_inner;run;burner;burn
+       8000000   3.8% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;burn
+SUMMARY scen=concurrent_lifecycle timer=CTimer rate=1000 total_s=0.21 cpu_s=9.49 ratio=0.02 stacks=2 dropped={}

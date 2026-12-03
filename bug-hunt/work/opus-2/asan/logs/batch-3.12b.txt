@@ -1,0 +1,6 @@
+restart_churn CTimer exit=0 asan=0  SUMMARY scen=restart_churn timer=CTimer rate=1000 total_s=0.28 cpu_s=9.24 ratio=0.03 stacks=20 dropped={}
+churn_daemon CTimer exit=0 asan=0  SUMMARY scen=churn_daemon timer=CTimer rate=1000 total_s=0.74 cpu_s=4.51 ratio=0.16 stacks=20 dropped={}
+tracing CTimer exit=0 asan=0  SUMMARY scen=tracing timer=CTimer rate=1000 total_s=4.98 cpu_s=5.13 ratio=0.97 stacks=23 dropped={}
+restart_churn ITimer exit=0 asan=0  SUMMARY scen=restart_churn timer=ITimer rate=1000 total_s=2.90 cpu_s=9.53 ratio=0.30 stacks=38 dropped={'[dropped: no_thread_state]': 1635000000}
+churn_daemon ITimer exit=0 asan=0  SUMMARY scen=churn_daemon timer=ITimer rate=1000 total_s=5.72 cpu_s=6.78 ratio=0.84 stacks=25 dropped={'[dropped: no_thread_state]': 3747000000}
+tracing ITimer exit=0 asan=0  SUMMARY scen=tracing timer=ITimer rate=1000 total_s=4.14 cpu_s=6.30 ratio=0.66 stacks=25 dropped={'[dropped: no_thread_state]': 95000000, '[dropped: contentions]': 1000000}

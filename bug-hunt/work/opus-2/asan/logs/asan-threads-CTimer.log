@@ -1,0 +1,5 @@
+decoded profile: pushes=13 total_ns=12482000000 process_cpu_s=12.71 wall_s=12.00
+   12466000000  99.9% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_threads.<locals>.worker;burn
+      11000000   0.1% <module>;main;s_threads;Thread.start
+       5000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_threads.<locals>.worker
+SUMMARY scen=threads timer=CTimer rate=1000 total_s=12.48 cpu_s=12.71 ratio=0.98 stacks=3 dropped={}

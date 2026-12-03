@@ -1,0 +1,28 @@
+churned threads 4952
+decoded profile: pushes=10 total_ns=5962000000 process_cpu_s=6.83 wall_s=8.00
+    3720000000  62.4% [dropped: no_thread_state]
+     746000000  12.5% <module>;main;s_churn;Thread.start
+     739000000  12.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_churn.<locals>.short;burn
+     513000000   8.6% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.notify_all;Condition.notify
+      83000000   1.4% <module>;main;s_churn;Thread.start;Event.wait;Condition.wait
+      65000000   1.1% <module>;main;s_churn;Thread.join
+      32000000   0.5% 
+       9000000   0.2% <module>;main;s_churn
+       9000000   0.2% <module>;main;s_churn;Thread.start;Event.wait;Condition.__exit__
+       6000000   0.1% <module>;main;s_churn;Thread.start;Event.wait;Condition.wait;Condition._acquire_restore
+       5000000   0.1% <module>;main;s_churn;Thread.join;current_thread
+       5000000   0.1% <module>;main;s_churn;Thread.start;Event.wait
+       5000000   0.1% Thread._bootstrap;Thread._bootstrap_inner
+       5000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.__enter__
+       4000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread._delete
+       4000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread._set_os_name
+       2000000   0.0% <module>;main;s_churn;Thread.start;Thread.daemon
+       2000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.notify_all
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_churn.<locals>.short
+       1000000   0.0% <module>;main;s_churn;Thread.start;Event.wait;Condition.__enter__
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run
+       1000000   0.0% <module>;main;s_churn;Thread.__init__;_make_invoke_excepthook
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.notify_all;Condition.notify;Condition._is_owned
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread._set_native_id
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread._set_ident
+SUMMARY scen=churn timer=ITimer rate=1000 total_s=5.96 cpu_s=6.83 ratio=0.87 stacks=26 dropped={'[dropped: no_thread_state]': 3720000000}

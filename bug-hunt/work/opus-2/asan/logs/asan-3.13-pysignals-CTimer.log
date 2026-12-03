@@ -1,0 +1,10 @@
+python signal handler hits 3487
+decoded profile: pushes=7 total_ns=5977000000 process_cpu_s=6.17 wall_s=6.00
+    5958000000  99.7% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+       7000000   0.1% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;s_pysignals.<locals>.h;burn
+       4000000   0.1% <module>;main;s_pysignals
+       2000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;s_pysignals.<locals>.h
+       2000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+SUMMARY scen=pysignals timer=CTimer rate=1000 total_s=5.98 cpu_s=6.17 ratio=0.97 stacks=7 dropped={}

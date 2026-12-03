@@ -1,0 +1,24 @@
+callbacks CTimer exit=0 asan=0  SUMMARY scen=callbacks timer=CTimer rate=1000 total_s=5.64 cpu_s=5.72 ratio=0.99 stacks=4 dropped={}
+generators CTimer exit=0 asan=0  SUMMARY scen=generators timer=CTimer rate=1000 total_s=5.76 cpu_s=5.92 ratio=0.97 stacks=40 dropped={}
+asyncio CTimer exit=0 asan=0  SUMMARY scen=asyncio timer=CTimer rate=1000 total_s=6.00 cpu_s=6.22 ratio=0.97 stacks=96 dropped={}
+exceptions CTimer exit=0 asan=0  SUMMARY scen=exceptions timer=CTimer rate=1000 total_s=5.83 cpu_s=6.02 ratio=0.97 stacks=97 dropped={}
+threads CTimer exit=0 asan=0  SUMMARY scen=threads timer=CTimer rate=1000 total_s=11.89 cpu_s=12.13 ratio=0.98 stacks=8 dropped={}
+churn CTimer exit=0 asan=0  SUMMARY scen=churn timer=CTimer rate=1000 total_s=1.94 cpu_s=6.23 ratio=0.31 stacks=17 dropped={}
+restart CTimer exit=0 asan=0  SUMMARY scen=restart timer=CTimer rate=1000 total_s=3.93 cpu_s=7.65 ratio=0.51 stacks=2 dropped={}
+deep_var CTimer exit=0 asan=0  SUMMARY scen=deep_var timer=CTimer rate=1000 total_s=5.97 cpu_s=6.25 ratio=0.96 stacks=271 dropped={'[dropped: truncated]': 3248000000}
+gc CTimer exit=0 asan=0  SUMMARY scen=gc timer=CTimer rate=1000 total_s=11.46 cpu_s=11.64 ratio=0.98 stacks=7 dropped={}
+pysignals CTimer exit=0 asan=0  SUMMARY scen=pysignals timer=CTimer rate=1000 total_s=5.98 cpu_s=6.17 ratio=0.97 stacks=7 dropped={}
+tracing CTimer exit=0 asan=0  SUMMARY scen=tracing timer=CTimer rate=1000 total_s=5.73 cpu_s=5.90 ratio=0.97 stacks=23 dropped={}
+codechurn CTimer exit=1 asan=1 ==11==ERROR: AddressSanitizer: heap-use-after-free on address 0x6d4b163061c8 at pc 0x6c3b124a6ca6 bp SUMMARY: AddressSanitizer: heap-use-after-free _native.1276938c22cda8fd-cgu.13 in <pyroscope_python_resolve::Resolver<pyroscope_python_resolve::PYO3Types>>::resolve_stack
+callbacks ITimer exit=0 asan=0  SUMMARY scen=callbacks timer=ITimer rate=1000 total_s=3.61 cpu_s=5.79 ratio=0.62 stacks=7 dropped={'[dropped: no_thread_state]': 40000000}
+generators ITimer exit=0 asan=0  SUMMARY scen=generators timer=ITimer rate=1000 total_s=3.47 cpu_s=5.72 ratio=0.61 stacks=43 dropped={'[dropped: no_thread_state]': 58000000}
+asyncio ITimer exit=0 asan=0  SUMMARY scen=asyncio timer=ITimer rate=1000 total_s=3.47 cpu_s=5.69 ratio=0.61 stacks=102 dropped={'[dropped: no_thread_state]': 99000000}
+exceptions ITimer exit=0 asan=0  SUMMARY scen=exceptions timer=ITimer rate=1000 total_s=3.63 cpu_s=5.88 ratio=0.62 stacks=101 dropped={'[dropped: no_thread_state]': 92000000}
+threads ITimer exit=0 asan=0  SUMMARY scen=threads timer=ITimer rate=1000 total_s=7.21 cpu_s=11.78 ratio=0.61 stacks=10 dropped={'[dropped: no_thread_state]': 87000000, '[dropped: contentions]': 1000000}
+churn ITimer exit=0 asan=0  SUMMARY scen=churn timer=ITimer rate=1000 total_s=4.51 cpu_s=5.98 ratio=0.76 stacks=27 dropped={'[dropped: no_thread_state]': 1945000000}
+restart ITimer exit=0 asan=0  SUMMARY scen=restart timer=ITimer rate=1000 total_s=2.64 cpu_s=8.24 ratio=0.32 stacks=6 dropped={'[dropped: no_thread_state]': 50000000}
+deep_var ITimer exit=0 asan=0  SUMMARY scen=deep_var timer=ITimer rate=1000 total_s=5.39 cpu_s=6.34 ratio=0.85 stacks=282 dropped={'[dropped: no_thread_state]': 162000000, '[dropped: truncated]': 3070000000}
+gc ITimer exit=0 asan=0  SUMMARY scen=gc timer=ITimer rate=1000 total_s=8.16 cpu_s=12.39 ratio=0.66 stacks=11 dropped={'[dropped: no_thread_state]': 107000000}
+pysignals ITimer exit=0 asan=0  SUMMARY scen=pysignals timer=ITimer rate=1000 total_s=4.12 cpu_s=6.20 ratio=0.66 stacks=9 dropped={'[dropped: no_thread_state]': 94000000}
+tracing ITimer exit=0 asan=0  SUMMARY scen=tracing timer=ITimer rate=1000 total_s=3.95 cpu_s=6.24 ratio=0.63 stacks=29 dropped={'[dropped: no_thread_state]': 90000000}
+codechurn ITimer exit=1 asan=1 ==11==ERROR: AddressSanitizer: heap-use-after-free on address 0x72660e115e48 at pc 0x71560a2a6ca6 bp SUMMARY: AddressSanitizer: heap-use-after-free _native.1276938c22cda8fd-cgu.13 in <pyroscope_python_resolve::Resolver<pyroscope_python_resolve::PYO3Types>>::resolve_stack

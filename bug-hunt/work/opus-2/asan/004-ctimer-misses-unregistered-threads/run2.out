@@ -1,0 +1,20 @@
+3.12.16 impl=Signal timer=CTimer threading_thread  thread_cpu=2.00s sampled=1.99s
+3.12.16 impl=Signal timer=CTimer low_level_thread  thread_cpu=2.00s sampled=0.00s
+    1150000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;via_threading;burn
+     830000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;via_threading;burn;burn.<locals>.<genexpr>
+      10000000 burn.<locals>.<genexpr>
+      10000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;via_threading;burn;Event.set;Condition.notify_all;Condition.notify
+3.12.16 impl=Signal timer=ITimer threading_thread  thread_cpu=2.00s sampled=1.27s
+3.12.16 impl=Signal timer=ITimer low_level_thread  thread_cpu=2.00s sampled=1.31s
+     830000000 via_low_level;burn
+     810000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;via_threading;burn
+     480000000 via_low_level;burn;burn.<locals>.<genexpr>
+     460000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;via_threading;burn;burn.<locals>.<genexpr>
+      20000000 burn.<locals>.<genexpr>
+3.12.16 impl=PySpy timer=- threading_thread  thread_cpu=2.00s sampled=2.39s
+3.12.16 impl=PySpy timer=- low_level_thread  thread_cpu=2.00s sampled=2.12s
+    2040000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;via_threading;burn
+    1930000000 via_low_level;burn
+     350000000 Thread._bootstrap;Thread._bootstrap_inner;Thread.run;via_threading;burn;burn.<locals>.<genexpr>
+     240000000 burn.<locals>.<genexpr>
+     190000000 via_low_level;burn;burn.<locals>.<genexpr>

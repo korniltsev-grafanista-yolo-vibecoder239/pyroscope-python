@@ -1,0 +1,27 @@
+decoded profile: pushes=7 total_ns=3656000000 process_cpu_s=5.41 wall_s=7.47
+    1652000000  45.2% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+    1628000000  44.5% _bootstrap;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+     117000000   3.2% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;tracer
+     116000000   3.2% [dropped: no_thread_state]
+      98000000   2.7% _bootstrap;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;tracer
+       6000000   0.2% _bootstrap;_bootstrap_inner;run;traced_worker
+       4000000   0.1% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker
+       4000000   0.1% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec
+       4000000   0.1% <module>;main;s_tracing;set
+       3000000   0.1% _bootstrap;_bootstrap_inner;run;traced_worker;rec
+       3000000   0.1% _bootstrap;_bootstrap_inner
+       2000000   0.1% _bootstrap;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.1% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.1% _bootstrap;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;set;notify_all;notify
+       1000000   0.0% _bootstrap;_bootstrap_inner;_set_tstate_lock
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;traced_worker;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% [dropped: contentions]
+       1000000   0.0% _bootstrap;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+SUMMARY scen=tracing timer=ITimer rate=1000 total_s=3.66 cpu_s=5.41 ratio=0.68 stacks=29 dropped={'[dropped: no_thread_state]': 116000000, '[dropped: contentions]': 1000000}

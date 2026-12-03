@@ -1,0 +1,11 @@
+decoded profile: pushes=17 total_ns=9794000000 process_cpu_s=15.21 wall_s=15.99
+    4748000000  48.5% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__init__
+    3678000000  37.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__init__;s_gc.<locals>.Node.__del__;burn
+     989000000  10.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker
+     177000000   1.8% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__init__;s_gc.<locals>.Node.__del__
+     140000000   1.4% [dropped: no_thread_state]
+      57000000   0.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__del__;burn
+       3000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_gc.<locals>.worker;s_gc.<locals>.Node.__del__
+       1000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.notify_all;Condition.notify
+       1000000   0.0% 
+SUMMARY scen=gc timer=ITimer rate=1000 total_s=9.79 cpu_s=15.21 ratio=0.64 stacks=9 dropped={'[dropped: no_thread_state]': 140000000}

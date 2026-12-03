@@ -1,0 +1,18 @@
+python signal handler hits 5882
+decoded profile: pushes=10 total_ns=6178000000 process_cpu_s=8.31 wall_s=8.00
+    5976000000  96.7% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+     166000000   2.7% [dropped: no_thread_state]
+      11000000   0.2% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;s_pysignals.<locals>.h;burn
+       8000000   0.1% <module>;main;s_pysignals
+       5000000   0.1% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;s_pysignals.<locals>.h
+       2000000   0.0% <module>;main;s_pysignals;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+SUMMARY scen=pysignals timer=ITimer rate=1000 total_s=6.18 cpu_s=8.31 ratio=0.74 stacks=15 dropped={'[dropped: no_thread_state]': 166000000}

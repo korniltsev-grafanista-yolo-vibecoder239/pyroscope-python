@@ -1,0 +1,27 @@
+decoded profile: pushes=7 total_ns=5988000000 process_cpu_s=6.14 wall_s=6.20
+    2764000000  46.2% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+    2741000000  45.8% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+     217000000   3.6% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;tracer
+     209000000   3.5% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;tracer
+      11000000   0.2% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker
+       6000000   0.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec
+       4000000   0.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       4000000   0.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec
+       3000000   0.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       3000000   0.1% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;tracer
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec;rec;rec
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       2000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_tracing;<listcomp>;start;wait;wait
+       1000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;traced_worker;is_set
+       1000000   0.0% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;monitored_worker;traced_worker;rec;rec;rec;rec;rec;rec;rec
+SUMMARY scen=tracing timer=CTimer rate=1000 total_s=5.99 cpu_s=6.14 ratio=0.98 stacks=27 dropped={}

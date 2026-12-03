@@ -1,0 +1,27 @@
+decoded profile: pushes=7 total_ns=5830000000 process_cpu_s=6.02 wall_s=6.07
+     237000000   4.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     222000000   3.8% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;burn
+     200000000   3.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;burn
+     169000000   2.9% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     161000000   2.8% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     153000000   2.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     153000000   2.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     149000000   2.6% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     147000000   2.5% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     145000000   2.5% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;burn
+     145000000   2.5% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;burn
+     140000000   2.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     140000000   2.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;burn
+     140000000   2.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     134000000   2.3% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     124000000   2.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     123000000   2.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     122000000   2.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     121000000   2.1% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     115000000   2.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     115000000   2.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     114000000   2.0% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     111000000   1.9% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     107000000   1.8% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+     107000000   1.8% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_exceptions.<locals>.worker;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;raiser;burn
+SUMMARY scen=exceptions timer=CTimer rate=1000 total_s=5.83 cpu_s=6.02 ratio=0.97 stacks=97 dropped={}

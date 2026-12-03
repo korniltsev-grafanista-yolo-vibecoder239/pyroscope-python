@@ -1,0 +1,10 @@
+python signal handler hits 4875
+decoded profile: pushes=10 total_ns=5263000000 process_cpu_s=8.28 wall_s=8.00
+    5114000000  97.2% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn
+      94000000   1.8% [dropped: no_thread_state]
+      47000000   0.9% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;burn;s_pysignals.<locals>.h;burn
+       4000000   0.1% <module>;main;s_pysignals
+       2000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec;rec;rec;rec;rec;rec;rec;rec;rec
+       1000000   0.0% <module>;main;s_pysignals;rec;rec
+SUMMARY scen=pysignals timer=ITimer rate=1000 total_s=5.26 cpu_s=8.28 ratio=0.64 stacks=7 dropped={'[dropped: no_thread_state]': 94000000}

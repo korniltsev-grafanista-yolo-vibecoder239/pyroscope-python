@@ -1,0 +1,19 @@
+decoded profile: pushes=17 total_ns=9427000000 process_cpu_s=14.82 wall_s=15.39
+    3006000000  31.9% _bootstrap;_bootstrap_inner;run;worker;<listcomp>;__init__
+    2158000000  22.9% _bootstrap;_bootstrap_inner;run;worker;<listcomp>;__init__;__del__;burn
+    1348000000  14.3% _bootstrap;_bootstrap_inner;run;worker;<listcomp>;__init__;<listcomp>
+    1278000000  13.6% _bootstrap;_bootstrap_inner;run;worker;<listcomp>;__del__;burn
+    1234000000  13.1% _bootstrap;_bootstrap_inner;run;worker;<listcomp>
+     115000000   1.2% _bootstrap;_bootstrap_inner;run;worker;<listcomp>;__init__;__del__
+      91000000   1.0% [dropped: no_thread_state]
+      75000000   0.8% _bootstrap;_bootstrap_inner;run;worker;<listcomp>;__del__
+      56000000   0.6% _bootstrap;_bootstrap_inner;run;worker;__del__;burn
+      49000000   0.5% _bootstrap;_bootstrap_inner;run;worker
+       5000000   0.1% <module>;main;s_gc;<listcomp>;join;_wait_for_tstate_lock
+       4000000   0.0% <module>;main;s_gc;<listcomp>;start;wait;wait
+       3000000   0.0% <module>;main
+       2000000   0.0% _bootstrap;_bootstrap_inner;run;worker;__del__
+       1000000   0.0% <module>;main;s_gc;<listcomp>;__init__;__init__;__init__
+       1000000   0.0% [dropped: contentions]
+       1000000   0.0% 
+SUMMARY scen=gc timer=ITimer rate=1000 total_s=9.43 cpu_s=14.82 ratio=0.64 stacks=17 dropped={'[dropped: no_thread_state]': 91000000, '[dropped: contentions]': 1000000}

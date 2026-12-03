@@ -1,0 +1,28 @@
+daemon threads 9651
+decoded profile: pushes=10 total_ns=8395000000 process_cpu_s=10.04 wall_s=8.00
+    5406000000  64.4% [dropped: no_thread_state]
+    1229000000  14.6% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.notify_all;Condition.notify
+     601000000   7.2% <module>;main;s_churn_daemon;Thread.start
+     497000000   5.9% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;burn
+     225000000   2.7% <module>;main;s_churn_daemon
+     109000000   1.3% <module>;main;s_churn_daemon;Thread.__init__
+      64000000   0.8% <module>;main;s_churn_daemon;Thread.__init__;__init__;Event.__init__;__init__;Condition.__init__
+      63000000   0.8% <module>;main;s_churn_daemon;Thread.__init__;_newname
+      40000000   0.5% <module>;main;s_churn_daemon;active_count
+      36000000   0.4% <module>;main;s_churn_daemon;Thread.__init__;_make_invoke_excepthook
+      31000000   0.4% 
+      29000000   0.3% <module>;main;s_churn_daemon;Thread.__init__;__init__;Event.__init__
+      19000000   0.2% <module>;main;s_churn_daemon;Thread.__init__;WeakSet.add
+       7000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread._set_os_name
+       7000000   0.1% <module>;main;s_churn_daemon;Thread.start;Event.wait;Condition.wait
+       5000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Thread._delete
+       4000000   0.0% <module>;main;s_churn_daemon;Thread.start;Event.wait
+       4000000   0.0% Thread._bootstrap;Thread._bootstrap_inner
+       3000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.__enter__
+       3000000   0.0% <module>;main;s_churn_daemon;Thread.start;Event.wait;Condition.__exit__
+       2000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Thread._set_ident
+       2000000   0.0% <module>;main;s_churn_daemon;Thread.__init__;__init__
+       2000000   0.0% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.notify_all
+       2000000   0.0% <module>;main;s_churn_daemon;Thread.start;Event.wait;Condition.wait;Condition._acquire_restore
+       1000000   0.0% <module>;main;s_churn_daemon;WeakSet.__init__.<locals>._remove
+SUMMARY scen=churn_daemon timer=ITimer rate=1000 total_s=8.39 cpu_s=10.04 ratio=0.84 stacks=29 dropped={'[dropped: no_thread_state]': 5406000000}

@@ -1,0 +1,23 @@
+daemon threads 5005
+decoded profile: pushes=8 total_ns=1598000000 process_cpu_s=9.38 wall_s=8.00
+     555000000  34.7% <module>;main;s_churn_daemon;start
+     375000000  23.5% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;burn
+     190000000  11.9% <module>;main;s_churn_daemon;__init__;__init__;__init__
+     165000000  10.3% <module>;main;s_churn_daemon
+      86000000   5.4% <module>;main;s_churn_daemon;__init__
+      37000000   2.3% <module>;main;s_churn_daemon;active_count
+      26000000   1.6% <module>;main;s_churn_daemon;__init__;_newname
+      21000000   1.3% <module>;main;s_churn_daemon;__init__;add
+      19000000   1.2% _bootstrap;_bootstrap_inner
+      19000000   1.2% <module>;main;s_churn_daemon;__init__;__init__
+      18000000   1.1% <module>;main;s_churn_daemon;_remove
+      14000000   0.9% <module>;main;s_churn_daemon;__init__;_make_invoke_excepthook
+      14000000   0.9% <module>;main;s_churn_daemon;start;wait;wait;_acquire_restore
+      12000000   0.8% <module>;main;s_churn_daemon;start;wait;wait
+      10000000   0.6% _bootstrap;_bootstrap_inner;ident
+       9000000   0.6% <module>;main;s_churn_daemon;start;wait
+       8000000   0.5% _bootstrap;_bootstrap_inner;_bootstrap_inner;run
+       8000000   0.5% _bootstrap;_bootstrap_inner;_bootstrap_inner
+       8000000   0.5% <module>;main;s_churn_daemon;start;wait;__exit__
+       4000000   0.3% <module>;main;s_churn_daemon;start;is_set
+SUMMARY scen=churn_daemon timer=CTimer rate=1000 total_s=1.60 cpu_s=9.38 ratio=0.17 stacks=20 dropped={}

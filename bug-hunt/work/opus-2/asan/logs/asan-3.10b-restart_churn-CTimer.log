@@ -1,0 +1,19 @@
+restart cycles 75
+decoded profile: pushes=60 total_ns=368000000 process_cpu_s=6.72 wall_s=7.66
+     260000000  70.7% _bootstrap;_bootstrap_inner;_bootstrap_inner;run;burn
+      47000000  12.8% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;start
+      11000000   3.0% _bootstrap;_bootstrap_inner;_bootstrap_inner
+      11000000   3.0% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;start;wait;wait
+      10000000   2.7% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;start;wait
+       8000000   2.2% _bootstrap;_bootstrap_inner
+       4000000   1.1% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;__init__;__init__;__init__
+       3000000   0.8% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;__init__;add
+       3000000   0.8% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;join;_wait_for_tstate_lock;_stop
+       3000000   0.8% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;start;wait;wait;_acquire_restore
+       2000000   0.5% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;__init__
+       2000000   0.5% _bootstrap;_bootstrap_inner;run;churner;_remove
+       1000000   0.3% _bootstrap;_bootstrap_inner;ident
+       1000000   0.3% _bootstrap;_bootstrap_inner;_bootstrap_inner;run
+       1000000   0.3% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;__init__;current_thread
+       1000000   0.3% _bootstrap;_bootstrap_inner;run;churner;<listcomp>;__init__;_newname
+SUMMARY scen=restart_churn timer=CTimer rate=1000 total_s=0.37 cpu_s=6.72 ratio=0.05 stacks=16 dropped={}

@@ -1,0 +1,15 @@
+/work/stress/stress.py:434: DeprecationWarning: This process (pid=11) is running Pyroscope, use of fork() may lead to deadlocks in the child. Forking after Pyroscope starts is unsupported; configure Pyroscope after forking or call pyroscope.shutdown() before forking. See https://github.com/grafana/pyroscope-python/issues/122 for details.
+  globals()['s_' + SCEN]()
+forks 59
+decoded profile: pushes=8 total_ns=2948000000 process_cpu_s=5.69 wall_s=6.09
+    2660000000  90.2% _bootstrap;_bootstrap_inner;run;worker;burn
+     208000000   7.1% [dropped: no_thread_state]
+      60000000   2.0% <module>;main;s_fork
+      10000000   0.3% <module>;main;s_fork;_releaseLock
+       3000000   0.1% _bootstrap;_bootstrap_inner;run;worker
+       2000000   0.1% <module>;main;s_fork;<listcomp>;start;wait;wait
+       2000000   0.1% [dropped: contentions]
+       1000000   0.0% <module>;main;s_fork;<listcomp>;start
+       1000000   0.0% <module>;main;s_fork;_showwarnmsg;_showwarnmsg_impl;_formatwarnmsg;_formatwarnmsg_impl
+       1000000   0.0% <module>;main;s_fork;_showwarnmsg;_showwarnmsg_impl;_formatwarnmsg;_formatwarnmsg_impl;getline;getlines
+SUMMARY scen=fork timer=ITimer rate=1000 total_s=2.95 cpu_s=5.69 ratio=0.52 stacks=10 dropped={'[dropped: no_thread_state]': 208000000, '[dropped: contentions]': 2000000}

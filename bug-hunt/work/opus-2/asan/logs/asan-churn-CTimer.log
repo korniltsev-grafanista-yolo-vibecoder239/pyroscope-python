@@ -1,0 +1,23 @@
+churned threads 6672
+decoded profile: pushes=9 total_ns=1345000000 process_cpu_s=9.08 wall_s=8.01
+    1165000000  86.6% <module>;main;s_churn;Thread.start
+      71000000   5.3% <module>;main;s_churn;Thread.join
+      27000000   2.0% <module>;main;s_churn
+      20000000   1.5% <module>;main;s_churn;Thread.start;Event.wait;Condition.wait
+       9000000   0.7% <module>;main;s_churn;Thread.join;current_thread
+       8000000   0.6% <module>;main;s_churn;Thread.start;Event.wait
+       7000000   0.5% <module>;main;s_churn;Thread.start;Thread.daemon
+       5000000   0.4% <module>;main;s_churn;Thread.start;Event.wait;Condition.wait;Condition._is_owned
+       5000000   0.4% Thread._bootstrap;Thread._bootstrap_inner;Thread.run;s_churn.<locals>.short;burn
+       4000000   0.3% <module>;main;s_churn;Thread.__init__
+       4000000   0.3% <module>;main;s_churn;Thread.__init__;__init__;Event.__init__;__init__;Condition.__init__
+       4000000   0.3% <module>;main;s_churn;Thread.__init__;__init__;Event.__init__
+       3000000   0.2% <module>;main;s_churn;Thread.__init__;_newname
+       3000000   0.2% <module>;main;s_churn;Thread.__init__;_make_invoke_excepthook
+       2000000   0.1% <module>;main;s_churn;Thread.start;Event.wait;Condition.wait;Condition._acquire_restore
+       2000000   0.1% Thread._bootstrap;Thread._bootstrap_inner
+       2000000   0.1% <module>;main;s_churn;Thread.start;Event.wait;Condition.__exit__
+       2000000   0.1% <module>;main;s_churn;Thread.start;Event.wait;Condition.wait;Condition._release_save
+       1000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;Event.set;Condition.__enter__
+       1000000   0.1% Thread._bootstrap;Thread._bootstrap_inner;_install_stack_threads.<locals>._delete;Thread.ident
+SUMMARY scen=churn timer=CTimer rate=1000 total_s=1.34 cpu_s=9.08 ratio=0.15 stacks=20 dropped={}

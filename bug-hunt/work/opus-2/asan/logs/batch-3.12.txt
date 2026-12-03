@@ -1,0 +1,26 @@
+callbacks CTimer exit=0 asan=0  SUMMARY scen=callbacks timer=CTimer rate=1000 total_s=7.49 cpu_s=7.58 ratio=0.99 stacks=2 dropped={}
+generators CTimer exit=0 asan=0  SUMMARY scen=generators timer=CTimer rate=1000 total_s=7.62 cpu_s=7.80 ratio=0.98 stacks=43 dropped={}
+asyncio CTimer exit=0 asan=0  SUMMARY scen=asyncio timer=CTimer rate=1000 total_s=8.40 cpu_s=8.70 ratio=0.97 stacks=113 dropped={}
+exceptions CTimer exit=0 asan=0  SUMMARY scen=exceptions timer=CTimer rate=1000 total_s=8.06 cpu_s=8.30 ratio=0.97 stacks=106 dropped={}
+threads CTimer exit=0 asan=0  SUMMARY scen=threads timer=CTimer rate=1000 total_s=13.13 cpu_s=13.35 ratio=0.98 stacks=6 dropped={}
+churn CTimer exit=0 asan=0  SUMMARY scen=churn timer=CTimer rate=1000 total_s=2.67 cpu_s=9.30 ratio=0.29 stacks=26 dropped={}
+restart CTimer exit=0 asan=0  SUMMARY scen=restart timer=CTimer rate=1000 total_s=4.77 cpu_s=9.95 ratio=0.48 stacks=4 dropped={}
+deep_var CTimer exit=0 asan=0  SUMMARY scen=deep_var timer=CTimer rate=1000 total_s=8.00 cpu_s=8.36 ratio=0.96 stacks=312 dropped={'[dropped: truncated]': 4768000000}
+gc CTimer exit=0 asan=0  SUMMARY scen=gc timer=CTimer rate=1000 total_s=16.23 cpu_s=16.47 ratio=0.99 stacks=9 dropped={}
+pysignals CTimer exit=0 asan=0  SUMMARY scen=pysignals timer=CTimer rate=1000 total_s=8.00 cpu_s=8.31 ratio=0.96 stacks=8 dropped={}
+fork CTimer exit=0 asan=0  SUMMARY scen=fork timer=CTimer rate=1000 total_s=8.00 cpu_s=8.31 ratio=0.96 stacks=7 dropped={'[dropped: contentions]': 24000000}
+concurrent_lifecycle CTimer exit=0 asan=0  SUMMARY scen=concurrent_lifecycle timer=CTimer rate=1000 total_s=0.19 cpu_s=9.14 ratio=0.02 stacks=2 dropped={}
+codechurn CTimer exit=1 asan=1 ==10==ERROR: AddressSanitizer: heap-use-after-free on address 0x767d564b7fc8 at pc 0x756d53074526 bp SUMMARY: AddressSanitizer: heap-use-after-free _native.1276938c22cda8fd-cgu.12 in <pyroscope_python_resolve::Resolver<pyroscope_python_resolve::PYO3Types>>::resolve_stack
+callbacks ITimer exit=0 asan=0  SUMMARY scen=callbacks timer=ITimer rate=1000 total_s=5.34 cpu_s=8.15 ratio=0.66 stacks=8 dropped={'[dropped: no_thread_state]': 35000000}
+generators ITimer exit=0 asan=0  SUMMARY scen=generators timer=ITimer rate=1000 total_s=4.69 cpu_s=7.81 ratio=0.60 stacks=56 dropped={'[dropped: no_thread_state]': 63000000}
+asyncio ITimer exit=0 asan=0  SUMMARY scen=asyncio timer=ITimer rate=1000 total_s=5.41 cpu_s=8.40 ratio=0.64 stacks=113 dropped={'[dropped: no_thread_state]': 120000000}
+exceptions ITimer exit=0 asan=0  SUMMARY scen=exceptions timer=ITimer rate=1000 total_s=5.15 cpu_s=8.28 ratio=0.62 stacks=107 dropped={'[dropped: no_thread_state]': 98000000}
+threads ITimer exit=0 asan=0  SUMMARY scen=threads timer=ITimer rate=1000 total_s=9.12 cpu_s=15.29 ratio=0.60 stacks=12 dropped={'[dropped: no_thread_state]': 110000000}
+churn ITimer exit=0 asan=0  SUMMARY scen=churn timer=ITimer rate=1000 total_s=7.13 cpu_s=9.56 ratio=0.75 stacks=31 dropped={'[dropped: no_thread_state]': 3690000000}
+restart ITimer exit=0 asan=0  SUMMARY scen=restart timer=ITimer rate=1000 total_s=3.33 cpu_s=10.27 ratio=0.32 stacks=9 dropped={'[dropped: no_thread_state]': 40000000}
+deep_var ITimer exit=0 asan=0  SUMMARY scen=deep_var timer=ITimer rate=1000 total_s=5.33 cpu_s=8.39 ratio=0.64 stacks=306 dropped={'[dropped: no_thread_state]': 202000000, '[dropped: truncated]': 2958000000}
+gc ITimer exit=0 asan=0  SUMMARY scen=gc timer=ITimer rate=1000 total_s=9.79 cpu_s=15.21 ratio=0.64 stacks=9 dropped={'[dropped: no_thread_state]': 140000000}
+pysignals ITimer exit=0 asan=0  SUMMARY scen=pysignals timer=ITimer rate=1000 total_s=5.26 cpu_s=8.28 ratio=0.64 stacks=7 dropped={'[dropped: no_thread_state]': 94000000}
+fork ITimer exit=0 asan=0  SUMMARY scen=fork timer=ITimer rate=1000 total_s=4.59 cpu_s=8.49 ratio=0.54 stacks=15 dropped={'[dropped: no_thread_state]': 317000000, '[dropped: contentions]': 3000000}
+concurrent_lifecycle ITimer exit=0 asan=0  SUMMARY scen=concurrent_lifecycle timer=ITimer rate=1000 total_s=0.27 cpu_s=9.70 ratio=0.03 stacks=7 dropped={'[dropped: no_thread_state]': 65000000}
+codechurn ITimer exit=1 asan=1 ==11==ERROR: AddressSanitizer: heap-use-after-free on address 0x6df12c8bc208 at pc 0x6ce1293d2526 bp SUMMARY: AddressSanitizer: heap-use-after-free _native.1276938c22cda8fd-cgu.12 in <pyroscope_python_resolve::Resolver<pyroscope_python_resolve::PYO3Types>>::resolve_stack

@@ -1,0 +1,44 @@
+run 1 timer=ITimer rc=1 asan_reports=1
+==12==ERROR: AddressSanitizer: stack-use-after-return on address 0x70dac7242578 at pc 0x70dacea6dc9a bp 0x70dac80b48a0 sp 0x70dac80b4898
+READ of size 8 at 0x70dac7242578 thread T7
+    #0 0x70dacea6dc99 in pyroscope_python_unwind::unwind_thread pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #1 0x70dacea6dfce in pyroscope_python_unwind::handler pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #2 0x70dace6adfcd in _native::signal_sampler::signal_handler _native.1276938c22cda8fd-cgu.14
+Address 0x70dac7242578 is located in stack of thread T7 at offset 376 in frame
+    #0 0x74dad274ec5f in _PyEval_EvalFrameDefault /tmp/cpython/Python/ceval.c:657
+
+  This frame has 14 object(s):
+    [368, 448) 'entry_frame' <== Memory access at offset 376 is inside this variable
+run 2 timer=ITimer rc=1 asan_reports=1
+==28==ERROR: AddressSanitizer: stack-use-after-return on address 0x74625639ad78 at pc 0x74625c86dc9a bp 0x7462571ce8a0 sp 0x7462571ce898
+READ of size 8 at 0x74625639ad78 thread T6
+    #0 0x74625c86dc99 in pyroscope_python_unwind::unwind_thread pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #1 0x74625c86dfce in pyroscope_python_unwind::handler pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #2 0x74625c4adfcd in _native::signal_sampler::signal_handler _native.1276938c22cda8fd-cgu.14
+Address 0x74625639ad78 is located in stack of thread T6 at offset 376 in frame
+    #0 0x7862606cac5f in _PyEval_EvalFrameDefault /tmp/cpython/Python/ceval.c:657
+
+  This frame has 14 object(s):
+    [368, 448) 'entry_frame' <== Memory access at offset 376 is inside this variable
+run 3 timer=ITimer rc=1 asan_reports=1
+==44==ERROR: AddressSanitizer: stack-use-after-return on address 0x6f900d17f178 at pc 0x6f901366dc9a bp 0x6f900dfce8a0 sp 0x6f900dfce898
+READ of size 8 at 0x6f900d17f178 thread T6
+    #0 0x6f901366dc99 in pyroscope_python_unwind::unwind_thread pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #1 0x6f901366dfce in pyroscope_python_unwind::handler pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #2 0x6f90132adfcd in _native::signal_sampler::signal_handler _native.1276938c22cda8fd-cgu.14
+Address 0x6f900d17f178 is located in stack of thread T6 at offset 376 in frame
+    #0 0x739017485c5f in _PyEval_EvalFrameDefault /tmp/cpython/Python/ceval.c:657
+
+  This frame has 14 object(s):
+    [368, 448) 'entry_frame' <== Memory access at offset 376 is inside this variable
+run 4 timer=ITimer rc=1 asan_reports=1
+==60==ERROR: AddressSanitizer: stack-use-after-return on address 0x7b2367c03578 at pc 0x7b236f46dc9a bp 0x7b2368ab46a0 sp 0x7b2368ab4698
+READ of size 8 at 0x7b2367c03578 thread T7
+    #0 0x7b236f46dc99 in pyroscope_python_unwind::unwind_thread pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #1 0x7b236f46dfce in pyroscope_python_unwind::handler pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #2 0x7b236f0adfcd in _native::signal_sampler::signal_handler _native.1276938c22cda8fd-cgu.14
+Address 0x7b2367c03578 is located in stack of thread T7 at offset 376 in frame
+    #0 0x7f2373213c5f in _PyEval_EvalFrameDefault /tmp/cpython/Python/ceval.c:657
+
+  This frame has 14 object(s):
+    [368, 448) 'entry_frame' <== Memory access at offset 376 is inside this variable

@@ -1,0 +1,28 @@
+ok alrm_nest CTimer OK alrm_nest CTimer 963
+ok alrm_nest CTimer OK alrm_nest CTimer 1192
+ok alrm_nest ITimer OK alrm_nest ITimer 1132
+ok alrm_nest ITimer OK alrm_nest ITimer 928
+ok usr1 CTimer OK usr1 CTimer 5555
+ok usr1 CTimer OK usr1 CTimer 4852
+ok usr1 ITimer OK usr1 ITimer 5682
+ok usr1 ITimer OK usr1 ITimer 6824
+ok pkill_nest CTimer OK pkill_nest CTimer 141
+ok pkill_nest CTimer OK pkill_nest CTimer 133
+ok pkill_nest ITimer OK pkill_nest ITimer 113
+ok pkill_nest ITimer OK pkill_nest ITimer 112
+ok fhreg CTimer OK fhreg CTimer 0
+FAIL rc=139 fhreg CTimer run2 /w/fail-fhreg-CTimer-2-1.log
+FAIL rc=139 fhreg ITimer run1 /w/fail-fhreg-ITimer-1-1.log
+FAIL rc=139 fhreg ITimer run2 /w/fail-fhreg-ITimer-2-1.log
+ok fh_before_alrm CTimer OK fh_before_alrm CTimer 831
+ok fh_before_alrm CTimer OK fh_before_alrm CTimer 879
+ok fh_before_alrm ITimer OK fh_before_alrm ITimer 1011
+ok fh_before_alrm ITimer OK fh_before_alrm ITimer 1105
+ok siginterrupt_alrm CTimer OK siginterrupt_alrm CTimer 278
+ok siginterrupt_alrm CTimer OK siginterrupt_alrm CTimer 272
+ok siginterrupt_alrm ITimer OK siginterrupt_alrm ITimer 240
+ok siginterrupt_alrm ITimer OK siginterrupt_alrm ITimer 255
+ok wakeup_alrm CTimer OK wakeup_alrm CTimer 220
+ok wakeup_alrm CTimer OK wakeup_alrm CTimer 245
+ok wakeup_alrm ITimer OK wakeup_alrm ITimer 274
+ok wakeup_alrm ITimer OK wakeup_alrm ITimer 283

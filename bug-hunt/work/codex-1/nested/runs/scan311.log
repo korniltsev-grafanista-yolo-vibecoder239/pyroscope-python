@@ -1,0 +1,9 @@
+depth=103 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139
+depth=101 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139
+depth=99 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139
+depth=97 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139
+depth=95 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139
+depth=93 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139
+depth=91 | base=0 itimer=0 ctimer=0 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=0
+depth=89 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0
+depth=87 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0

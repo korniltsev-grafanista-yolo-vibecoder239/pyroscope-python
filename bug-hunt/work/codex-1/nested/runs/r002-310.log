@@ -1,0 +1,3 @@
+run 1 timer=CTimer rc=0 asan_reports=0
+run 2 timer=CTimer rc=0 asan_reports=0
+run 3 timer=CTimer rc=0 asan_reports=0

@@ -1,0 +1,68 @@
+bash: line 3:    10 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    13 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    20 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:    27 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    30 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    37 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:    44 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    47 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    54 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+depth=100 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139
+bash: line 3:    61 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    64 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    71 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:    78 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    81 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    88 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:    95 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:    98 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   105 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+depth=96 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139
+bash: line 3:   112 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   116 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   124 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   132 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   136 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   144 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   152 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   155 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   163 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+depth=92 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139
+bash: line 3:   170 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   174 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   182 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   189 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   193 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   201 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   208 Segmentation fault      NOPROF=1 BASELINE_SIG=1 THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   212 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   220 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+depth=90 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139 | base=139 itimer=139 ctimer=139
+bash: line 3:   232 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   240 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   251 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   258 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   269 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   277 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+depth=88 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139
+bash: line 3:   289 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   297 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   309 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   317 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   329 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+depth=86 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139
+bash: line 3:   337 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   349 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   357 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   369 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   377 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+bash: line 3:   389 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 ITimer > /dev/null 2>&1
+bash: line 3:   397 Segmentation fault      THREADS=2 timeout 60 python /s/stack.py repr $S $d 2 CTimer > /dev/null 2>&1
+depth=84 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139 | base=0 itimer=139 ctimer=139
+depth=82 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0
+depth=80 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0
+depth=78 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0
+depth=76 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0
+depth=74 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0
+depth=72 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0
+depth=70 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0 | base=0 itimer=0 ctimer=0

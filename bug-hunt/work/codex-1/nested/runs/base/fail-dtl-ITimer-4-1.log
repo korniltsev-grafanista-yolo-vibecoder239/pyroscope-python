@@ -1,0 +1,160 @@
+OK dtl ITimer 0
+=================================================================
+==362==ERROR: AddressSanitizer: heap-use-after-free on address 0x7b835a036490 at pc 0x7df35b6e81af bp 0x79f35227cad0 sp 0x79f35227cac8
+READ of size 8 at 0x7b835a036490 thread T90
+    #0 0x7df35b6e81ae in tstate_is_freed /tmp/cpython/Python/traceback.c:1099:35
+    #1 0x7df35b6e81ae in dump_traceback /tmp/cpython/Python/traceback.c:1123:9
+    #2 0x7df35b6e8574 in _Py_DumpTracebackThreads /tmp/cpython/Python/traceback.c:1335:9
+    #3 0x7df35b723160 in faulthandler_thread /tmp/cpython/./Modules/faulthandler.c:672:18
+    #4 0x7df35b6e3a3c in pythread_wrapper /tmp/cpython/Python/thread_pthread.h:242:5
+    #5 0x64a59a33dc4a in asan_thread_start(void*) asan_interceptors.cpp.o
+    #6 0x7df35ac50db9  (/usr/lib/x86_64-linux-gnu/libc.so.6+0xa3db9) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #7 0x7df35ace4393 in clone (/usr/lib/x86_64-linux-gnu/libc.so.6+0x137393) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+
+0x7b835a036490 is located 16 bytes inside of 936-byte region [0x7b835a036480,0x7b835a036828)
+freed by thread T1 here:
+    #0 0x64a59a34019a in free (/usr/local/bin/python3.14+0xd319a) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x7df35b8239ab in thread_run /tmp/cpython/./Modules/_threadmodule.c:377:5
+    #2 0x7df35b6e3a3c in pythread_wrapper /tmp/cpython/Python/thread_pthread.h:242:5
+    #3 0x64a59a33dc4a in asan_thread_start(void*) asan_interceptors.cpp.o
+
+previously allocated by thread T0 here:
+    #0 0x64a59a34060d in calloc (/usr/local/bin/python3.14+0xd360d) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x7df35b69cf7a in alloc_threadstate /tmp/cpython/Python/pystate.c:1518:18
+    #2 0x7df35b69cf7a in new_threadstate /tmp/cpython/Python/pystate.c:1647:34
+    #3 0x7df35b822ceb in ThreadHandle_start /tmp/cpython/./Modules/_threadmodule.c:428:20
+    #4 0x7df35b822ceb in do_start_new_thread /tmp/cpython/./Modules/_threadmodule.c:1874:9
+    #5 0x7df35b821149 in thread_PyThread_start_joinable_thread /tmp/cpython/./Modules/_threadmodule.c:1997:14
+    #6 0x7df35b2c9507 in cfunction_call /tmp/cpython/Objects/methodobject.c:564:18
+    #7 0x7df35b1d6501 in _PyObject_MakeTpCall /tmp/cpython/Objects/call.c:242:18
+    #8 0x7df35b55b070 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:2961:35
+    #9 0x7df35b53f390 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #10 0x7df35b53f390 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #11 0x7df35b53f390 in PyEval_EvalCode /tmp/cpython/Python/ceval.c:990:21
+    #12 0x7df35b6a8c5a in run_eval_code_obj /tmp/cpython/Python/pythonrun.c:1403:12
+    #13 0x7df35b6a8c5a in run_mod /tmp/cpython/Python/pythonrun.c:1497:19
+    #14 0x7df35b6a2abb in _PyRun_File /tmp/cpython/Python/pythonrun.c:1330:15
+    #15 0x7df35b6a2abb in _PyRun_SimpleFile /tmp/cpython/Python/pythonrun.c:539:15
+    #16 0x7df35b6a20f1 in _PyRun_AnyFile /tmp/cpython/Python/pythonrun.c:84:18
+    #17 0x7df35b71a127 in pymain_run_file_obj /tmp/cpython/Modules/main.c:441:24
+    #18 0x7df35b71a127 in pymain_run_file /tmp/cpython/Modules/main.c:462:20
+    #19 0x7df35b7188fb in pymain_run_python /tmp/cpython/Modules/main.c:757:21
+    #20 0x7df35b7188fb in Py_RunMain /tmp/cpython/Modules/main.c:844:5
+    #21 0x7df35b71946b in pymain_main /tmp/cpython/Modules/main.c:874:12
+    #22 0x7df35b7195d2 in Py_BytesMain /tmp/cpython/Modules/main.c:898:12
+    #23 0x7df35abd7600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #24 0x7df35abd7717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #25 0x64a59a29a374 in _start (/usr/local/bin/python3.14+0x2d374) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+
+Thread T90 created by T5 here:
+    #0 0x64a59a3239a5 in pthread_create (/usr/local/bin/python3.14+0xb69a5) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x7df35b6e1f64 in do_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:291:14
+    #2 0x7df35b6e2046 in PyThread_start_new_thread /tmp/cpython/Python/thread_pthread.h:346:9
+    #3 0x7df35b720a8b in faulthandler_dump_traceback_later /tmp/cpython/./Modules/faulthandler.c:827:9
+    #4 0x7df35b2c9507 in cfunction_call /tmp/cpython/Objects/methodobject.c:564:18
+    #5 0x7df35b1d6501 in _PyObject_MakeTpCall /tmp/cpython/Objects/call.c:242:18
+    #6 0x7df35b55bdb0 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:3229:35
+    #7 0x7df35b53fd90 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #8 0x7df35b53fd90 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #9 0x7df35b1db259 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #10 0x7df35b1db259 in _PyObject_VectorcallPrepend /tmp/cpython/Objects/call.c:852:20
+    #11 0x7df35b5c9626 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #12 0x7df35b5c9626 in context_run /tmp/cpython/Python/context.c:796:29
+    #13 0x7df35b561df8 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:3746:35
+    #14 0x7df35b53fd90 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #15 0x7df35b53fd90 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #16 0x7df35b1db259 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:177:11
+    #17 0x7df35b1db259 in _PyObject_VectorcallPrepend /tmp/cpython/Objects/call.c:852:20
+    #18 0x7df35b8238ca in thread_run /tmp/cpython/./Modules/_threadmodule.c:359:21
+    #19 0x7df35b6e3a3c in pythread_wrapper /tmp/cpython/Python/thread_pthread.h:242:5
+    #20 0x64a59a33dc4a in asan_thread_start(void*) asan_interceptors.cpp.o
+
+Thread T5 created by T0 here:
+    #0 0x64a59a3239a5 in pthread_create (/usr/local/bin/python3.14+0xb69a5) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x7df35b6e1f64 in do_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:291:14
+    #2 0x7df35b6e1bb1 in PyThread_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:333:9
+    #3 0x7df35b822e80 in ThreadHandle_start /tmp/cpython/./Modules/_threadmodule.c:445:9
+    #4 0x7df35b822e80 in do_start_new_thread /tmp/cpython/./Modules/_threadmodule.c:1874:9
+    #5 0x7df35b821149 in thread_PyThread_start_joinable_thread /tmp/cpython/./Modules/_threadmodule.c:1997:14
+    #6 0x7df35b2c9507 in cfunction_call /tmp/cpython/Objects/methodobject.c:564:18
+    #7 0x7df35b1d6501 in _PyObject_MakeTpCall /tmp/cpython/Objects/call.c:242:18
+    #8 0x7df35b55bdb0 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:3229:35
+    #9 0x7df35b53f390 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #10 0x7df35b53f390 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #11 0x7df35b53f390 in PyEval_EvalCode /tmp/cpython/Python/ceval.c:990:21
+    #12 0x7df35b6a8c5a in run_eval_code_obj /tmp/cpython/Python/pythonrun.c:1403:12
+    #13 0x7df35b6a8c5a in run_mod /tmp/cpython/Python/pythonrun.c:1497:19
+    #14 0x7df35b6a2abb in _PyRun_File /tmp/cpython/Python/pythonrun.c:1330:15
+    #15 0x7df35b6a2abb in _PyRun_SimpleFile /tmp/cpython/Python/pythonrun.c:539:15
+    #16 0x7df35b6a20f1 in _PyRun_AnyFile /tmp/cpython/Python/pythonrun.c:84:18
+    #17 0x7df35b71a127 in pymain_run_file_obj /tmp/cpython/Modules/main.c:441:24
+    #18 0x7df35b71a127 in pymain_run_file /tmp/cpython/Modules/main.c:462:20
+    #19 0x7df35b7188fb in pymain_run_python /tmp/cpython/Modules/main.c:757:21
+    #20 0x7df35b7188fb in Py_RunMain /tmp/cpython/Modules/main.c:844:5
+    #21 0x7df35b71946b in pymain_main /tmp/cpython/Modules/main.c:874:12
+    #22 0x7df35b7195d2 in Py_BytesMain /tmp/cpython/Modules/main.c:898:12
+    #23 0x7df35abd7600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #24 0x7df35abd7717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #25 0x64a59a29a374 in _start (/usr/local/bin/python3.14+0x2d374) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+
+Thread T1 created by T0 here:
+    #0 0x64a59a3239a5 in pthread_create (/usr/local/bin/python3.14+0xb69a5) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+    #1 0x7df35b6e1f64 in do_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:291:14
+    #2 0x7df35b6e1bb1 in PyThread_start_joinable_thread /tmp/cpython/Python/thread_pthread.h:333:9
+    #3 0x7df35b822e80 in ThreadHandle_start /tmp/cpython/./Modules/_threadmodule.c:445:9
+    #4 0x7df35b822e80 in do_start_new_thread /tmp/cpython/./Modules/_threadmodule.c:1874:9
+    #5 0x7df35b821149 in thread_PyThread_start_joinable_thread /tmp/cpython/./Modules/_threadmodule.c:1997:14
+    #6 0x7df35b2c9507 in cfunction_call /tmp/cpython/Objects/methodobject.c:564:18
+    #7 0x7df35b1d6501 in _PyObject_MakeTpCall /tmp/cpython/Objects/call.c:242:18
+    #8 0x7df35b55b070 in _PyEval_EvalFrameDefault /tmp/cpython/Python/generated_cases.c.h:2961:35
+    #9 0x7df35b53f390 in _PyEval_EvalFrame /tmp/cpython/./Include/internal/pycore_ceval.h:120:16
+    #10 0x7df35b53f390 in _PyEval_Vector /tmp/cpython/Python/ceval.c:2128:12
+    #11 0x7df35b53f390 in PyEval_EvalCode /tmp/cpython/Python/ceval.c:990:21
+    #12 0x7df35b6a8c5a in run_eval_code_obj /tmp/cpython/Python/pythonrun.c:1403:12
+    #13 0x7df35b6a8c5a in run_mod /tmp/cpython/Python/pythonrun.c:1497:19
+    #14 0x7df35b6a2abb in _PyRun_File /tmp/cpython/Python/pythonrun.c:1330:15
+    #15 0x7df35b6a2abb in _PyRun_SimpleFile /tmp/cpython/Python/pythonrun.c:539:15
+    #16 0x7df35b6a20f1 in _PyRun_AnyFile /tmp/cpython/Python/pythonrun.c:84:18
+    #17 0x7df35b71a127 in pymain_run_file_obj /tmp/cpython/Modules/main.c:441:24
+    #18 0x7df35b71a127 in pymain_run_file /tmp/cpython/Modules/main.c:462:20
+    #19 0x7df35b7188fb in pymain_run_python /tmp/cpython/Modules/main.c:757:21
+    #20 0x7df35b7188fb in Py_RunMain /tmp/cpython/Modules/main.c:844:5
+    #21 0x7df35b71946b in pymain_main /tmp/cpython/Modules/main.c:874:12
+    #22 0x7df35b7195d2 in Py_BytesMain /tmp/cpython/Modules/main.c:898:12
+    #23 0x7df35abd7600  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a600) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #24 0x7df35abd7717 in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x2a717) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #25 0x64a59a29a374 in _start (/usr/local/bin/python3.14+0x2d374) (BuildId: 02f4caf42757812d4c72da52b978560e816acc4d)
+
+SUMMARY: AddressSanitizer: heap-use-after-free /tmp/cpython/Python/traceback.c:1099:35 in tstate_is_freed
+Shadow bytes around the buggy address:
+  0x7b835a036200: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7b835a036280: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7b835a036300: fd fd fd fd fd fd fd fd fd fd fd fd fa fa fa fa
+  0x7b835a036380: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x7b835a036400: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+=>0x7b835a036480: fd fd[fd]fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7b835a036500: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7b835a036580: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7b835a036600: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7b835a036680: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7b835a036700: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==362==ABORTING

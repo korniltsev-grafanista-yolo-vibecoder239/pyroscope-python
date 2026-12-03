@@ -1,0 +1,45 @@
+ok alrm_nest CTimer OK alrm_nest CTimer 764
+ok alrm_nest CTimer OK alrm_nest CTimer 394
+ok alrm_nest ITimer OK alrm_nest ITimer 182
+ok alrm_nest ITimer OK alrm_nest ITimer 511
+ok usr1 CTimer OK usr1 CTimer 6871
+ok usr1 CTimer OK usr1 CTimer 2366
+FAIL rc=1 usr1 ITimer run1 /w/fail-usr1-ITimer-1-1.log
+==114==ERROR: AddressSanitizer: stack-use-after-return on address 0x71f0ddba2578 at pc 0x71f0dc46dc9a bp 0x75f0df53a9e0 sp 0x75f0df53a9d8
+    #0 0x71f0dc46dc99 in pyroscope_python_unwind::unwind_thread pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #1 0x71f0dc46dfce in pyroscope_python_unwind::handler pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #2 0x71f0dc0adfcd in _native::signal_sampler::signal_handler _native.1276938c22cda8fd-cgu.14
+    #3 0x75f0df929caf  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x45caf) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #4 0x75f0e042f5af  /tmp/cpython/./Modules/signalmodule.c:533:28
+    #5 0x75f0df929caf  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x45caf) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #6 0x75f0e0264e13 in _PyEval_EvalFrameDefault /tmp/cpython/Python/ceval.c:698:42
+    #7 0x75f0e0428d21 in _PyErr_CheckSignalsTstate /tmp/cpython/./Modules/signalmodule.c:1853:22
+    #8 0x75f0e031df96 in handle_signals /tmp/cpython/Python/ceval_gil.c:848:9
+    #9 0x75f0e031e5ec in _Py_HandlePending /tmp/cpython/Python/ceval_gil.c:1029:13
+    #0 0x75f0e0264c5f in _PyEval_EvalFrameDefault /tmp/cpython/Python/ceval.c:657
+SUMMARY: AddressSanitizer: stack-use-after-return pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0 in pyroscope_python_unwind::unwind_thread
+ok usr1 ITimer OK usr1 ITimer 1734
+ok pkill_nest CTimer OK pkill_nest CTimer 121
+ok pkill_nest CTimer OK pkill_nest CTimer 117
+ok pkill_nest ITimer OK pkill_nest ITimer 117
+ok pkill_nest ITimer OK pkill_nest ITimer 143
+ok fh_before_alrm CTimer OK fh_before_alrm CTimer 1139
+ok fh_before_alrm CTimer OK fh_before_alrm CTimer 856
+ok fh_before_alrm ITimer OK fh_before_alrm ITimer 405
+ok fh_before_alrm ITimer OK fh_before_alrm ITimer 945
+ok fh_after_usr1 CTimer OK fh_after_usr1 CTimer 10531
+ok fh_after_usr1 CTimer OK fh_after_usr1 CTimer 5951
+ok fh_after_usr1 ITimer OK fh_after_usr1 ITimer 5373
+ok fh_after_usr1 ITimer OK fh_after_usr1 ITimer 4801
+ok siginterrupt_alrm CTimer OK siginterrupt_alrm CTimer 133
+ok siginterrupt_alrm CTimer OK siginterrupt_alrm CTimer 150
+ok siginterrupt_alrm ITimer OK siginterrupt_alrm ITimer 200
+ok siginterrupt_alrm ITimer OK siginterrupt_alrm ITimer 328
+ok wakeup_alrm CTimer OK wakeup_alrm CTimer 135
+ok wakeup_alrm CTimer OK wakeup_alrm CTimer 223
+ok wakeup_alrm ITimer OK wakeup_alrm ITimer 161
+ok wakeup_alrm ITimer OK wakeup_alrm ITimer 254
+ok alrm_sleep CTimer OK alrm_sleep CTimer 4806
+ok alrm_sleep CTimer OK alrm_sleep CTimer 4973
+ok alrm_sleep ITimer OK alrm_sleep ITimer 4697
+ok alrm_sleep ITimer OK alrm_sleep ITimer 4420

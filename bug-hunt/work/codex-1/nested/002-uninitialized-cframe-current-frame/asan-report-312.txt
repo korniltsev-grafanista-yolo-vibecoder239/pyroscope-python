@@ -1,0 +1,13 @@
+==10==ERROR: AddressSanitizer: stack-use-after-return on address 0x7b35de7e0578 at pc 0x7b35e606dc9a bp 0x7b35df6b48a0 sp 0x7b35df6b4898
+READ of size 8 at 0x7b35de7e0578 thread T7
+    #0 0x7b35e606dc99 in pyroscope_python_unwind::unwind_thread pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #1 0x7b35e606dfce in pyroscope_python_unwind::handler pyroscope_python_unwind.a6ab210f8d497e2a-cgu.0
+    #2 0x7b35e5cadfcd in _native::signal_sampler::signal_handler _native.1276938c22cda8fd-cgu.14
+    #3 0x7f35e95dbcaf  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x45caf) (BuildId: 9851d79b1f32e900a27f8d0a68e29d750303f0c6)
+    #4 0x7f35e9f16e3f in _PyEval_EvalFrameDefault /tmp/cpython/Python/ceval.c:705:41
+    #5 0x7f35e9f0abd2 in _PyObject_VectorcallTstate /tmp/cpython/./Include/internal/pycore_call.h:92:11
+    #6 0x7f35e9f0abd2 in map_next /tmp/cpython/Python/bltinmodule.c:1390:14
+    #7 0x7f35e9ce1f1a in list_extend /tmp/cpython/Objects/listobject.c:944:26
+    #8 0x7f35e9cecf8b in list___init___impl /tmp/cpython/Objects/listobject.c:2799:24
+    #9 0x7f35e9ce5644 in list_vectorcall /tmp/cpython/Objects/listobject.c:2824:13
+    #10 0x7f35e9f28ad1 in _PyEval_EvalFrameDefault /tmp/cpython/Python/bytecodes.c:2880:19

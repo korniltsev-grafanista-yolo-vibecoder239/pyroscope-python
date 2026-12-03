@@ -1,0 +1,104 @@
+ok alrm_nest CTimer OK alrm_nest CTimer 620
+ok alrm_nest CTimer OK alrm_nest CTimer 836
+ok alrm_nest ITimer OK alrm_nest ITimer 1013
+ok alrm_nest ITimer OK alrm_nest ITimer 950
+ok usr1 CTimer OK usr1 CTimer 3865
+ok usr1 CTimer OK usr1 CTimer 1180
+ok usr1 ITimer OK usr1 ITimer 624
+ok usr1 ITimer OK usr1 ITimer 638
+ok pkill_nest CTimer OK pkill_nest CTimer 159
+ok pkill_nest CTimer OK pkill_nest CTimer 190
+ok pkill_nest ITimer OK pkill_nest ITimer 140
+ok pkill_nest ITimer OK pkill_nest ITimer 114
+ok fhreg CTimer OK fhreg CTimer 0
+ok fhreg CTimer OK fhreg CTimer 0
+ok fhreg ITimer OK fhreg ITimer 0
+FAIL rc=1 fhreg ITimer run2
+  0x708be12bdf80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x708be12be000: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x708be12be080: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x708be12be100: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+=>0x708be12be180: fd fd fd fd fd fd fd fd fd fd fd[fd]fd fd fd fd
+  0x708be12be200: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x708be12be280: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x708be12be300: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x708be12be380: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x708be12be400: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==271==ABORTING
+ok dtl CTimer OK dtl CTimer 0
+ok dtl CTimer OK dtl CTimer 0
+ok dtl ITimer OK dtl ITimer 0
+FAIL rc=1 dtl ITimer run2
+  0x7bf31bc9f900: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7bf31bc9f980: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7bf31bc9fa00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7bf31bc9fa80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+=>0x7bf31bc9fb00:[fd]fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7bf31bc9fb80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7bf31bc9fc00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7bf31bc9fc80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7bf31bc9fd00: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+  0x7bf31bc9fd80: fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd fd
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+==567==ABORTING
+ok fh_before_alrm CTimer OK fh_before_alrm CTimer 120
+ok fh_before_alrm CTimer OK fh_before_alrm CTimer 123
+ok fh_before_alrm ITimer OK fh_before_alrm ITimer 85
+ok fh_before_alrm ITimer OK fh_before_alrm ITimer 154
+ok fh_after_usr1 CTimer OK fh_after_usr1 CTimer 106
+ok fh_after_usr1 CTimer OK fh_after_usr1 CTimer 105
+ok fh_after_usr1 ITimer OK fh_after_usr1 ITimer 395
+ok fh_after_usr1 ITimer OK fh_after_usr1 ITimer 352
+ok siginterrupt_alrm CTimer OK siginterrupt_alrm CTimer 49
+ok siginterrupt_alrm CTimer OK siginterrupt_alrm CTimer 83
+ok siginterrupt_alrm ITimer OK siginterrupt_alrm ITimer 164
+ok siginterrupt_alrm ITimer OK siginterrupt_alrm ITimer 205
+ok wakeup_alrm CTimer OK wakeup_alrm CTimer 297
+ok wakeup_alrm CTimer OK wakeup_alrm CTimer 189
+ok wakeup_alrm ITimer OK wakeup_alrm ITimer 116
+ok wakeup_alrm ITimer OK wakeup_alrm ITimer 379
+ok alrm_sleep CTimer OK alrm_sleep CTimer 6523
+ok alrm_sleep CTimer OK alrm_sleep CTimer 6068
+ok alrm_sleep ITimer OK alrm_sleep ITimer 5985
+ok alrm_sleep ITimer OK alrm_sleep ITimer 6394
+/s/loop.sh: line 8: IL: command not found
+/s/loop.sh: line 9: ^: command not found
+/s/loop.sh: line 10: syntax error near unexpected token `else'
+/s/loop.sh: line 10: `  else echo "ok $m $t $(echo "$out"|tail -1)"; fi'

@@ -1,0 +1,30 @@
+b23-3.10-pyspy-first                     matched 100.0%  norm 1.03  BAD: -
+b23-3.10-pyspy-last                      matched 100.0%  norm 1.04  BAD: -
+b23-3.10-signal-ctimer-first             matched 99.9%  norm 1.00  BAD: -
+b23-3.10-signal-ctimer-last              matched 100.0%  norm 1.00  BAD: -
+b23-3.10-signal-itimer-first             matched 100.0%  norm 0.58  BAD: -
+b23-3.10-signal-itimer-last              matched 100.0%  norm 0.62  BAD: -
+b23-3.11-pyspy-first                     matched 99.9%  norm 1.00  BAD: -
+b23-3.11-pyspy-last                      matched 100.0%  norm 0.94  BAD: -
+b23-3.11-signal-ctimer-first             matched 100.0%  norm 1.00  BAD: -
+b23-3.11-signal-ctimer-last              matched 99.9%  norm 1.00  BAD: -
+b23-3.11-signal-itimer-first             matched 100.0%  norm 0.59  BAD: -
+b23-3.11-signal-itimer-last              matched 100.0%  norm 0.83  BAD: interrupted2;usr1(0.70) swap_running_old(0.67) swap_next_call_new(0.69)
+b23-3.12-pyspy-first                     matched 100.0%  norm 1.09  BAD: -
+b23-3.12-pyspy-last                      matched 100.0%  norm 1.02  BAD: -
+b23-3.12-signal-ctimer-first             matched 99.7%  norm 1.00  BAD: -
+b23-3.12-signal-ctimer-last              matched 99.9%  norm 1.00  BAD: -
+b23-3.12-signal-itimer-first             matched 99.8%  norm 0.64  BAD: -
+b23-3.12-signal-itimer-last              matched 99.6%  norm 0.63  BAD: -
+b23-3.13-pyspy-first                     matched 99.9%  norm 1.02  BAD: -
+b23-3.13-pyspy-last                      matched 100.0%  norm 0.99  BAD: -
+b23-3.13-signal-ctimer-first             matched 99.9%  norm 1.00  BAD: -
+b23-3.13-signal-ctimer-last              matched 99.9%  norm 1.00  BAD: -
+b23-3.13-signal-itimer-first             matched 100.0%  norm 0.59  BAD: -
+b23-3.13-signal-itimer-last              matched 99.8%  norm 0.61  BAD: swap_next_call_new(1.38)
+b23-3.14-pyspy-first                     matched 100.0%  norm 1.01  BAD: -
+b23-3.14-pyspy-last                      matched 100.0%  norm 1.00  BAD: -
+b23-3.14-signal-ctimer-first             matched 99.9%  norm 1.00  BAD: -
+b23-3.14-signal-ctimer-last              matched 99.9%  norm 1.00  BAD: -
+b23-3.14-signal-itimer-first             matched 100.0%  norm 0.69  BAD: nested;alrm(1.33) nested;alrm;usr1(1.39)
+b23-3.14-signal-itimer-last              matched 100.0%  norm 0.65  BAD: -

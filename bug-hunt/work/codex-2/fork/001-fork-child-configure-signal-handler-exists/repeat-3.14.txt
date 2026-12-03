@@ -1,0 +1,55 @@
+### python 3.14 impl=signal timer=ctimer
+ 2026-12-03T04:45:51.869Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.96s
+      1.96s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.14 impl=signal timer=itimer
+ 2026-12-03T04:45:58.033Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.23s
+      1.23s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.14 impl=signal timer=ctimer
+ 2026-12-03T04:46:04.297Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.67s
+      1.67s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.14 impl=signal timer=itimer
+ 2026-12-03T04:46:11.083Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.06s
+      1.06s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.14 impl=signal timer=ctimer
+ 2026-12-03T04:46:17.480Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.96s
+      1.95s  99.5%  <module> ; parent_burn ; burn_until
+      0.01s   0.5%  <module>
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.14 impl=signal timer=itimer
+ 2026-12-03T04:46:24.550Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.10s
+      1.10s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL

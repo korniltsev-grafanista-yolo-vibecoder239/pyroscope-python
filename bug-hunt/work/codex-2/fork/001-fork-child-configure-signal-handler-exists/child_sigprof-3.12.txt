@@ -1,0 +1,4 @@
+## parent profiling=1
+child: SIGPROF handler ran 49 times (expected 0: the child armed no timer)
+## parent profiling=0
+child: SIGPROF handler ran 0 times (expected 0: the child armed no timer)

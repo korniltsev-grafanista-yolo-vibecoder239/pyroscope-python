@@ -1,0 +1,86 @@
+### python 3.11 impl=signal timer=ctimer
+ 2026-12-03T04:28:19.291Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.99s
+      1.98s  99.5%  <module> ; parent_burn ; burn_until
+      0.01s   0.5%  <module>
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.11 impl=signal timer=itimer
+ 2026-12-03T04:28:25.419Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 0.79s
+      0.79s 100.0%  <module> ; parent_burn ; burn_until
+  FAIL parent: expected ~2s, >95% in ('<module>', 'parent_burn', 'burn_until')
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.11 impl=pyspy timer=ctimer
+child configure returned None
+child status 0
+  parent: total 2.13s
+      2.13s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 1.46s
+      0.83s  56.8%  <module> ; child_main ; burn_until
+      0.63s  43.2%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; child_thread ; burn_until
+PASS
+### python 3.12 impl=signal timer=ctimer
+ 2026-12-03T04:28:38.655Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.91s
+      1.91s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.12 impl=signal timer=itimer
+ 2026-12-03T04:28:44.739Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.32s
+      1.32s 100.0%  <module> ; parent_burn ; burn_until
+  FAIL parent: expected ~2s, >95% in ('<module>', 'parent_burn', 'burn_until')
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.12 impl=pyspy timer=ctimer
+child configure returned None
+child status 0
+  parent: total 1.83s
+      1.83s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 1.61s
+      0.84s  52.2%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; child_thread ; burn_until
+      0.77s  47.8%  <module> ; child_main ; burn_until
+PASS
+### python 3.13 impl=signal timer=ctimer
+ 2026-12-03T04:28:56.636Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.97s
+      1.96s  99.5%  <module> ; parent_burn ; burn_until
+      0.01s   0.5%  <module>
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.13 impl=signal timer=itimer
+ 2026-12-03T04:29:02.717Z ERROR pyroscope-python > failed to start agent: Other: Signal: failed to install the signal handler: entity already exists
+child configure returned None
+child status 0
+  parent: total 1.31s
+      1.31s 100.0%  <module> ; parent_burn ; burn_until
+  FAIL parent: expected ~2s, >95% in ('<module>', 'parent_burn', 'burn_until')
+  child: total 0.00s
+  FAIL child: expected ~1.5s split between ('<module>', 'child_main', 'burn_until') and <bootstrap frames> ; child_thread ; burn_until
+FAIL
+### python 3.13 impl=pyspy timer=ctimer
+child configure returned None
+child status 0
+  parent: total 2.22s
+      2.22s 100.0%  <module> ; parent_burn ; burn_until
+  child: total 1.43s
+      0.75s  52.4%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; child_thread ; burn_until
+      0.68s  47.6%  <module> ; child_main ; burn_until
+PASS

@@ -1,0 +1,6 @@
+### python 3.12 configure-from=thread impl=signal timer=itimer parent_run=
+child pid=14 get_native_id(main)=14 main_thread().native_id=13
+  child total 0.78s
+     0.67s  85.9%  <module> ; child_main ; burn_cpu
+     0.11s  14.1%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; child_helper ; burn_cpu
+FAIL: expected <module> ; child_main ; burn_cpu ~1.0s (~77%) + <bootstrap> ; child_helper ; burn_cpu ~0.3s

@@ -1,0 +1,5 @@
+child 3 status 0x100
+child 31 status 0x100
+forks 40 bad 2
+fork: 2 ASAN reports; in signal handler (python_unwind): 2; in deferred resolver (known F1): 0
+nofork: 1 ASAN reports; in signal handler (python_unwind): 0; in deferred resolver (known F1): 0

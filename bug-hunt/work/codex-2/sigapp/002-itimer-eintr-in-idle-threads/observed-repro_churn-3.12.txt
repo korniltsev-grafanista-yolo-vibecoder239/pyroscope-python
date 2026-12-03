@@ -1,0 +1,9 @@
+none {'nanosleep_ok': 926}
+signal-ctimer {'nanosleep_ok': 929}
+signal-itimer {'nanosleep_EINTR': 5, 'nanosleep_ok': 994}
+1000Hz signal-itimer {'nanosleep_EINTR': 8, 'nanosleep_ok': 976}
+none signal.pause() returned after 3.003 s, SIGALRM received: True (expected ~3 s, True)
+signal-ctimer signal.pause() returned after 3.003 s, SIGALRM received: True (expected ~3 s, True)
+signal-itimer signal.pause() returned after 0.069 s, SIGALRM received: False (expected ~3 s, True)
+signal-itimer signal.pause() returned after 1.072 s, SIGALRM received: False (expected ~3 s, True)
+signal-itimer signal.pause() returned after 0.018 s, SIGALRM received: False (expected ~3 s, True)

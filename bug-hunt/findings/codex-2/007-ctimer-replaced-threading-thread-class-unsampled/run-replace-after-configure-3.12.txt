@@ -1,0 +1,7 @@
+  total 1.18s
+     0.39s  33.1%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; w_plain ; burn
+     0.39s  33.1%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; w_lib ; burn
+     0.39s  33.1%  Thread._bootstrap ; Thread._bootstrap_inner ; Timer.run ; w_timer ; burn
+     0.01s   0.8%  Thread._bootstrap ; Thread._bootstrap_inner ; Timer.run ; Event.set
+  shares {'w_timer': 0.331, 'w_lib': 0.331, 'w_plain': 0.331}
+PASS

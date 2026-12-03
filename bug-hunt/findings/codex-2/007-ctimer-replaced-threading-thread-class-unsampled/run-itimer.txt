@@ -1,0 +1,22 @@
+### python 3.10 impl=signal timer=itimer
+  total 0.74s
+     0.28s  37.8%  _bootstrap ; _bootstrap_inner ; run ; w_lib ; burn
+     0.26s  35.1%  _bootstrap ; _bootstrap_inner ; run ; w_timer ; burn
+     0.19s  25.7%  _bootstrap ; _bootstrap_inner ; run ; w_plain ; burn
+     0.01s   1.4%  [dropped: no_thread_state]
+  shares {'w_timer': 0.351, 'w_lib': 0.378, 'w_plain': 0.257}
+PASS
+### python 3.12 impl=signal timer=itimer
+  total 0.78s
+     0.28s  35.9%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; w_plain ; burn
+     0.25s  32.1%  Thread._bootstrap ; Thread._bootstrap_inner ; Timer.run ; w_timer ; burn
+     0.25s  32.1%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; w_lib ; burn
+  shares {'w_timer': 0.321, 'w_lib': 0.321, 'w_plain': 0.359}
+PASS
+### python 3.14 impl=signal timer=itimer
+  total 0.72s
+     0.33s  45.8%  Thread._bootstrap ; Thread._bootstrap_inner ; Timer.run ; w_timer ; burn
+     0.22s  30.6%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; w_plain ; burn
+     0.17s  23.6%  Thread._bootstrap ; Thread._bootstrap_inner ; Thread.run ; w_lib ; burn
+  shares {'w_timer': 0.458, 'w_lib': 0.236, 'w_plain': 0.306}
+PASS

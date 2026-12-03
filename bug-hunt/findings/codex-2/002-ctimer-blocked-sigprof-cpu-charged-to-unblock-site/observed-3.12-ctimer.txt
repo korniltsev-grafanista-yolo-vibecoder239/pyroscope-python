@@ -1,0 +1,5 @@
+== totals (first value)
+1000000000  50.0%  <module> (/w/block_sigprof.py:24) ; pthread_sigmask (/usr/local/lib/python3.12/signal.py:71)  {}
+990000000  49.5%  <module> (/w/block_sigprof.py:25) ; unblocked_burn (/w/block_sigprof.py:15) ; spin (/w/block_sigprof.py:7)  {}
+10000000   0.5%  <module> (/w/block_sigprof.py:25) ; unblocked_burn (/w/block_sigprof.py:15) ; spin (/w/block_sigprof.py:8)  {}
+grand total 2000000000

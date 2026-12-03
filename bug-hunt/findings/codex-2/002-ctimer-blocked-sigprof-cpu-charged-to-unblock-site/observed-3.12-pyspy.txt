@@ -1,0 +1,6 @@
+== totals (first value)
+1020000000  51.5%  <module> (/w/block_sigprof.py:25) ; unblocked_burn (/w/block_sigprof.py:15) ; spin (/w/block_sigprof.py:7)  {}
+900000000  45.5%  <module> (/w/block_sigprof.py:23) ; blocked_burn (/w/block_sigprof.py:12) ; spin (/w/block_sigprof.py:7)  {}
+30000000   1.5%  <module> (/w/block_sigprof.py:23) ; blocked_burn (/w/block_sigprof.py:12) ; spin (/w/block_sigprof.py:8)  {}
+30000000   1.5%  <module> (/w/block_sigprof.py:25) ; unblocked_burn (/w/block_sigprof.py:15) ; spin (/w/block_sigprof.py:8)  {}
+grand total 1980000000

@@ -1,0 +1,6 @@
+3.11 ctimer map run1: 11000000 0.2% [dropped: read_errors] (:0) {};grand total 5981000000;
+3.11 ctimer map run2: 17000000 0.3% [dropped: read_errors] (:0) {};grand total 5983000000;
+3.11 ctimer map run3:  9000000 0.2% [dropped: read_errors] (:0) {};grand total 5979000000;
+3.11 ctimer mapsmall run1:  6000000 0.1% [dropped: read_errors] (:0) {};grand total 5980000000;
+3.11 ctimer mapsmall run2: grand total 5975000000;
+3.11 ctimer mapsmall run3: grand total 5980000000;
